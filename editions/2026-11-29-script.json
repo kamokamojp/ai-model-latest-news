@@ -1,0 +1,259 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-11-29-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-11-29-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-11-29.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-11-29.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "e8a2a2708be5e2db7c984089ec4b05c171c97748252279c8f83d12113c3e2810",
+    "backup_sha256": "e8a2a2708be5e2db7c984089ec4b05c171c97748252279c8f83d12113c3e2810",
+    "duration_seconds": 96.76,
+    "file_size_bytes": 1162125,
+    "generated_at_jst": "2026-11-29T04:13+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-11-29",
+  "issue_id": "2026-11-29",
+  "issue_number": 43,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-11-28T04:11:00+09:00",
+  "previous_issue_id": "2026-11-28",
+  "research_cutoff": "2026-11-29T04:12:00+09:00",
+  "research_cutoff_utc": "2026-11-28T19:12:00Z",
+  "research_file": "../production/2026-11-29-research.json",
+  "scheduled_target_cutoff": "2026-11-29T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 29,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第43号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年11月29日の確認号です。",
+      "characters": 18
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "11月28日付の新しい発表は、確認できませんでした。",
+      "characters": 26
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "今回は、25日付と23日付の発表です。",
+      "characters": 19
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "まず、Sakana AIのNamazu Smallです。",
+      "characters": 28
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "11月25日付の、300億の推論モデルです。",
+      "characters": 22
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "NVIDIAのNemotron 3 Nanoが、土台です。",
+      "characters": 29
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "4倍大きなSuperを、平均で上回りました。",
+      "characters": 22
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みの公開は、まだありません。",
+      "characters": 15
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2件目は、Z.aiのGLM-5.4です。",
+      "characters": 20
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "11月23日付の、最上位モデルです。",
+      "characters": 18
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "同じ層を、2回繰り返して考えます。",
+      "characters": 17
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "約7500億で、文脈は100万トークンです。",
+      "characters": 22
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "APIと重みは、これから出る予定です。",
+      "characters": 19
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "3件目は、Ant Groupの医療モデルです。",
+      "characters": 23
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "11月23日付で、LingSanteという名前です。",
+      "characters": 26
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "大きな方は、5600億の推論モデルです。",
+      "characters": 20
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "MITライセンスで、公開されています。",
+      "characters": 19
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "4件目は、中国電信のXing4.1です。",
+      "characters": 20
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "11月23日付で、重みが公開されました。",
+      "characters": 20
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "2850億で、Huaweiのチップで学習しました。",
+      "characters": 25
+    },
+    {
+      "order": 22,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Apache 2.0で、公開されています。",
+      "characters": 21
+    },
+    {
+      "order": 23,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "5件目は、InternLMの対話モデルです。",
+      "characters": 22
+    },
+    {
+      "order": 24,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "11月23日付の、Sage-Interactionです。",
+      "characters": 28
+    },
+    {
+      "order": 25,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "90億で、音声と映像を同時に扱います。",
+      "characters": 19
+    },
+    {
+      "order": 26,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "長い作業は、裏側に任せられます。",
+      "characters": 16
+    },
+    {
+      "order": 27,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "どれも、この番組では初めての紹介です。",
+      "characters": 19
+    },
+    {
+      "order": 28,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "性能の数値は、発表元の主張です。",
+      "characters": 16
+    },
+    {
+      "order": 29,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "以上、第43号でした。発表元のページをご確認ください。",
+      "characters": 27
+    }
+  ]
+}
