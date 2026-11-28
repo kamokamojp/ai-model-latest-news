@@ -24,7 +24,7 @@
       "naoto": 10001
     },
     "speed": "standard",
-    "status": "available_locally",
+    "status": "available",
     "style": "normal"
   },
   "checks": {
@@ -55,7 +55,17 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-11-29.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published",
+    "pages_commit": "1f11cfe",
+    "main_commit": "c038379",
+    "read_back": {
+      "issue_page": "verified: No.43 title/date and all five stories present at the public URL",
+      "top_page": "verified: No.43 featured and archive card present",
+      "audio_primary_sha256": "e8a2a2708be5e2db7c984089ec4b05c171c97748252279c8f83d12113c3e2810",
+      "audio_backup_sha256": "e8a2a2708be5e2db7c984089ec4b05c171c97748252279c8f83d12113c3e2810",
+      "audio_metadata": "MP3, 24 kHz, mono, 96085 bps, 96.76 s; full ffmpeg decode passed on the downloaded copy",
+      "index_json": "verified: latest_issue=2026-11-29, exactly one No.43 record, audio_status=available"
+    }
   },
   "research_cutoff": "2026-11-29T04:12:00+09:00",
   "research_cutoff_utc": "2026-11-28T19:12:00Z",
