@@ -1,0 +1,72 @@
+{
+ "issue_date": "2026-11-29",
+ "issue_number": 43,
+ "scheduled_target_cutoff": "2026-11-29T08:00:00+09:00",
+ "research_cutoff": "2026-11-29T04:12:00+09:00",
+ "research_cutoff_utc": "2026-11-28T19:12:00Z",
+ "previous_issue_id": "2026-11-28",
+ "previous_issue_cutoff": "2026-11-28T04:11:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Sakana AI",
+   "date": "2026-11-25",
+   "item": "Sakana AI announced Sakana Namazu Small on November 25, 2026, in its official announcement (confirmed this round through same-day and follow-up coverage of the official post). It is a 30B-total / 3B-active reasoning model built by continued pretraining and in-house post-training on the pretrained base of NVIDIA's open Nemotron 3 Nano. Sakana reports a 60.1 average across 25 benchmarks, ahead of NVIDIA's post-trained Nemotron 3 Super (120B-A12B, 56.2) and Nemotron 3 Nano (50.2), with BrowseComp 73.5 versus Super's 36.1 and LLM-jp LongBench 86.0; SimpleQA Verified is weak at 6.8 versus Super's 18.1. Evaluation used a 262,144-token context in reasoning mode. No public weights or API were released at announcement; on-premises availability details are promised for early-to-mid December 2026. The work was supported by Japan's GENIAC program (METI/NEDO). All figures are Sakana's own.",
+   "sources": [
+    "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/"
+   ],
+   "date_only": true,
+   "note": "The November 25 announcement date and all figures are from Sakana AI's official announcement as reported by MarkTechPost (published Nov 26) and other same-week coverage; the official post itself was confirmed through that coverage this round."
+  },
+  {
+   "vendor": "Z.ai",
+   "date": "2026-11-23",
+   "item": "Z.ai published its official blog post 'GLM-5.4: Toward Generalized Coding with Our First Loop Transformer' on November 23, 2026 (read directly this round). GLM-5.4 is a roughly 750B-scale flagship built by adapting the pre-trained GLM-5 base into a Loop Transformer through continued training: 28 layers run for two iterations with weight sharing, plus gated progressive updates, a hybrid KV cache (global sharing plus an independent sliding window) and sparse-attention index reuse. Z.ai claims intelligence comparable to 2T-3T parameter models and reports up to 200 tokens/s off-peak and 70-80 tokens/s at peak load, with a 1M-token context. Access is via the GLM Coding Plan, ZCode and Z.ai Chat; the public API is 'coming soon' after a safety evaluation and open weights are planned after safety hardening. Z.ai published no benchmark table for GLM-5.4 itself; its controlled 30B ablation showed the looped version ahead (e.g. AIME25 in the blog's chart). The company notes a tendency toward overly long 'marathon thinking'. All figures are Z.ai's own.",
+   "sources": [
+    "https://z.ai/blog/glm-5.4"
+   ],
+   "date_only": true,
+   "note": "Official blog read directly. Z.ai's separate release-notes page (docs.z.ai/release-notes/new-released) still tops out at GLM-5.3-Flash and does not list GLM-5.4."
+  },
+  {
+   "vendor": "Ant Group (Afu)",
+   "date": "2026-11-23",
+   "item": "Ant Group's AI health app Afu announced the LingSante medical and health model family in a BusinessWire release dated November 23, 2026, open-sourcing two core models on Hugging Face under the inclusionAI organization: LingSante-3.1-flash, a 560B-total / about 25B-active deep-reasoning model with a context window of up to 1M tokens, and LingSante-3.1-air-VL, a 124B-total / 5.5B-active native multimodal model for text, image and video. Both are MIT-licensed. Afu also launched InclusionMed, an open medical evaluation platform built with researchers from 29 institutions, where LingSante-3.1-flash ranked first among open-source medical and health models in the inaugural rankings. The models are for research and evaluation and are not medical devices. All figures are Ant Group's own.",
+   "sources": [
+    "https://www.businesswire.com/news/home/20261122564652/en/Ant-Groups-AI-App-Afu-Open-Sources-Medical-and-Health-AI-Model-Family",
+    "https://huggingface.co/inclusionAI/LingSante-3.1-flash"
+   ],
+   "date_only": true,
+   "note": "BusinessWire release ID 20261122564652, dated November 23, 2026 (Hangzhou dateline). Some November 28 tracker coverage re-dated this family; the announcement itself is November 23."
+  },
+  {
+   "vendor": "China Telecom (XingChen-AGI)",
+   "date": "2026-11-23",
+   "item": "China Telecom Artificial Intelligence Technology released the weights of Xing4.1-Preview, the newest model in the Xing series (formerly TeleChat), on Hugging Face under Apache 2.0; coverage dates the weight release to November 23, 2026. It is a sparse MoE model with 285B total and about 17B active parameters, combining MLA with DeepSeek Sparse Attention, a native 1M-token context, and a design aimed at agentic coding and long-horizon agent tasks. It was trained end to end on 8,192 Huawei Ascend 910C chips with the MindSpore framework; the released weights are converted PyTorch safetensors usable with Transformers, SGLang and vLLM. The model card publishes no benchmark scores, stating full results will come with the technical report at the official release. All figures are the developer's own.",
+   "sources": [
+    "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+   ],
+   "date_only": true,
+   "note": "Weight release date November 23 per release coverage of the Hugging Face repository; the technical report (arXiv:2611.22115) was first posted November 17. No dated announcement article was found; the release date is stated explicitly wherever this item is introduced."
+  },
+  {
+   "vendor": "InternLM (Shanghai AI Laboratory)",
+   "date": "2026-11-23",
+   "item": "InternLM, supported by the Shanghai Artificial Intelligence Laboratory, open-sourced Sage-Interaction on November 23, 2026 (date per the project's GitHub news). It is a 9B-parameter full-duplex omni interaction model built on MiniCPM-o 4.5: it processes streaming audio and video, generates speech in real time, responds to interruptions, resumes after brief acknowledgments, and can delegate longer tasks to a backend API while continuing the conversation. The developers report an 80.73 average on FD-Bench v1.5 and a 1.29-second turn-taking latency on FD-Bench v1. Code and weights are released under Apache 2.0 on GitHub and Hugging Face (internlm/Sage-Interaction), with a Linux/BF16 voice demo. All figures are the developers' own.",
+   "sources": [
+    "https://huggingface.co/internlm/Sage-Interaction"
+   ],
+   "date_only": true,
+   "note": "Release date November 23, 2026 per the project's GitHub news as reported in release coverage; the Hugging Face model card was read via coverage this round."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI News read directly: latest items are November 24, 2026 (GPT-6 protein-design science post; Astra exoplanet search) and November 23 (Shirudo with Cisco); no new model release dated November 25-28 was confirmed.",
+  "Google Gemini API changelog read directly: latest entry November 19, 2026 (Genie 4 GA); no November 20-28 entries.",
+  "Anthropic Claude Platform release notes read directly: latest entry November 23, 2026; no November 24-28 model release entries.",
+  "Z.ai release-notes page read directly: still tops out at GLM-5.3-Flash; GLM-5.4 was confirmed instead through Z.ai's official blog post of November 23.",
+  "MarkTechPost headlines dated November 28 for Ant Group's LingSante-3.1-flash and Tencent's DFly2 are re-dated coverage: the LingSante announcement is November 23 (BusinessWire) and DFly2 was already introduced in No.42 as a November 26 release.",
+  "Baseten bison-1 / groundhog-1 and Perplexity Decider v1.3: seen in tracker coverage, but no dated primary announcement page could be obtained this round, so they are not selected.",
+  "Sber GigaChat 4 follow-up coverage (November 28 wire republication): the model family was already introduced in No.41; not reused."
+ ]
+}
