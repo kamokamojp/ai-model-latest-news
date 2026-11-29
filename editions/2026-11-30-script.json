@@ -1,0 +1,287 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-11-30-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-11-30-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-11-30.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-11-30.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "9511a0223942ac12eb048f95603ffd4148203e0d51d19eedb060bf08af664eac",
+    "backup_sha256": "9511a0223942ac12eb048f95603ffd4148203e0d51d19eedb060bf08af664eac",
+    "duration_seconds": 103.69,
+    "file_size_bytes": 1245357,
+    "generated_at_jst": "2026-11-30T04:13+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-11-30",
+  "issue_id": "2026-11-30",
+  "issue_number": 44,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-11-29T04:12:00+09:00",
+  "previous_issue_id": "2026-11-29",
+  "research_cutoff": "2026-11-30T04:11:00+09:00",
+  "research_cutoff_utc": "2026-11-29T19:11:00Z",
+  "research_file": "../production/2026-11-30-research.json",
+  "scheduled_target_cutoff": "2026-11-30T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 33,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第44号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年11月30日の確認号です。",
+      "characters": 18
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "29日付の新しい発表は、EngineAIです。",
+      "characters": 23
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "ほかは、28日、27日、23日付です。",
+      "characters": 19
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "まず、EngineAIのロボットモデルです。",
+      "characters": 22
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "11月29日付で、2つのモデルが出ました。",
+      "characters": 21
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "Awaken-HIは、人の動きを読みます。",
+      "characters": 21
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "5万時間の動作データで、学習しました。",
+      "characters": 19
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "初めての指示でも、成功率は90%だそうです。",
+      "characters": 22
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "BFMの重みは、公開される予定です。",
+      "characters": 18
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "時期やライセンスは、まだ未定です。",
+      "characters": 17
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2件目は、Liquid AIのd1.3-ultraです。",
+      "characters": 28
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "11月27日付の、意思決定の専用モデルです。",
+      "characters": 22
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "独立指標で、首位タイになりました。",
+      "characters": 17
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "選択肢の順位付けが、できるようになりました。",
+      "characters": 22
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "写真や音声からも、数字を拾えます。",
+      "characters": 17
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みの公開は、ありません。",
+      "characters": 13
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "3件目は、Meshy 7.5です。",
+      "characters": 17
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "11月27日に、全員が使えるようになりました。",
+      "characters": 23
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "1回の生成で、ローポリ版も出ます。",
+      "characters": 17
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ポリゴンは、約50分の1だそうです。",
+      "characters": 18
+    },
+    {
+      "order": 22,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "数値は、Meshy自身の測定です。",
+      "characters": 17
+    },
+    {
+      "order": 23,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "4件目は、東京科学大学のSwaFlowです。",
+      "characters": 22
+    },
+    {
+      "order": 24,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "11月28日付の、研究用モデルです。",
+      "characters": 18
+    },
+    {
+      "order": 25,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "文章を、流れで生成する新しい方式です。",
+      "characters": 19
+    },
+    {
+      "order": 26,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Apache 2.0で、公開されています。",
+      "characters": 21
+    },
+    {
+      "order": 27,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "生成文は、まだ荒いそうです。",
+      "characters": 14
+    },
+    {
+      "order": 28,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "5件目は、LlamaIndexのOCRia-nano-1です。",
+      "characters": 31
+    },
+    {
+      "order": 29,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "11月23日付の、文書読み取りモデルです。",
+      "characters": 21
+    },
+    {
+      "order": 30,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "810万パラメータで、CPUで動きます。",
+      "characters": 20
+    },
+    {
+      "order": 31,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "どれも、この番組では初めての紹介です。",
+      "characters": 19
+    },
+    {
+      "order": 32,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "性能の数値は、発表元の主張です。",
+      "characters": 16
+    },
+    {
+      "order": 33,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "以上、第44号でした。発表元のページをご確認ください。",
+      "characters": 27
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+ "issue_date": "2026-11-30",
+ "issue_number": 44,
+ "scheduled_target_cutoff": "2026-11-30T08:00:00+09:00",
+ "research_cutoff": "2026-11-30T04:11:00+09:00",
+ "research_cutoff_utc": "2026-11-29T19:11:00Z",
+ "previous_issue_id": "2026-11-29",
+ "previous_issue_cutoff": "2026-11-29T04:12:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "EngineAI",
+   "date": "2026-11-29",
+   "item": "EngineAI (EngineAI Robotics Technology, Shenzhen, founded October 2023) unveiled two humanoid robot foundation models at its first Worldwide Developer Conference, in a company release distributed by PR Newswire dated November 29, 2026 (read directly this round). Awaken-HI is a vision-language-action model for humanoid loco-manipulation that predicts human motion and retargeted robot actions with one action expert; the company says it was pretrained on a 50,000-hour human whole-body motion dataset and achieved a 90% success rate on previously unseen combinations of instructions. EngineAI-BFM is a general-purpose behavior foundation model integrating high-dynamic whole-body movement with fine-grained dexterous manipulation, cross-robot adaptation, force-aware interaction and stable locomotion with payloads over 35 kg. The company plans to open-source its human motion agent-RSI and the EngineAI-BFM weights and to provide motion-control and obstacle-avoidance APIs, but gave no date, license or pricing. A $150 million ecosystem support package with industrial-chain funds was also announced. All figures are EngineAI's own and are not independently verified.",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference-302952092.html"
+   ],
+   "date_only": true,
+   "note": "Company release via PR Newswire, Shenzhen dateline November 29, 2026; read directly this round (Morningstar republication of the same release). Open-source release is a plan only: no date, license or price was announced."
+  },
+  {
+   "vendor": "Liquid AI",
+   "date": "2026-11-27",
+   "item": "Liquid AI released d1.3-ultra, the newest model in its d1 family of specialized decision models, announced by the company on November 27, 2026. It adds top-k rankings (ordering options instead of only accept/reject), extraction of numbers and dates from images and audio, and audio spans returning start and end times for where something is said. Artificial Analysis, an independent indexer, lists d1.3-ultra at 76.4 on its Decision Index v2.1, tied for first among 27 models with Bison 31B, at $133 per million index tasks and 191 ms per task; the listed input price is $0.042 per million input tokens and the context window is about 66K tokens (64K in some coverage). Liquid's claim of roughly 60% lower cost per task than Bison 31B is the company's own framing. The model is hosted only, through the Liquid console and API; it is not open-weight, OpenRouter and Vercel support are listed as coming soon, and as of November 28 Liquid's own documentation still listed d1.2-ultra as its most capable model.",
+   "sources": [
+    "https://ai.info/news/liquid-ai-d1-3-ultra-decision-model"
+   ],
+   "date_only": true,
+   "note": "The primary announcement is Liquid AI's own post on X (November 27, 2026); no dated official blog post or model card was obtained this round, so availability and capability details are stated from the announcement as carried by coverage, and the Decision Index figures are Artificial Analysis's independent measurements."
+  },
+  {
+   "vendor": "Meshy",
+   "date": "2026-11-27",
+   "item": "Meshy published its official blog post for Meshy 7.5 (read directly this round). With Add Low-Poly enabled, one generation outputs a full-detail high-poly mesh plus a low-poly mesh at about 2% of the polycount (51-55x fewer faces in the shown examples) with clean UVs and a normal map baked from the raw generated geometry; two tiers are offered (More Faces, about 1% shape deviation; Fewer Faces, about 10% deviation and a further 3-4x cut). On Meshy's own 33-object test set it reports the lowest angle distortion (1.007), area distortion (1.035) and stretch (1.000) and the highest UV space use (74.5%) against Hi3D 3.0 and Tripo 3.1, and 99.9% character recovery on raised and engraved text across Latin, Cyrillic, Chinese, Japanese and Korean (42-object test set, transcribed by a vision-language model). Meshy 7.5 began rolling out November 24, 2026 and is fully available to all registered users as of November 27, 2026; Add Low-Poly costs an extra 10 credits per generation. All benchmark figures are Meshy's own.",
+   "sources": [
+    "https://www.meshy.ai/blog/meshy-7-5-launch"
+   ],
+   "date_only": true,
+   "note": "Official blog read directly. Availability date used in this issue is November 27, 2026 (full availability); rollout began November 24."
+  },
+  {
+   "vendor": "Institute of Science Tokyo (Swallow / tokyotech-llm)",
+   "date": "2026-11-28",
+   "item": "The Swallow project (tokyotech-llm, Institute of Science Tokyo) released the SwaFlow suite on Hugging Face on November 28, 2026 (dates are JST on the tracking pages that read the model cards). SwaFlow models are non-autoregressive hyperspherical (Riemannian) flow language models that generate text by integrating flows from noise on a sphere: SwaFlow-500M (686M parameters), SwaFlow-1B (1.59B) and SwaFlow-3B-EMA (3.74B, pretrained on up to 4T tokens of Dolma 3 Mix), plus autoregressive twin models (SwaFlow-AR-500M, SwaFlow-AR-1B) trained with the same data ordering and recipe for comparison, and instruction-tuned variants (SwaFlow-3B-Instruct, SwaFlow-3B-EMA-Instruct). Context length is 2,048 tokens; weights are safetensors under Apache 2.0, with full training checkpoints published. The publishers state plainly that flow language models are at an early research stage, generated text is often incoherent, and no safety tuning has been applied; the suite is for research, not practical deployment. No benchmark comparison tables are published on the cards.",
+   "sources": [
+    "https://localmodelwatch.tsuchitsuchi.com/en/2026/11/28/swaflow-3b-ema-2/",
+    "https://localmodelwatch.tsuchitsuchi.com/en/2026/11/28/tokyotech-llm-swaflow-500m-and-swaflow-ar-500m/"
+   ],
+   "date_only": true,
+   "note": "Release details are from the Hugging Face model cards as read by Local Model Watch (which treats the publisher's cards as the primary source); the cards themselves were not fetched directly this round, and this is stated in the article's scope section."
+  },
+  {
+   "vendor": "LlamaIndex",
+   "date": "2026-11-23",
+   "item": "LlamaIndex released the open weights of OCRia-nano-1 in its official blog post dated November 23, 2026 (read directly this round; the post was updated November 27). It is an 8.1M-parameter document-parsing pipeline of seven specialized models (text-line detector, script router, four recognizers covering Latin, world scripts, right-to-left and CJK, and a LayoutNet table/layout model), distilled from the larger OCRia-1 VLM and integrated into the open-source local parser LiteParse as an opt-in OCR backend. LlamaIndex reports a ParseBench-2 score of 59.2 overall (59.5 on tables), an average of 426 ms per page on a single core (90% of pages within 862 ms) and 27.8 pages per second with 16 single-core workers, about 2x the throughput of LiteParse's default Tesseract configuration. Output is Markdown, JSON or plain text. The weights are governed by a modified Open RAIL-M license included with the download; LiteParse itself is Apache 2.0. All figures are LlamaIndex's own.",
+   "sources": [
+    "https://www.llamaindex.ai/blog/introducing-ocria-nano-1"
+   ],
+   "date_only": true,
+   "note": "Official blog read directly; published November 23, 2026, updated November 27, 2026. Some November 29 tracker coverage listed this as a new item; the release itself is November 23."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: no new model release dated November 29 was confirmed in the pages checked this round; the latest model items remain the November 17 GPT-6.2 Astra/Sol update and the November 23 conversation-optimized GPT-6.2 rollout in ChatGPT.",
+  "Anthropic: official announcement channels checked this round show the latest news as the November 24 Skills over MCP / Tasks / Elicitation update; no new model announcement between November 25 and 29 was confirmed.",
+  "Google Gemini API changelog: latest entry remains November 19, 2026 (per the previous issue's direct check); no November 29 model release was confirmed this round.",
+  "Sber GigaChat 4 (Hugging Face, November 26): already introduced in No.41; follow-up coverage dated November 29 is not reused as a new release.",
+  "Robbyant LingBot-Map 2.0 / LingBot-Navi (November 26-27): already introduced in No.42; not reused.",
+  "Ant Group LingSante-3.1-flash open-source coverage dated November 28-29: the LingSante family was introduced in No.43 as a November 23 release; not reused.",
+  "xAI, Mistral, DeepSeek, Cohere: no dated new model release was confirmed within the scope checked this round; this is a bounded statement about the pages checked, not a claim that nothing was released anywhere."
+ ]
+}
