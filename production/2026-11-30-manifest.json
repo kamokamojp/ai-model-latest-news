@@ -55,7 +55,12 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-11-30.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published",
+    "gh_pages_commit": "2d839bd",
+    "main_commit": "c775cbe",
+    "read_back": "passed",
+    "read_back_at_jst": "2026-11-30T04:18+09:00",
+    "read_back_details": "edition page 200 (No.44, EngineAI x10, d1.3-ultra, 2026年11月30日), top page 200 (No.44 card + detail link), editions/index.json latest=2026-11-30 with exactly one No.44 record (audio_status available), primary/backup MP3 200 with SHA-256 9511a0223942ac12eb048f95603ffd4148203e0d51d19eedb060bf08af664eac matching local, ffprobe 24kHz mono ~96kbps, full decode passed; previous issue 2026-11-29 page and audio still 200"
   },
   "research_cutoff": "2026-11-30T04:11:00+09:00",
   "research_cutoff_utc": "2026-11-29T19:11:00Z",
