@@ -55,7 +55,12 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-01.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published",
+    "gh_pages_commit": "8ecd352",
+    "main_commit": "18b77ba",
+    "read_back": "passed",
+    "read_back_at_jst": "2026-12-01T04:23+09:00",
+    "read_back_details": "edition page 200 (No.45, Clipstral, Olmicro, Granite, Hy3D 3.6, ZwZ2, full transcript), top page 200 (No.45 title + detail link), editions/index.json latest=2026-12-01 with exactly one No.45 record (45 issues total, audio_status available), primary/backup MP3 downloaded with SHA-256 714ad36b9600c44cbcb90cf6d86fb710d687e09b2c18cf2a5a556330b6044b44 matching local, ffprobe 24kHz mono ~96kbps, full decode passed; previous issue 2026-11-30 page and audio still 200"
   },
   "research_cutoff": "2026-12-01T04:15:00+09:00",
   "research_cutoff_utc": "2026-11-30T19:15:00Z",
