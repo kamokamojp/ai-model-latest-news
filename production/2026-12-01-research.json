@@ -1,0 +1,74 @@
+{
+ "issue_date": "2026-12-01",
+ "issue_number": 45,
+ "scheduled_target_cutoff": "2026-12-01T08:00:00+09:00",
+ "research_cutoff": "2026-12-01T04:15:00+09:00",
+ "research_cutoff_utc": "2026-11-30T19:15:00Z",
+ "previous_issue_id": "2026-11-30",
+ "previous_issue_cutoff": "2026-11-30T04:11:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Mistral AI",
+   "date": "2026-11-30",
+   "item": "Mistral AI published Mistral Multimodal Embed, aka Clipstral, on its official blog (Published 2026-11-30T12:00:18Z; read directly this round). It is an open-weight multimodal embedding model that places images, video and multilingual text in one shared embedding space. The model totals 1.24B parameters (vision transformer 409M, video spatio-temporal encoder 50M, text encoder 783M) with an embedding size of 1024. Mistral claims the strongest image/video retrieval among open-weight multimodal models up to 4B parameters, comparing 14 open-weight encoders across 37 benchmarks, and reports 59.7 R@1 on XM3600 (36 languages). Inputs: images at native resolution and aspect ratio, video clips of 16 frames, and multilingual text of unlimited length via a 131k-entry multilingual tokenizer. Weights and inference code are on Hugging Face under Apache 2.0, with a technical report. It runs on a single NVIDIA H100 or H200 and is aimed at on-premise/VPC deployment, with fine-tuning via Mistral Forge. The announcement page lists no API pricing and no preview/GA label. All figures are Mistral's own.",
+   "sources": [
+    "https://mistral.ai/news/mistral-multimodal-embed/"
+   ],
+   "date_only": true,
+   "note": "Official blog read directly; published timestamp 2026-11-30T12:00:18Z is stated on the page. No API price or preview/GA designation appears on the page."
+  },
+  {
+   "vendor": "Ai2 (Allen Institute for AI)",
+   "date": "2026-11-30",
+   "item": "Ai2 released Olmicro, a suite of five fully open base language models (275M, 450M, 810M, 1.4B and 2.7B parameters), announced November 30, 2026 on the Hugging Face blog (allenai) and Ai2's research listing. All five have a 64K-token context and a hybrid architecture of 80% recurrent Gated DeltaNet layers and 20% full-attention layers. Ai2 also published 1,707 intermediate training checkpoints plus the training data, training code and evaluation results, positioning the suite for studying training dynamics with modest compute. By Ai2's own evaluation, the largest 2.7B model averages 56.5 on OlmoBaseEval, close to SmolLM3 3B (56.7), while trained on fewer than half the tokens (5.27T vs 11.2T). The pages read this round describe the suite as fully open but do not name a specific license in the text read.",
+   "sources": [
+    "https://huggingface.co/blog/allenai/olmicro"
+   ],
+   "date_only": true,
+   "note": "Primary announcement is the Hugging Face blog post by allenai dated November 30, 2026, cross-listed on Ai2's research page. A specific license name was not confirmed in the page text read this round and is not asserted."
+  },
+  {
+   "vendor": "IBM",
+   "date": "2026-11-30",
+   "item": "IBM Research published three small open document-model lines on November 30, 2026 (blog Published 2026-11-30T15:00:00Z), all Apache 2.0 and available on Hugging Face. Granite Docling V2 (500M and 2B) converts page images directly into the structured DocLang format; IBM says it beat every other document-conversion model it tested across 9 benchmarks and more than 16,000 pages on its own Docling Benchmark Explorer, with the 2B scoring 96.5 at 3.8 pages/sec on one H100 and the 500M scoring 94.9 at 6 pages/sec. Granite Vision 5.0 4B extracts structured data (schema-specified JSON) from charts, complex tables and form fields, with claimed accuracy gains over 4.1, multi-panel chart support and stronger multilingual handling. Granite Embedding 748M Vision R2 retrieves from page images without OCR, averaging 0.721 nDCG across 8 visual document retrieval benchmarks at 35.3 pages/sec on one H200, per IBM. No API pricing applies (open weights). All figures are IBM's own.",
+   "sources": [
+    "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work"
+   ],
+   "date_only": true,
+   "note": "Official IBM Research blog read via its RSS-dated publication (2026-11-30T15:00:00Z). Benchmark figures are IBM's own Docling Benchmark Explorer measurements."
+  },
+  {
+   "vendor": "Tencent",
+   "date": "2026-11-30",
+   "item": "Tencent launched Hy3D 3.6, its 3D asset generation model, in a company release distributed by PR Newswire (Published 2026-11-30T08:26:00Z, SOURCE Tencent; read directly this round). The release emphasizes higher-quality high-polygon geometry and PBR textures (surface cleanliness, part boundaries, fine detail and material feel). Hy3D 3.6 is offered through the Tencent Cloud TokenHub API and is integrated into Tencent Design Miora, LAP and WorkRally; the release says new users receive 100 free trial credits, but states no per-call API price. No parameter count or license is given, and this version is presented as a hosted service, not open weights. The quality claim rests on Tencent's own blind evaluation by hundreds of professional 3D artists, in which it says Hy3D 3.6 substantially outperformed the compared models.",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html"
+   ],
+   "date_only": true,
+   "note": "Company release via PR Newswire, SOURCE Tencent, published 2026-11-30T08:26:00Z; read directly this round. No parameter count, license or unit price is stated in the release."
+  },
+  {
+   "vendor": "inclusionAI (Ant Group)",
+   "date": "2026-11-30",
+   "item": "inclusionAI released ZwZ2-27B-Qwen3.8 on Hugging Face, dated November 30, 2026 by Local Model Watch from the Hugging Face API (JST); the model card itself carries no date in the text read. It is a 27B vision-language model based on Qwen/Qwen3.8-27B using the Zooming-without-Zooming-v2 (ZwZ2) method, which compares, aggregates and cross-checks visual evidence spread across multiple image regions for multi-step reasoning without using zoom tools at inference time. The native context is 262,144 tokens, extendable to up to 1,000,000 tokens, as organized from the model card by the tracking page. The model card states no license. It is a new repository distinct from the earlier ZwZ2-27B (Qwen3.6-27B base, October 30, 2026).",
+   "sources": [
+    "https://localmodelwatch.tsuchitsuchi.com/en/2026/11/30/inclusionai-zwz2-27b-qwen3-8-2/"
+   ],
+   "date_only": true,
+   "note": "Details are from the Hugging Face model card as read by Local Model Watch (which treats the publisher's card as the primary source); the date is the tracker's HF-API-based JST date, and the card itself was not fetched directly this round. The card states no license."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: official news checked this round shows the latest items dated November 24 (science posts); the latest model item remains the November 17 GPT-6.2 Astra/Sol release. No model announcement dated November 29-30 was confirmed.",
+  "Anthropic: the official newsroom's latest item remains November 9 (Claude Fable 5.2 / Mythos 5.2); no announcement dated November 29-30 was confirmed.",
+  "Google: the Gemini API changelog's latest entry remains November 19, 2026 (Genie 4 GA). Price increases for Gemini 4 Carbon/Argon and automatic routing of Gemini 2.5 models take effect December 1, 2026, but both were pre-announced (November 10 and November 2 entries), so they are not treated as a new release.",
+  "xAI: developer release notes' latest entry remains November 19 (grok-build-0.1 end of life); no November 29-30 model release was confirmed.",
+  "DeepSeek: the official updates page's latest entry remains November 13, 2026; no November 29-30 model release was confirmed.",
+  "Cohere: the latest product launch post remains November 16, 2026; no November 29-30 model release was confirmed.",
+  "ByteDance Seed Audio 1.5: an official Seed blog post exists, but the page text read carries no publication date, so the date could not be confirmed from the primary source this round; not selected.",
+  "DeNA Japanese ASR fine-tunes (3 models): primary sources date the Hugging Face release to November 26, 2026, not November 30; not presented as a new November 30 release.",
+  "KT Mi:dm K 3.0 Pro: catalog listings date to November 5, 2026 and the November 30 item is a domestic announcement reported by Korean media; KT's official release text was not obtained, so it is not selected.",
+  "NVIDIA Nemotron-Labs-Image-30B-A3B: related dates are scattered across November 20-29 and the model card states no release date; not treated as a new release in this window."
+ ]
+}
