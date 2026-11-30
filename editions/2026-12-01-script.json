@@ -1,0 +1,259 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-01-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-01-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-01.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-01.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "714ad36b9600c44cbcb90cf6d86fb710d687e09b2c18cf2a5a556330b6044b44",
+    "backup_sha256": "714ad36b9600c44cbcb90cf6d86fb710d687e09b2c18cf2a5a556330b6044b44",
+    "duration_seconds": 84.0,
+    "file_size_bytes": 1008909,
+    "generated_at_jst": "2026-12-01T04:17+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-01",
+  "issue_id": "2026-12-01",
+  "issue_number": 45,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-11-30T04:11:00+09:00",
+  "previous_issue_id": "2026-11-30",
+  "research_cutoff": "2026-12-01T04:15:00+09:00",
+  "research_cutoff_utc": "2026-11-30T19:15:00Z",
+  "research_file": "../production/2026-12-01-research.json",
+  "scheduled_target_cutoff": "2026-12-01T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 29,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第45号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月1日の確認号です。",
+      "characters": 17
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は、11月30日付の発表が5件です。",
+      "characters": 20
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "まず、MistralのClipstralです。",
+      "characters": 23
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "画像と動画と文章を、同じ場所に埋め込みます。",
+      "characters": 22
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "12億4,000万パラメータの、埋め込みモデルです。",
+      "characters": 26
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みは、Apache 2.0で公開されました。",
+      "characters": 23
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "37のベンチマークで、比べたそうです。",
+      "characters": 19
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "数値は、Mistral自身の測定です。",
+      "characters": 19
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2件目は、Ai2のOlmicroです。",
+      "characters": 19
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "小さいモデルが、5つ出ました。",
+      "characters": 15
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "一番大きくても、27億パラメータです。",
+      "characters": 19
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "学習の途中の記録も、全部公開です。",
+      "characters": 17
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "1,707個のチェックポイントだそうです。",
+      "characters": 21
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "3件目は、IBMのGraniteです。",
+      "characters": 19
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "文書を読む、小さいモデル3系統です。",
+      "characters": 18
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "紙のページを、そのままデータにします。",
+      "characters": 19
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "こちらも、Apache 2.0です。",
+      "characters": 18
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "4件目は、TencentのHy3D 3.6です。",
+      "characters": 24
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "3Dの素材を作るモデルです。",
+      "characters": 14
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "表面の質感が、上がったそうです。",
+      "characters": 16
+    },
+    {
+      "order": 22,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "クラウドのAPIで、提供されます。",
+      "characters": 17
+    },
+    {
+      "order": 23,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "5件目は、inclusionAIのZwZ2です。",
+      "characters": 24
+    },
+    {
+      "order": 24,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "27Bの、視覚言語モデルです。",
+      "characters": 15
+    },
+    {
+      "order": 25,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "画像の証拠を、見比べる手法です。",
+      "characters": 16
+    },
+    {
+      "order": 26,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "ライセンスは、カードに書かれていません。",
+      "characters": 20
+    },
+    {
+      "order": 27,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "どれも、この番組では初めての紹介です。",
+      "characters": 19
+    },
+    {
+      "order": 28,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "性能の数値は、発表元の主張です。",
+      "characters": 16
+    },
+    {
+      "order": 29,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "以上、第45号でした。発表元のページをご確認ください。",
+      "characters": 27
+    }
+  ]
+}
