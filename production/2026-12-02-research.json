@@ -1,0 +1,54 @@
+{
+ "issue_date": "2026-12-02",
+ "issue_number": 46,
+ "scheduled_target_cutoff": "2026-12-02T08:00:00+09:00",
+ "research_cutoff": "2026-12-02T04:11:00+09:00",
+ "research_cutoff_utc": "2026-12-01T19:11:00Z",
+ "previous_issue_id": "2026-12-01",
+ "previous_issue_cutoff": "2026-12-01T04:15:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Amazon Frontier Model Research (Amazon FMR)",
+   "date": "2026-12-01",
+   "item": "Amazon FMR released Ergo, a frontier open-weights model for software engineering and agentic workflows; its Hugging Face model card (read directly this round) gives Release date: December 1, 2026. Ergo is a mixture-of-experts transformer with 1.1T total parameters and 55B active per token, 256 routed experts (8 active per token) plus 1 shared expert, a 1M-token context window, 128K maximum output and a June 2026 knowledge cutoff; it is text-only. Weights are under the Amazon Ergo Open-Weights License (free; run, fine-tune, modify and redistribute under the acceptable use policy), in MXFP4 (626 GB), MXFP8 and BF16 variants, with day-one SGLang and vLLM support. On Amazon Bedrock it is generally available at $1 per 1M input tokens, $0.03 per 1M cached input tokens and $3 per 1M output tokens, at over 400 output tokens/second with zero data retention; a Turbo mode reaching 2,200 tok/s is in limited preview with pricing to be announced. Amazon reports 74.2% on DeepSWE, 31.5% on FrontierSWE v2, 46.2% on Terminal-Bench 4.0 and 65.4% on its internal FMR-Bench AI SWE; unmarked figures are Amazon's own runs, while cells marked with a dagger in the card come from independently run public leaderboards.",
+   "sources": [
+    "https://huggingface.co/Amazon-FMR/Ergo"
+   ],
+   "date_only": true,
+   "note": "Primary source is the official model card on Hugging Face (Amazon-FMR/Ergo), read directly this round; its Model details table states Release date December 1, 2026 and the license name. Bedrock pricing and speed figures are as stated on the card."
+  },
+  {
+   "vendor": "Ai2 (Allen Institute for AI)",
+   "date": "2026-12-01",
+   "item": "Ai2 released DR Tulu 2, an open deep research agent, with DR-Tulu2-4B and the DR-Anything framework for automatically building simulated search training environments; the Hugging Face blog post by allenai (read directly this round) carries Published: 2026-12-01T15:56:55.200Z. The 4B model is trained by reinforcement learning directly from Qwen3.5-4B with no distillation and no supervised fine-tuning on teacher examples, using a 128,000-token context and up to 150 tool calls per attempt. Ai2 says it sets a new state of the art among open deep research agents on 9 of 10 benchmarks, averaging 49.3 across the ten and beating Tongyi DeepResearch with a page summarizer by 9.7 points on average; the only loss is BrowseComp-Plus, 53.1 vs 53.6. Ai2 also reports that training in simulated environments matched or beat live-web training (average 38.2 vs 35.4 on the live web) at far lower search cost ($17.52 vs $4,548 in its experiment). Model weights, methodology, the DR-Anything training infrastructure and the simulated environments are released; it is the second of four 'Beyond the Model' releases. The blog text read does not state a license name or any price.",
+   "sources": [
+    "https://huggingface.co/blog/allenai/dr-tulu2"
+   ],
+   "date_only": false,
+   "note": "Primary announcement is the Hugging Face blog post by allenai, read directly this round; its Published field is 2026-12-01T15:56:55.200Z. No license name or price appears in the post text read."
+  },
+  {
+   "vendor": "NVIDIA",
+   "date": "2026-12-01",
+   "item": "NVIDIA announced a bundle of open models and tools at GTC Washington, D.C.; the newsroom release itself (read directly this round) carries no date line in its text, and the same release distributed via GlobeNewswire is datelined WASHINGTON, Dec. 01, 2026. Nemotron 4 Super will be the first of the new Nemotron 4 open frontier multimodal family for long-running coding and knowledge agents, expected in early 2027 (Ultra and Lightning to follow); NVIDIA claims up to 5x higher throughput across coding, math and multilingual benchmarks, without stating parameter counts. Nemotron 3.5 Decision is a compact 8B open, post-trainable decision model planned for mid-December 2026. CodonFM 5B, a BioNeMo open model developed with the Arc Institute and a 5x scale-up of the previous 1B release, is available now. Alpamayo 2 Edge, a 2B robotics/autonomous-mobility model, is available now with a robotics variant this week; GR00T 2, an open frontier world-action model on Cosmos, is in early access coming soon; a new Kumo Transaction foundation model and blueprint arrive this week; and a Model Risk Bench was introduced with Microsoft and other partners. The release states no license names or prices for these items. All performance figures are NVIDIA's own.",
+   "sources": [
+    "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html"
+   ],
+   "date_only": true,
+   "note": "Newsroom release read directly this round; the page text carries no date, so the December 1, 2026 date is taken from the identical release's GlobeNewswire distribution dateline (WASHINGTON, Dec. 01, 2026). Most items are previews with future availability, not December 1 releases; availability wording follows the release's own Availability section."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: no new model release dated December 1 was confirmed. The official news index's latest item is a December 1 company post (OpenAI and AWS expand partnership at re:Invent) which only says GPT-6.2 Cyber is coming soon to Bedrock; the November 30 item is an essay, not a model release.",
+  "Anthropic: the official newsroom's latest model item remains November 9 (Claude Fable 5.2 / Mythos 5.2); no December 1 model announcement was confirmed.",
+  "Google: the Gemini API changelog's December 1, 2026 entry makes the gemini-2.5-pro / gemini-2.5-flash deprecation and automatic rerouting effective and ends the Gemini 4 Carbon/Argon introductory pricing ($4.00 / $20.00 per 1M input/output). This was pre-announced in the November 2 entry and already noted in issue No.45, so it is not presented as a new release.",
+  "xAI: developer release notes' latest entry remains November 19 (grok-build-0.1 end of life); no December 1 model release was confirmed.",
+  "DeepSeek: the official updates page's latest entry remains November 13, 2026; no December 1 model release was confirmed.",
+  "Cohere: the official release notes fetched show no date for their top items (Embed 5 / Rerank 5 on OpenRouter), so no December 1 date is assigned and nothing is selected.",
+  "StepFun Step 5: official posts are dated December 1 JST in some trackers while OpenRouter lists November 30; the date could not be settled from a single primary source this round, so it is not selected.",
+  "ByteDance Seed TTS 3.0: secondary coverage dates it December 1, but no dated Volcano Engine / Seed primary page was verified this round (the Seed Audio 1.5 dating problem from No.45 is related); not selected.",
+  "Meta AI and Microsoft: no December 1, 2026 model release was found on official pages in this round (Microsoft's MAI models date to November 17-18)."
+ ]
+}
