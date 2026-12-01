@@ -1,0 +1,95 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第46号。Amazon FMRのErgo、Ai2のDR Tulu 2、NVIDIAのオープンモデル群を公式資料で確認。すべて12月1日付の3件です。"><title>AIモデル最新情報ラジオ 第46号｜12月2日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 046 · 2026.12.02</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 046</span><span>確認基準時 2026-12-02 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第46号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 1分8秒</span></div><audio controls preload="metadata" src="../audio/2026-12-02.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-02.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-02-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-02-script.md">台本</a> · <a href="../production/2026-12-02-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：368cb75fb7b06816c64ddc16be9a6c715938b9b2d1123f3cb5e52faa4ae927d5。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 46</p><h1>12月1日付が3件、<br><em>すべて初紹介。</em></h1><p class="dek">Amazon FMRのErgo、Ai2のDR Tulu 2、NVIDIAのオープンモデル群は、すべて2026年12月1日付です。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月1日 04:15 JSTです。今回の確認では、12月1日付の新しい発表として、Amazon FMRのErgo、Ai2のDR Tulu 2、NVIDIAのオープンモデル群の3件を確認しました。いずれもこの号で初めて紹介します。大手のうちOpenAI、Anthropic、Google、xAI、DeepSeek、Cohereについては、この期間の新しいモデル発表は今回確認した範囲では見つかりませんでした。</p>
+
+      <section class="story-section" id="ergo">
+        <h2>Amazon FMR：Ergo</h2>
+        <p>Amazon Frontier Model Research（Amazon FMR）が、オープンウェイトのフロンティアモデルErgoを公開しました。Hugging Faceの公式モデルカードによるもので、カードのModel details表には公開日として2026年12月1日が明記されています。ソフトウェア工学と、エージェント型のワークフローに向けたモデルです。</p>
+        <p>ErgoはMoE（混合専門家）トランスフォーマーで、総パラメータは1.1T（1兆1,000億）、トークンごとに有効になるのは55B（550億）です。専門家の構成は、ルーティングされる256個（トークンごとに8個が有効）と共有の1個で、文脈の窓は1M（100万）トークン、最大出力は128Kトークン、知識の締め切りは2026年6月です。入力はテキストのみです。</p>
+        <p>ライセンスはAmazon Ergo Open-Weights Licenseで、無償で、利用ポリシーに従う範囲で実行、微調整、改変、再配布ができます。重みはMXFP4（ダウンロード626 GB）、MXFP8、BF16の3形式で提供され、SGLangとvLLMが初日から対応します。Amazon Bedrockでは一般提供が始まっており、料金は入力100万トークンあたり1ドル、キャッシュ済み入力は0.03ドル、出力は3ドルです。出力速度は毎秒400トークン超で、データ保持ゼロとされています。毎秒2,200トークンのTurboモードは限定プレビューで、料金は後日発表です。</p>
+        <p>性能については、DeepSWEで74.2%、FrontierSWE v2で31.5%、Terminal-Bench 4.0で46.2%、同社の内部ベンチマークFMR-BenchのAI SWEで65.4%としています。モデルカードでダガー印のない数値はAmazon自身が実行した結果で、ダガー印の付いたものは独立に運用される公開リーダーボードの結果です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/Amazon-FMR/Ergo" target="_blank" rel="noopener">Amazon FMR — Ergo（公式モデルカード）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="dr-tulu-2">
+        <h2>Ai2：DR Tulu 2</h2>
+        <p>Ai2（Allen Institute for AI）が、オープンな深層調査（ディープリサーチ）エージェントDR Tulu 2を発表しました。Hugging Faceブログのallenai投稿によるもので、投稿の公開日時は2026年12月1日15時56分55秒（UTC）です。あわせて、模擬的な検索環境を自動で作る枠組みDR-Anythingも公開されました。</p>
+        <p>モデルDR-Tulu2-4Bは40億パラメータで、蒸留を使わず、教師が作った出力例での教師あり微調整も行わずに、Qwen3.5-4Bから直接、強化学習だけで訓練されています。訓練時の文脈は128,000トークンで、1回の試行あたり最大150回のツール呼び出しを行います。DR-Anythingは、文書の集まりと種になる質問から、訓練用の質問と採点基準、ウェブに似せた文書集合、検索エンジンを自動で組み立て、検索を手元で完結させることで、商用検索APIの費用と制限を避けます。</p>
+        <p>Ai2によれば、DR-Tulu2-4Bはオープンな深層調査エージェントの中で10件中9件のベンチマークで最高水準となり、10件の平均は49.3で、ページ要約器を付けたTongyi DeepResearchを平均9.7点上回りました。唯一及ばなかったのはBrowseComp-Plusで、53.1対53.6です。また、模擬環境での訓練は実ウェブでの訓練と同等以上で、実ウェブ評価の平均は38.2対35.4、検索費用は同社の実験で17.52ドル対4,548ドルだったとしています。モデルの重み、手法、DR-Anythingの訓練基盤、模擬環境が公開され、Ai2の「Beyond the Model」と題した4連続公開の2番目です。今回読んだブログ本文に、ライセンスの具体名と価格の記載はありません。数値はすべてAi2自身のものです。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/blog/allenai/dr-tulu2" target="_blank" rel="noopener">Ai2 — DR Tulu 2（Hugging Faceブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="nvidia-open-models">
+        <h2>NVIDIA：オープンモデル群（Nemotron 4 Superほか）</h2>
+        <p>NVIDIAが、GTC Washington, D.C.で、オープンモデルとツールの束を発表しました。同社のニュースルームの発表文によるものです。なお、ニュースルームの本文には日付の表記がないため、この発表の日付は、同一の発表を配信したGlobeNewswireのデータライン（2026年12月1日、ワシントン）によります。</p>
+        <p>中心は、新しいオープンフロンティア・マルチモーダル系列Nemotron 4です。最初のモデルNemotron 4 Superは、長時間動き続けるコーディングや知識作業のエージェント向けで、提供は2027年初めの予定で、続いてUltraとLightningが出ます。同社は、コーディング、数学、多言語のベンチマークで最大5倍のスループットをうたいますが、パラメータ数は示していません。Nemotron 3.5 Decisionは、8Bの小型の判断モデルで、定義された選択肢から速く正確に選ぶ用途に向け、後訓練が可能で、2026年12月中旬の提供が予定されています。</p>
+        <p>分野別のモデルでは、CodonFM 5Bが提供中です。Arc Instituteと開発したBioNeMoのオープンモデルで、従来の1B版から5倍の規模になりました。Alpamayo 2 Edgeは2Bのロボティクス／自律移動モデルで提供中で、ロボティクス版は今週の提供です。GR00T 2はCosmosの上に作られたオープンなワールドアクションモデルで、早期アクセスが近々始まります。表形式データ向けのKumo Transaction基盤モデルとブループリントは今週の提供で、Microsoftなどと共同のModel Risk Benchも発表されました。発表文に、これらのライセンス名と価格の記載はありません。束の多くは将来の提供予定の予告であり、12月1日に提供が始まったものではありません。数値はすべてNVIDIA自身のものです。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries" target="_blank" rel="noopener">NVIDIA — オープンモデル群（ニュースルーム）</a></li>
+            <li><a href="https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html" target="_blank" rel="noopener">NVIDIA — 同発表のGlobeNewswire配信（日付の確認）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>Mistral AIのClipstral、Ai2のOlmicro、IBMのGranite文書モデル3系統、TencentのHy3D 3.6、inclusionAIのZwZ2-27B-Qwen3.8は第45号で紹介済みです。この号では新しい発表として繰り返していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Amazon FMRの公式モデルカード、Ai2の発表（Hugging Faceブログ）、NVIDIAのニュースルーム発表とそのGlobeNewswire配信を確認しました。OpenAI、Anthropic、Google、xAI、DeepSeek、Cohereの公式ページも確認しました。</p>
+        <p>OpenAIについては、公式ニュースの最新は12月1日付の会社発表（AWSとの提携拡大）で、GPT-6.2 CyberはBedrockへの近日提供とあるのみで、モデルの提供開始ではありません。Anthropicの公式発表のモデルの最新は11月9日付です。GoogleのGemini API変更履歴では、2026年12月1日付のエントリでgemini-2.5-proとgemini-2.5-flashの廃止と自動ルーティングが発効し、Gemini 4 CarbonとArgonの導入価格の期間が終わりました（標準価格は入力／出力100万トークンあたり4.00ドル／20.00ドル）。ただし、これは11月2日のエントリで事前に告知されていたもので、第45号でも触れているため、新しい発表としては数えていません。xAIの開発者リリースノートの最新は11月19日付、DeepSeekの公式更新の最新は11月13日付です。Cohereの公式リリースノートでは、先頭の項目に今回取得したページで日付が示されておらず、12月1日付とは断定できませんでした。</p>
+        <p>選定しなかったものもあります。StepFunのStep 5は、一部の追跡では公式投稿が12月1日（日本時間）とされますが、OpenRouterの記載は11月30日で、一次資料ひとつで日付を確定できませんでした。ByteDanceのSeed TTS 3.0は、二次報道が12月1日付としますが、日付のある一次ページを今回確認できませんでした。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できたモデル発表をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、注記した独立リーダーボード分を除き、発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://huggingface.co/Amazon-FMR/Ergo" target="_blank" rel="noopener">Amazon FMR — Ergo（公式モデルカード）</a></li>
+          <li><a href="https://huggingface.co/blog/allenai/dr-tulu2" target="_blank" rel="noopener">Ai2 — DR Tulu 2（Hugging Faceブログ）</a></li>
+          <li><a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries" target="_blank" rel="noopener">NVIDIA — オープンモデル群（ニュースルーム）</a></li>
+          <li><a href="https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html" target="_blank" rel="noopener">NVIDIA — 同発表のGlobeNewswire配信（日付の確認）</a></li>
+          <li><a href="https://openai.com/news/" target="_blank" rel="noopener">OpenAI News</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">Google Gemini API 変更履歴</a></li>
+          <li><a href="https://docs.anthropic.com/en/release-notes/overview" target="_blank" rel="noopener">Anthropic リリースノート</a></li>
+          <li><a href="https://docs.z.ai/release-notes/new-released" target="_blank" rel="noopener">Z.ai リリースノート</a></li>
+          <li><a href="https://docs.x.ai/developers/release-notes" target="_blank" rel="noopener">xAI リリースノート</a></li>
+          <li><a href="https://docs.mistral.ai/resources/changelogs" target="_blank" rel="noopener">Mistral 変更履歴</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates/" target="_blank" rel="noopener">DeepSeek 更新</a></li>
+          <li><a href="https://docs.cohere.com/changelog" target="_blank" rel="noopener">Cohere 変更履歴</a></li>
+        </ul><p><a href="../production/2026-12-02-research.md">全カバレッジ調査記録</a> · <a href="2026-12-02-script.md">第46号台本</a> · <a href="2026-12-02-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第46号の台本</h2><p><a href="2026-12-02-script.md">台本テキスト</a> · <a href="2026-12-02-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第46号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月2日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、12月1日付の発表が3件です。</p>
+<p><span class="script-speaker">なおと：</span>まず、AmazonのErgoです。</p>
+<p><span class="script-speaker">あかり：</span>1兆1,000億パラメータの、大きなモデルです。</p>
+<p><span class="script-speaker">なおと：</span>実際に動くのは、550億パラメータです。</p>
+<p><span class="script-speaker">あかり：</span>文脈は、100万トークンあります。</p>
+<p><span class="script-speaker">なおと：</span>Bedrockでは、もう使えます。</p>
+<p><span class="script-speaker">あかり：</span>料金は、入力100万トークンで1ドルです。</p>
+<p><span class="script-speaker">なおと：</span>数値は、Amazon自身の測定です。</p>
+<p><span class="script-speaker">あかり：</span>2件目は、Ai2のDR Tulu 2です。</p>
+<p><span class="script-speaker">なおと：</span>調べ物をする、エージェントです。</p>
+<p><span class="script-speaker">あかり：</span>40億パラメータで、蒸留なしです。</p>
+<p><span class="script-speaker">なおと：</span>模擬環境で、強化学習しました。</p>
+<p><span class="script-speaker">あかり：</span>10件中9件で、一番だそうです。</p>
+<p><span class="script-speaker">なおと：</span>数値は、Ai2自身の評価です。</p>
+<p><span class="script-speaker">あかり：</span>3件目は、NVIDIAの発表です。</p>
+<p><span class="script-speaker">なおと：</span>Nemotron 4 Superが、発表されました。</p>
+<p><span class="script-speaker">あかり：</span>提供は、2027年の初めの予定です。</p>
+<p><span class="script-speaker">なおと：</span>8BのDecisionは、12月中旬です。</p>
+<p><span class="script-speaker">あかり：</span>CodonFM 5Bは、もう使えます。</p>
+<p><span class="script-speaker">なおと：</span>どれも、この番組では初めてです。</p>
+<p><span class="script-speaker">あかり：</span>性能の数値は、発表元の主張です。</p>
+<p><span class="script-speaker">なおと：</span>以上、第46号でした。発表元のページをご確認ください。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
