@@ -1,0 +1,224 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-03-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-03-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-03.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-03.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "1c88b9fc42d078070bc7f9741a703f7b6a5ab73b4eb07922e8f7a6a7f63f59b4",
+    "backup_sha256": "1c88b9fc42d078070bc7f9741a703f7b6a5ab73b4eb07922e8f7a6a7f63f59b4",
+    "duration_seconds": 73.17,
+    "file_size_bytes": 879021,
+    "generated_at_jst": "2026-12-03T04:15+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-03",
+  "issue_id": "2026-12-03",
+  "issue_number": 47,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-02T04:11:00+09:00",
+  "previous_issue_id": "2026-12-02",
+  "research_cutoff": "2026-12-03T04:12:00+09:00",
+  "research_cutoff_utc": "2026-12-02T19:12:00Z",
+  "research_file": "../production/2026-12-03-research.json",
+  "scheduled_target_cutoff": "2026-12-03T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 24,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第47号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月3日の確認号です。",
+      "characters": 17
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は、12月2日付の発表が3件です。",
+      "characters": 19
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "まず、GoogleのGemini 4 Liveです。",
+      "characters": 26
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "音声の応答が、3倍以上速くなりました。",
+      "characters": 19
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "最初の音声まで、0.39秒だそうです。",
+      "characters": 19
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "翻訳版のLive Translateもあります。",
+      "characters": 24
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "70を超える言語に対応します。",
+      "characters": 15
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "料金は、公式の価格ページで確認しました。",
+      "characters": 20
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "数値は、Google自身の主張です。",
+      "characters": 18
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "2件目は、Ai2のMolmoWeb 2です。",
+      "characters": 22
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "画面を見て、ブラウザを操作します。",
+      "characters": 17
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "大きさは、40億から270億パラメータです。",
+      "characters": 22
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "強化学習で、成績が上がりました。",
+      "characters": 16
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みと学習データが、公開されています。",
+      "characters": 19
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "数値は、Ai2自身の評価です。",
+      "characters": 15
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "3件目は、Z.aiのGLM-5.4です。",
+      "characters": 20
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "APIの一般提供が、12月2日に始まりました。",
+      "characters": 23
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "モデル自体の発表は、11月23日です。",
+      "characters": 19
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Mistral Cloudでも、使えるようになりました。",
+      "characters": 28
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "文脈は、最大100万トークンです。",
+      "characters": 17
+    },
+    {
+      "order": 22,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "料金は、GLM-5.3と同じです。",
+      "characters": 17
+    },
+    {
+      "order": 23,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "性能の数値は、発表元の主張です。",
+      "characters": 16
+    },
+    {
+      "order": 24,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "以上、第47号でした。発表元のページをご確認ください。",
+      "characters": 27
+    }
+  ]
+}

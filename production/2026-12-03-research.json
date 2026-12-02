@@ -1,0 +1,57 @@
+{
+ "issue_date": "2026-12-03",
+ "issue_number": 47,
+ "scheduled_target_cutoff": "2026-12-03T08:00:00+09:00",
+ "research_cutoff": "2026-12-03T04:12:00+09:00",
+ "research_cutoff_utc": "2026-12-02T19:12:00Z",
+ "previous_issue_id": "2026-12-02",
+ "previous_issue_cutoff": "2026-12-02T04:11:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Google",
+   "date": "2026-12-02",
+   "item": "Google announced Gemini 4 Live and Gemini 4 Live Translate; the official blog post (read directly this round) is dated Dec 02, 2026 with no time or timezone stated. Gemini 4 Live cuts time to first audio by over 3x versus Gemini 3.8 Live, to 0.39 seconds, offers an optional high thinking level, custom voice replication for Tier 3 projects, proactive video in preview via the Gemini Live API, and more than 2,000 preset voices; Google reports a Tau Voice v2 score of 79.6% versus 65.1% for Gemini 3.8 Live. It is available in the Gemini app and rolling out in Search; for developers it is in preview in Antigravity, Google AI Studio and the Gemini Live API; Gemini for business is coming soon. Gemini 4 Live Translate covers more than 70 languages and cuts the initial translation start time nearly in half, from over three seconds to under two; it is rolling out in Google Translate and Google Meet, and for developers via the Gemini Live API and AI Studio. The official Gemini API pricing page (read directly this round) lists API names gemini-4-live and gemini-4-live-translate; paid-tier prices per 1M tokens are, for Gemini 4 Live, input $0.75 (text), $3.00 or $0.005/min (audio), $1.00 or $0.002/min (image/video) and output $4.50 (text), $12.00 or $0.018/min (audio), with a free tier; for Gemini 4 Live Translate, input $3.50 or $0.0053/min (audio) and output $21.00 or $0.0315/min (audio), an effective price of about $0.0368 per minute. The blog and the pricing sections read state no context length and no license. Translation benchmark claims rest on Google's own automated benchmarks (1,500 speech segments, 12 language pairs from FLORAS, ACL 60/60 and MCIF). All performance figures are Google's own claims, not independent verification.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "https://ai.google.dev/gemini-api/docs/pricing"
+   ],
+   "date_only": true,
+   "note": "Primary sources are the official Google blog post and the official Gemini API pricing page, both read directly this round. The blog gives a date only (Dec 02, 2026); no publication time or timezone is stated, and none is inferred."
+  },
+  {
+   "vendor": "Ai2 (Allen Institute for AI)",
+   "date": "2026-12-02",
+   "item": "Ai2 released MolmoWeb 2, a family of open visual web agents; the Hugging Face blog post by allenai (read directly this round) carries Published: 2026-12-02T15:59:23.000Z. Three sizes are released, from 4B to 27B parameters, built on the multimodal Qwen3.5, operating browsers from visual input such as screenshots. Training is two stages of supervised fine-tuning followed by reinforcement learning on live websites, using the MolmoWebMix 2 dataset of about 34,000 browsing trajectories. Ai2 reports that the 27B model perfectly completes 46.0% of Odysseys tasks (ahead of Claude Opus 4.6's reported 44.5%), reaches 75.3% task success on Online-Mind2Web after RL (64.8% after SFT, judged by GPT-6 Luna), 94.2% on WebVoyager, and a 95.5% refusal rate on WebTailBench-Refusals (up from 61.9% after safety examples were added); the 4B model reaches 60.3% on Online-Mind2Web. Model weights, training data, the technical report, the data generation pipeline, training code and the evaluation harness are released. The blog text read states no license name, no price, no API name and no context length. All figures are Ai2's own evaluations.",
+   "sources": [
+    "https://huggingface.co/blog/allenai/molmoweb2"
+   ],
+   "date_only": false,
+   "note": "Primary announcement is the Hugging Face blog post by allenai, read directly this round; its Published field is 2026-12-02T15:59:23.000Z. No license name, price, API name or context length appears in the post text read."
+  },
+  {
+   "vendor": "Z.ai",
+   "date": "2026-12-02",
+   "item": "Z.ai's flagship coding and agentic model GLM-5.4 became generally available via API on December 2, 2026, and joined Mistral Cloud on day zero. The model itself was first announced on November 23, 2026 for the GLM Coding Plan; the December 2 news is the API general availability and the Mistral Cloud offering, not the model's first announcement. Mistral's official news post (read directly this round) carries Published: 2026-12-02T05:19:19.436Z and Updated: 2026-12-02T17:31:57.830Z; Z.ai's official developer documentation for the model was updated 2026-12-02T03:55:56.552Z. GLM-5.4 is the first model on Z.ai's Loop Transformer architecture, reusing the GLM-5 base model's 28 layers across two iterations; Z.ai's documentation describes it as 750B scale (Mistral's table words this as 750B Active Parameters). It supports a context window of up to 1M tokens and up to 128K output tokens, image input, thinking mode, function calling, context caching and structured output. On Mistral Cloud the model ID is zai-glm-5-4, served from EU regional endpoints, at input $1.4, cached input $0.14 and output $4.4 per 1M tokens, the same list pricing as GLM-5.3. Z.ai's own API pricing page lists input $1.4, cached input $0.26 and output $4.4 per 1M tokens. The documents read state no open-weights release or license for GLM-5.4, and Z.ai's documentation carries no benchmark table for the flagship itself; its claim of intelligence comparable to 2T-3T-parameter-class models is Z.ai's own.",
+   "sources": [
+    "https://mistral.ai/news/glm-5-4/",
+    "https://docs.z.ai/guides/llm/glm-5.4",
+    "https://docs.z.ai/guides/overview/pricing"
+   ],
+   "date_only": false,
+   "note": "Primary sources are Mistral's official news post (read directly this round; Published 2026-12-02T05:19:19.436Z) and Z.ai's official developer documentation and pricing page (documentation update 2026-12-02T03:55:56.552Z; prices read on the official pricing page). The model's first announcement was November 23, 2026; only the API availability is dated December 2."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: no new model release in the window. The official Model Release Notes' latest entry is November 24, 2026 (healthcare model configurations); nothing dated December 2 was confirmed.",
+  "Anthropic: the official newsroom's latest model item remains November 9 (Claude Fable 5.2 / Mythos 5.2); research posts in the window are not model releases.",
+  "xAI: the official company timeline and model cards show no December 2 model release (latest model card Grok 4.7, September 21, 2026).",
+  "DeepSeek: the official change log's latest entry remains November 13, 2026; no December 2 model release was confirmed.",
+  "Cohere: the latest model release (Rerank 5) is about 42 days old; no December 2 model release was confirmed.",
+  "Google CellGemma: the official blog post is dated Dec 01, 2026 only, with no time or timezone, and page asset naming suggests a time before this round's window opened, so a December 2 date cannot be established and it is not selected.",
+  "Mistral AI content-authenticity tools: published December 2, 2026, but a watermarking/C2PA marking and detection feature, not a model release; noted in scope only.",
+  "StepFun Step 5: the official announcement was December 1, 02:40 GMT, before this round's window, so it is not a December 2 release.",
+  "Alibaba Qwen-Audio-3.1-Live: announced November 30, 2026, outside the window.",
+  "Microsoft, Apple, Meta AI, Moonshot AI, MiniMax and ByteDance Seed: no model release dated December 2 was confirmed on official pages in this round."
+ ]
+}
