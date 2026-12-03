@@ -1,0 +1,224 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-04-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-04-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-04.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-04.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "582da114875bb2d6cdbfc3fdc571cc9efd00dc967be9b2c4a23f860c9dbbc142",
+    "backup_sha256": "582da114875bb2d6cdbfc3fdc571cc9efd00dc967be9b2c4a23f860c9dbbc142",
+    "duration_seconds": 67.08,
+    "file_size_bytes": 806157,
+    "generated_at_jst": "2026-12-04T04:13+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-04",
+  "issue_id": "2026-12-04",
+  "issue_number": 48,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-03T04:12:00+09:00",
+  "previous_issue_id": "2026-12-03",
+  "research_cutoff": "2026-12-04T04:11:00+09:00",
+  "research_cutoff_utc": "2026-12-03T19:11:00Z",
+  "research_file": "../production/2026-12-04-research.json",
+  "scheduled_target_cutoff": "2026-12-04T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 24,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第48号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月4日の確認号です。",
+      "characters": 17
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は、新しい発表が3件です。",
+      "characters": 15
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "まず、Ai2のMolmo 3です。",
+      "characters": 17
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "画像の奥行きや、面の向きが分かります。",
+      "characters": 19
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "大きさは、40億と80億パラメータです。",
+      "characters": 20
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みは公開され、Apache 2.0です。",
+      "characters": 21
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "数値は、Ai2自身の評価です。",
+      "characters": 15
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "2件目は、MistralのCrashtralです。",
+      "characters": 25
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "車の衝突の変形を、数秒で予測します。",
+      "characters": 18
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今は、パートナー向けのプレビューです。",
+      "characters": 19
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "重みの公開は、来年1月の予定です。",
+      "characters": 17
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "数値は、Mistral自身の評価です。",
+      "characters": 19
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "3件目は、MiniMaxのM4です。",
+      "characters": 18
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "公式の日付表示は、12月4日です。",
+      "characters": 17
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "文脈は、100万トークンです。",
+      "characters": 15
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "料金は、入力が100万トークンで0.8ドルです。",
+      "characters": 24
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "出力は、3.1ドルです。",
+      "characters": 12
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みの公開は、まだ先の予定です。",
+      "characters": 16
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "数値は、MiniMax自身の主張です。",
+      "characters": 19
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "大手各社に、新しいモデル発表はありませんでした。",
+      "characters": 24
+    },
+    {
+      "order": 22,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "確認できた範囲での話です。",
+      "characters": 13
+    },
+    {
+      "order": 23,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "詳しくは、記事と発表元のページをご覧ください。",
+      "characters": 23
+    },
+    {
+      "order": 24,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "以上、第48号でした。",
+      "characters": 11
+    }
+  ]
+}

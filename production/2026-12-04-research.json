@@ -1,0 +1,55 @@
+{
+ "issue_date": "2026-12-04",
+ "issue_number": 48,
+ "scheduled_target_cutoff": "2026-12-04T08:00:00+09:00",
+ "research_cutoff": "2026-12-04T04:11:00+09:00",
+ "research_cutoff_utc": "2026-12-03T19:11:00Z",
+ "previous_issue_id": "2026-12-03",
+ "previous_issue_cutoff": "2026-12-03T04:12:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Ai2 (Allen Institute for AI)",
+   "date": "2026-12-03",
+   "item": "Ai2 released Molmo 3, an open vision-language model family for 3D perception, visual grounding and spatial/embodied reasoning; the Hugging Face blog post by allenai (read directly this round) carries Published: 2026-12-03T15:55:32.523Z. Two sizes, 4B and 8B, are released with open weights; the 8B model card (read via the official Hugging Face API this round) lists license Apache 2.0, base model Qwen/Qwen3-8B, and lastModified 2026-12-03T17:42:56.000Z (the 4B card likewise Apache 2.0, lastModified 2026-12-03T17:42:52.000Z). Training used 22.32 million unique examples in two stages, with 11 new datasets built by Ai2. Ai2 reports Molmo 3 8B scores 83.0 on Depth-Eval versus 62.0 for Gemini 4 Argon, 74.7% of answerable Normal-Eval predictions within 11.25 degrees versus 72.4% for the specialist Metric3D v2, 76.0% on Distance-Eval, and 66.6 on 3D MVP-Eval versus 12.3 for GPT-6 Astra; Molmo 3 4B scores 79.9 F1 on RefDepth-Eval versus 64.1 for Gemini 4 Argon. The blog says weights, training data and training code are released, including a vLLM implementation; Ai2's own Molmo page notes some datasets and code as 'coming soon', so openness of the full package is partial at announcement time. The blog text read states no price, no API name and no context length. All figures are Ai2's own evaluations, several on Ai2-built benchmarks.",
+   "sources": [
+    "https://huggingface.co/blog/allenai/molmo3",
+    "https://huggingface.co/allenai/Molmo3-8B"
+   ],
+   "date_only": false,
+   "note": "Primary announcement is the Hugging Face blog post by allenai, read directly this round; its Published field is 2026-12-03T15:55:32.523Z. License and base model are from the official model cards via the Hugging Face API, read directly this round."
+  },
+  {
+   "vendor": "Mistral AI",
+   "date": "2026-12-03",
+   "item": "Mistral AI announced Mistral Crash Dynamics, aka Crashtral, its first physics foundation model, in the Forged family; Mistral's official news RSS (read directly this round) dates the post Thu, 03 Dec 2026 12:00:09 GMT, and the post itself was read directly this round. Crashtral predicts a vehicle's full crash trajectory in a frontal impact in seconds with millimeter-scale accuracy, and is available as an early preview to customers and partners; open weights are planned for release on Hugging Face in January 2027, so no weights or license are available yet. It was pre-trained on 40,000 full-vehicle crash simulations across eight vehicles, in three sizes from 29M to 1.5B parameters; the largest (1.5B) is the most accurate and, in Mistral's evaluations, beats per-vehicle specialist models by 2.7% on displacement and 4.8% on plastic strain, at parity on stress. It handles production-vehicle meshes of over 20 million nodes, adapts to an unseen truck with 44 simulations versus 108 for the best single-vehicle pre-trained model, and reaches benchmark accuracy on a finer mesh with 18 times fewer simulations than training from scratch. The post states no price, no API name and no context length (not applicable in the LLM sense). All figures are Mistral's own evaluations; Stellantis is evaluating it against its own crash data, and conventional simulation and physical testing remain the basis for validation and certification.",
+   "sources": [
+    "https://mistral.ai/news/mistral-crash-dynamics/"
+   ],
+   "date_only": false,
+   "note": "Primary source is Mistral's official news post, read directly this round; its date is from Mistral's official RSS feed entry (Thu, 03 Dec 2026 12:00:09 GMT)."
+  },
+  {
+   "vendor": "MiniMax",
+   "date": "2026-12-04",
+   "item": "MiniMax introduced MiniMax M4, its flagship natively multimodal model; MiniMax's official investor-relations new-releases page (read directly this round) lists the official blog post under the date Dec 04, 2026 (date only; no time or timezone stated), and the blog post itself was read directly this round and was already public at this round's research cutoff. M4 has 2.74 trillion total parameters with 66 billion active per token and a 1-million-token context window, using MiniMax's new MSA2 sparse attention and MFlashKV in all 68 attention layers. API pricing is $0.80 per million input tokens, $3.10 per million output tokens and $0.05 per million cached input tokens; it is available via the MiniMax API, the M Plan and MiniMax Code. Model weights are NOT yet open: MiniMax says it will continue to open-source the weights after internal and third-party safety evaluations complete, hoping to finish within the next few weeks, so no license is stated yet. MiniMax says certain cybersecurity capabilities were attenuated in the publicly released general-purpose version, with a dedicated Cyber edition to be offered separately to compliant security research institutions. All performance and capability figures are MiniMax's own claims.",
+   "sources": [
+    "https://www.minimax.io/blog/m4",
+    "https://ir.minimax.io/news-events/new-releases"
+   ],
+   "date_only": true,
+   "note": "Primary sources are MiniMax's official blog post and its official IR new-releases listing, both read directly this round. The IR listing gives a date only (Dec 04, 2026); no publication time or timezone is stated, and none is inferred. The blog post was public and readable at this round's cutoff."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: no new model release dated December 3 was confirmed on official pages in the window (Dots expansion and the Grok Build arrangement are product/distribution news, not model releases; the December 2 GPT-6.2 Cyber item predates this window's start in the previous round's coverage scope and is not a December 3 release).",
+  "Anthropic: no new model release dated December 3 was confirmed; the AWS AI Factories item is on-premises deployment of existing Claude models via Bedrock, not a new model, and Claude Code v2.1.335 is a tool update, not a model release.",
+  "Google: the December 2 Gemini 4 Live / Live Translate release was covered in No.47; no new model release dated December 3 was confirmed.",
+  "xAI: no December 3 model release was confirmed on official pages.",
+  "DeepSeek: no December 3 model release was confirmed; December 3 coverage concerns a possible future open-source policy change reported by Bloomberg, not a model release.",
+  "Cohere: no December 3 model release was confirmed (CulturalRiddles is a benchmark release, not a model).",
+  "Mistral AI output marking (watermark/C2PA): a feature announcement, not a model release; noted in scope only.",
+  "Ai2 MolmoWeb 2 and DR Tulu 2: covered in No.47 and No.46 respectively; not reused.",
+  "Microsoft, Apple, Meta AI, Moonshot AI, Alibaba and ByteDance Seed: no model release dated December 3 was confirmed on official pages in this round."
+ ]
+}
