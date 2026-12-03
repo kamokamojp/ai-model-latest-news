@@ -1,0 +1,92 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第48号。Ai2のMolmo 3、MistralのCrashtral、MiniMaxのM4を公式資料で確認。12月3日付2件と、公式表示12月4日付1件です。"><title>AIモデル最新情報ラジオ 第48号｜12月4日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 048 · 2026.12.04</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 048</span><span>確認基準時 2026-12-04 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第48号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 1分7秒</span></div><audio controls preload="metadata" src="../audio/2026-12-04.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-04.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-04-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-04-script.md">台本</a> · <a href="../production/2026-12-04-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：f9bf1c5f62acff2e6283692226c5dddc3c58ffef4d7d8fd7d1c32792b0beb9e3。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 48</p><h1>空間の幾何、衝突の物理、<br><em>そして2.74兆パラメータ。</em></h1><p class="dek">Ai2のMolmo 3とMistralのCrashtralは2026年12月3日付、MiniMaxのM4は公式表示で12月4日付です。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月3日 04:12 JSTです。今回の確認では、新しい発表として、Ai2のMolmo 3、Mistral AIのMistral Crash Dynamics（Crashtral）、MiniMaxのMiniMax M4の3件を確認しました。いずれもこの号で初めて紹介します。Molmo 3とCrashtralは12月3日付、M4はMiniMax公式の表示では12月4日付です。大手のうちOpenAI、Anthropic、Google、xAI、DeepSeek、Cohereについては、この期間の新しいモデル発表は今回確認した範囲では見つかりませんでした。</p>
+
+      <section class="story-section" id="molmo-3">
+        <h2>Ai2：Molmo 3</h2>
+        <p>Ai2（Allen Institute for AI）が、視覚言語モデルの新しいファミリーMolmo 3を発表しました。Hugging Faceブログのallenai投稿によるもので、投稿の公開日時は2026年12月3日15時55分32秒（UTC）です。画像や動画の内容を説明するだけでなく、対象までの距離、面の向き、別のカメラ視点で同じ点がどこに見えるかといった、空間の幾何を理解することに重点を置いたモデルです。</p>
+        <p>公開されたのは40億パラメータの4Bと、80億パラメータの8Bの2つで、重みはオープンです。8Bの公式モデルカードによれば、ライセンスはApache 2.0で、ベースモデルはQwen3-8Bです。訓練は2段階で行われ、固有の学習例は2,232万件です。奥行き、面の向き、多視点の対応付け、空間に関する質問応答などのために、Ai2は11件の新しいデータセットを作りました。</p>
+        <p>Ai2によれば、8BはDepth-Evalで83.0となり、Gemini 4 Argonの62.0を上回りました。Normal-Evalでは、回答可能な点の74.7%が基準の11.25度以内に入り、専門モデルのMetric3D v2の72.4%を上回ったとしています。Distance-Evalは76.0%、3D MVP-Evalは66.6で、GPT-6 Astraの12.3を大きく上回ったとしています。4BはRefDepth-Evalで79.9 F1となり、Gemini 4 Argonの64.1を上回りました。ブログは、重みに加えて学習データと学習コード（vLLM実装を含む）を公開するとしていますが、Ai2自身のMolmoのページでは一部のデータセットとコードが「近日公開」の表記のままです。今回読んだブログ本文に、価格、API名、文脈の長さの記載はありません。数値はすべてAi2自身の評価で、ベンチマークの多くはAi2自身が構築したものです。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/blog/allenai/molmo3" target="_blank" rel="noopener">Ai2 — Molmo 3（Hugging Faceブログ）</a></li>
+            <li><a href="https://huggingface.co/allenai/Molmo3-8B" target="_blank" rel="noopener">Ai2 — Molmo3-8B（公式モデルカード）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="crashtral">
+        <h2>Mistral AI：Mistral Crash Dynamics（Crashtral）</h2>
+        <p>Mistral AIが、初の物理基盤モデルMistral Crash Dynamics（通称Crashtral）を発表しました。同社の公式ニュースによるもので、公式RSSでは2026年12月3日12時00分09秒（GMT）の公開です。専門モデル群Forgedファミリーの新しいモデルで、正面衝突のときに車両の構造がどう変形していくか、その全体の軌跡を数秒で予測します。</p>
+        <p>Crashtralは、8車種について行った40,000件の車両全体の衝突シミュレーションで事前学習され、ある車種で学んだ衝突の物理を、見たことのない車種や、より細かいメッシュへ移せるとしています。モデルは2,900万から15億パラメータまでの3つの大きさで訓練され、最大の15億パラメータ版が最も精度が高く、Mistralの評価では、車種ごとに訓練した専門モデルより変位の誤差が2.7%、塑性ひずみの誤差が4.8%小さく、応力は同等でした。新しいトラックへの適応では44件のシミュレーションで目標の精度に到達し、より細かいメッシュでもゼロから学習する場合の18分の1のシミュレーション数で基準の精度に到達したとしています。2,000万を超えるノードの量産車のメッシュを扱えます。</p>
+        <p>提供は、顧客とパートナー向けのアーリープレビューです。重みの公開は2027年1月にHugging Faceで予定されており、現時点では重みもライセンスも公開されていません。Stellantisが自社の衝突データで評価を始めており、従来のシミュレーションと実車の衝突試験が、検証と認証の基礎であり続けることも明記されています。今回読んだ本文に、価格とAPI名の記載はありません。数値はすべてMistral自身の評価です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://mistral.ai/news/mistral-crash-dynamics/" target="_blank" rel="noopener">Mistral AI — Mistral Crash Dynamics（公式ニュース）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="minimax-m4">
+        <h2>MiniMax：MiniMax M4</h2>
+        <p>MiniMaxが、旗艦モデルMiniMax M4を発表しました。同社の公式IRの新着一覧によるもので、公式ブログ記事の日付は2026年12月4日と表示されています（日付のみで、時刻とタイムゾーンの記載はありません）。ブログ本文は、本号の調査基準時点で公開されていることを直接確認しました。M4は、テキスト、画像、動画、音声を扱うネイティブマルチモーダルモデルです。</p>
+        <p>規模は、総パラメータ2.74兆、そのうちトークンあたり有効なパラメータが660億で、文脈は100万トークンです。新しい疎注意の仕組みMSA2とMFlashKVを68層すべての注意機構に使い、トークンあたりのKVキャッシュの所要量を前の世代の4分の1にしたとしています。強化学習には事前学習の20%相当の計算を使い、28の専門分野のモデルを訓練して1つに統合したとしています。</p>
+        <p>料金は、APIで100万トークンあたり入力0.80ドル、出力3.10ドル、キャッシュ済み入力0.05ドルです。提供はMiniMaxのAPI、M Plan、MiniMax Codeからです。重みはまだ公開されていません。社内と第三者による安全性の評価が終わったあとにオープンソース化を続け、今後数週間以内の完了を目指すとしており、ライセンスの記載もまだありません。一般公開版では一部のサイバーセキュリティ能力を弱めてあり、条件を満たすセキュリティ研究機関には専用のCyber版を別に提供するとしています。性能と能力の数値は、すべてMiniMax自身の主張です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://www.minimax.io/blog/m4" target="_blank" rel="noopener">MiniMax — MiniMax M4（公式ブログ）</a></li>
+            <li><a href="https://ir.minimax.io/news-events/new-releases" target="_blank" rel="noopener">MiniMax — 新着一覧（公式IR）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>GoogleのGemini 4 Live系、Ai2のMolmoWeb 2、Z.aiのGLM-5.4のAPI一般提供は第47号で、Ai2のDR Tulu 2は第46号で紹介済みです。この号では新しい発表として繰り返していません。同じAi2の発表でも、Molmo 3はMolmoWeb 2とは別のモデルファミリーです。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Ai2の発表（Hugging Faceブログと公式モデルカード）、Mistralの公式ニュース、MiniMaxの公式ブログと公式IRの新着一覧を確認しました。OpenAI、Anthropic、Google、xAI、DeepSeek、Cohereの公式ページも確認しました。</p>
+        <p>OpenAIについては、12月3日付の新しいモデル発表は確認できませんでした。Dotsの提供拡大や、Grok BuildでOpenAIのモデルを使い続けられるようになった合意は、製品と提供形態のニュースです。Anthropicについては、AWS AI Factoriesで既存のClaudeモデルを顧客のデータセンターで動かせるようになったことが発表されましたが、新しいモデルではありません。Claude Codeの更新もツールの更新です。Googleの12月2日付の発表は第47号で扱いました。xAIとCohereでは12月3日付のモデル発表は確認できず、CohereのCulturalRiddlesはベンチマークの公開です。DeepSeekについては、同日付の報道は将来のオープンソース方針に関するもので、モデル発表ではありません。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できたモデル発表をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://huggingface.co/blog/allenai/molmo3" target="_blank" rel="noopener">Ai2 — Molmo 3（Hugging Faceブログ）</a></li>
+          <li><a href="https://huggingface.co/allenai/Molmo3-8B" target="_blank" rel="noopener">Ai2 — Molmo3-8B（公式モデルカード）</a></li>
+          <li><a href="https://mistral.ai/news/mistral-crash-dynamics/" target="_blank" rel="noopener">Mistral AI — Mistral Crash Dynamics（公式ニュース）</a></li>
+          <li><a href="https://www.minimax.io/blog/m4" target="_blank" rel="noopener">MiniMax — MiniMax M4（公式ブログ）</a></li>
+          <li><a href="https://ir.minimax.io/news-events/new-releases" target="_blank" rel="noopener">MiniMax — 新着一覧（公式IR）</a></li>
+          <li><a href="https://help.openai.com/en/articles/9624314-model-release-notes" target="_blank" rel="noopener">OpenAI モデルリリースノート</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+          <li><a href="https://x.ai/company" target="_blank" rel="noopener">xAI 会社ページ</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek 更新</a></li>
+          <li><a href="https://cohere.com/blog" target="_blank" rel="noopener">Cohere ブログ</a></li>
+        </ul><p><a href="../production/2026-12-04-research.md">全カバレッジ調査記録</a> · <a href="2026-12-04-script.md">第48号台本</a> · <a href="2026-12-04-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第48号の台本</h2><p><a href="2026-12-04-script.md">台本テキスト</a> · <a href="2026-12-04-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第48号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月4日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、新しい発表が3件です。</p>
+<p><span class="script-speaker">なおと：</span>まず、Ai2のMolmo 3です。</p>
+<p><span class="script-speaker">あかり：</span>画像の奥行きや、面の向きが分かります。</p>
+<p><span class="script-speaker">なおと：</span>大きさは、40億と80億パラメータです。</p>
+<p><span class="script-speaker">あかり：</span>重みは公開され、Apache 2.0です。</p>
+<p><span class="script-speaker">なおと：</span>数値は、Ai2自身の評価です。</p>
+<p><span class="script-speaker">あかり：</span>2件目は、MistralのCrashtralです。</p>
+<p><span class="script-speaker">なおと：</span>車の衝突の変形を、数秒で予測します。</p>
+<p><span class="script-speaker">あかり：</span>今は、パートナー向けのプレビューです。</p>
+<p><span class="script-speaker">なおと：</span>重みの公開は、来年1月の予定です。</p>
+<p><span class="script-speaker">あかり：</span>数値は、Mistral自身の評価です。</p>
+<p><span class="script-speaker">なおと：</span>3件目は、MiniMaxのM4です。</p>
+<p><span class="script-speaker">あかり：</span>公式の日付表示は、12月4日です。</p>
+<p><span class="script-speaker">なおと：</span>文脈は、100万トークンです。</p>
+<p><span class="script-speaker">あかり：</span>料金は、入力が100万トークンで0.8ドルです。</p>
+<p><span class="script-speaker">なおと：</span>出力は、3.1ドルです。</p>
+<p><span class="script-speaker">あかり：</span>重みの公開は、まだ先の予定です。</p>
+<p><span class="script-speaker">なおと：</span>数値は、MiniMax自身の主張です。</p>
+<p><span class="script-speaker">あかり：</span>大手各社に、新しいモデル発表はありませんでした。</p>
+<p><span class="script-speaker">なおと：</span>確認できた範囲での話です。</p>
+<p><span class="script-speaker">あかり：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">なおと：</span>以上、第48号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
