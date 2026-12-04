@@ -55,7 +55,12 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-05.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published",
+    "gh_pages_commit": "1d1e9a8",
+    "main_commit": "fd8c452",
+    "read_back": "passed",
+    "read_back_at_jst": "2026-12-05T04:16+09:00",
+    "read_back_details": "edition page 200 (No.49, Qwen4-35B-A3B, full transcript), top page 200 (No.49 listed), editions/index.json latest=2026-12-05 with exactly one No.49 record (49 issues total, audio_status available), primary/backup MP3 downloaded with SHA-256 b35e0aa8f0e2b46c2b175785c8b0cdc8eadccd499d589b0a66f1bb7c4b7f6242 matching local, ffprobe 24kHz mono ~96kbps, full decode passed; previous issue 2026-12-04 page and audio still 200"
   },
   "research_cutoff": "2026-12-05T04:10:00+09:00",
   "research_cutoff_utc": "2026-12-04T19:10:00Z",
