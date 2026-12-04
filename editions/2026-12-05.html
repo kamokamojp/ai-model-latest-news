@@ -1,0 +1,54 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第49号。Alibaba QwenのQwen4-35B-A3Bを公式資料で確認。公式表示は12月4日付の1件です。"><title>AIモデル最新情報ラジオ 第49号｜12月5日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 049 · 2026.12.05</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 049</span><span>確認基準時 2026-12-05 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第49号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 0分48秒</span></div><audio controls preload="metadata" src="../audio/2026-12-05.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-05.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-05-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-05-script.md">台本</a> · <a href="../production/2026-12-05-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：cdc1602c5058306aec907c5737fce7466167351c7392ee6516db52af5f748ffc。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 49</p><h1>端末で動く、<br><em>100万トークンの開放モデル。</em></h1><p class="dek">Alibaba QwenのQwen4-35B-A3Bは、公式ページの表示で2026年12月4日付です。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月4日 04:11 JSTです。今回の確認では、新しい発表として、Alibaba QwenのQwen4-35B-A3Bの1件だけを確認しました。公式ページの表示では12月4日付です。大手のうちOpenAI、Anthropic、Google、xAI、DeepSeek、Cohereについては、この期間の新しいモデル発表は今回確認した範囲では見つかりませんでした。件数が少ない日ですが、古い発表を新しい発表として繰り返すことはしません。</p>
+
+      <section class="story-section" id="qwen4-35b-a3b">
+        <h2>Alibaba Qwen：Qwen4-35B-A3B</h2>
+        <p>AlibabaのQwenチームが、Qwen4シリーズで初めてのオープンモデルとなるQwen4-35B-A3Bを公開しました。Qwenチームと共同で公開されたHugging Faceの公式ブログと、公式モデルカードによるもので、どちらのページも2026年12月4日付の公開としています（日付のみで、時刻とタイムゾーンの記載はありません）。テキスト、画像、動画を入力してテキストを出す、ネイティブマルチモーダルのMoEモデルです。</p>
+        <p>規模の表記は、2つの公式ページで少し異なります。ブログでは、主パラメータ約350億、トークンあたりに働く有効パラメータが約38億で、これに層ごとのN-gram埋め込み（PLE）の約205億と、複数トークン予測（MTP）の20億が加わり、合計は約560億としています。一方、モデルカードの概要は「35B、有効3B、N-gram埋め込み20B、MTP 2B」と書いています。有効パラメータの数字が食い違うため、この記事では両方をそのまま併記し、どちらかに寄せて統一はしません。</p>
+        <p>構造は40層で、線形注意の一種であるGated DeltaNetとMoEの組を3層、必要な箇所だけを引くQwen Sparse AttentionとMoEの組を1層とする、4層のパターンを10回繰り返します。専門家の総数は256で、トークンごとに経路で選ばれる8つと、共有の1つが働きます。文脈の長さは、モデルカードによればネイティブで1,048,576トークンです。推論の強さはreasoning_effortで切り替えられ、xhigh、high、low、offの4段階で、既定はhighです。</p>
+        <p>ライセンスはApache 2.0で、重みはHugging FaceとModelScopeで公開されています。チェックポイントにはBF16とFP8に加えて、GGUFの量子化版（Q4_K_M、Q6_K、Q8_0）とMLX版があり、Transformers、llama.cpp、vLLM、SGLang、MLX、そしてHugging FaceのInference ProvidersとEndpointsに公開初日から対応します。モデルカードによれば、Qwen CloudでのAPI名はqwen4-35b-a3bです。今回読んだブログとモデルカードのどちらにも、API料金の記載はありませんでした。性能の数値は、モデルカードにQwenチームが公表したもので、カード自身の注記によれば一部のスコアはArtificial AnalysisとMercorのリーダーボードからの引用で、Work360はQwen自身のベンチマークです。数値は発表元の公表であり、今回の確認では独立した検証は得ていません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">Alibaba Qwen — Welcome Qwen 4（Hugging Face公式ブログ）</a></li>
+            <li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">Alibaba Qwen — Qwen4-35B-A3B（公式モデルカード）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>MiniMaxのM4、Ai2のMolmo 3、MistralのCrashtralは第48号で、GoogleのGemini 4 Live系は第47号で紹介済みです。この号では新しい発表として繰り返していません。MiniMaxが12月4日に公開したForge V2.0は、強化学習の計算基盤についての投稿で、モデル発表ではないため選定していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Qwenの発表（Hugging Face公式ブログと公式モデルカード）を直接確認しました。OpenAI、Anthropic、Google、xAI、DeepSeek、Cohereの公式ページも確認しました。</p>
+        <p>OpenAIについては、公式ニュース一覧の最新が12月3日付の安全や会社に関する投稿で、12月4日付のモデル発表は確認できませんでした。Anthropicについては、モデルの最新項目は11月9日付のClaude Fable 5.2とMythos 5.2で、12月4日・5日付の発表は確認できませんでした。GoogleのGemini 4 Liveは公式モデルカードで12月2日付であり、第47号で扱いました。xAIの公式一覧に2026年12月の項目はなく、DeepSeekの公式変更履歴の最新は2026年11月13日です。Cohereのブログ最新は11月13日付の会社ニュースでした。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できたモデル発表をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">Alibaba Qwen — Welcome Qwen 4（Hugging Face公式ブログ）</a></li>
+          <li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">Alibaba Qwen — Qwen4-35B-A3B（公式モデルカード）</a></li>
+          <li><a href="https://help.openai.com/en/articles/9624314-model-release-notes" target="_blank" rel="noopener">OpenAI モデルリリースノート</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+          <li><a href="https://x.ai/company" target="_blank" rel="noopener">xAI 会社ページ</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek 更新</a></li>
+          <li><a href="https://cohere.com/blog" target="_blank" rel="noopener">Cohere ブログ</a></li>
+        </ul><p><a href="../production/2026-12-05-research.md">全カバレッジ調査記録</a> · <a href="2026-12-05-script.md">第49号台本</a> · <a href="2026-12-05-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第49号の台本</h2><p><a href="2026-12-05-script.md">台本テキスト</a> · <a href="2026-12-05-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第49号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月5日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回確認できた新しいモデル発表は、1件です。</p>
+<p><span class="script-speaker">なおと：</span>AlibabaのQwenチームによる、Qwen4-35B-A3Bです。</p>
+<p><span class="script-speaker">あかり：</span>公式ページの日付表示は、12月4日です。</p>
+<p><span class="script-speaker">なおと：</span>テキスト、画像、動画を扱うマルチモーダルモデルです。</p>
+<p><span class="script-speaker">あかり：</span>主パラメータは、約350億です。</p>
+<p><span class="script-speaker">なおと：</span>文脈は、約105万トークンです。</p>
+<p><span class="script-speaker">あかり：</span>重みは、Apache 2.0で公開されています。</p>
+<p><span class="script-speaker">なおと：</span>料金は、公式ページに記載がありませんでした。</p>
+<p><span class="script-speaker">あかり：</span>数値は、Qwenチーム自身の公表です。</p>
+<p><span class="script-speaker">なおと：</span>大手各社に、新しいモデル発表は確認できませんでした。</p>
+<p><span class="script-speaker">あかり：</span>確認できた範囲での話です。</p>
+<p><span class="script-speaker">なおと：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">あかり：</span>以上、第49号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>

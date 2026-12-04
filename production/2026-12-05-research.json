@@ -1,0 +1,38 @@
+{
+ "issue_date": "2026-12-05",
+ "issue_number": 49,
+ "scheduled_target_cutoff": "2026-12-05T08:00:00+09:00",
+ "research_cutoff": "2026-12-05T04:10:00+09:00",
+ "research_cutoff_utc": "2026-12-04T19:10:00Z",
+ "previous_issue_id": "2026-12-04",
+ "previous_issue_cutoff": "2026-12-04T04:11:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Alibaba Qwen",
+   "date": "2026-12-04",
+   "item": "Alibaba's Qwen Team released Qwen4-35B-A3B, the first open model of the Qwen4 series; the official Hugging Face blog post co-published with the Qwen Team (read directly this round) and the official model card Qwen/Qwen4-35B-A3B (read directly this round) both present it as a 4 December 2026 release, date only, with no publication time or timezone stated on either page, and none is inferred. It is a natively multimodal Mixture-of-Experts model taking text, image and video input and producing text. The blog gives ~35B main parameters with ~3.8B active per token, plus ~20.5B Per-Layer N-gram Embedding (PLE) parameters and 2B MTP, ~56B total; the model card's overview instead states 35B with 3B activated plus 20B n-gram embedding and 2B MTP, so the two official pages differ slightly on the active-parameter figure and both are reported without reconciliation. Architecture: 40 layers in a 10x(3x Gated DeltaNet -> MoE, 1x Qwen Sparse Attention -> MoE) pattern; 256 experts with 8 routed + 1 shared activated. Native context length is 1,048,576 tokens per the model card. License is Apache-2.0 with open weights on Hugging Face and ModelScope; checkpoints include BF16, FP8 and GGUF (Q4_K_M / Q6_K / Q8_0) plus MLX builds, with day-0 support in Transformers, llama.cpp, vLLM, SGLang, MLX and Hugging Face Inference Providers/Endpoints. The model card states the API name on Qwen Cloud is qwen4-35b-a3b. Neither the blog nor the model card states API pricing. Benchmark figures are published in the model card by the Qwen Team; the card itself notes some scores are cited from Artificial Analysis and the Mercor leaderboard, and Work360 is Qwen's own benchmark, so the figures are vendor-published, not independently verified in this round.",
+   "sources": [
+    "https://huggingface.co/blog/qwen4",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   ],
+   "date_only": true,
+   "note": "Primary sources are the official Hugging Face blog post (co-published with the Qwen Team) and the official model card, both read directly this round. Both give the release as 4 December 2026, date only; no time or timezone is stated and none is inferred. The blog page was already public and readable before this round's cutoff."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: no new model release dated December 4 was confirmed on the official news index; the newest items are December 3 safety/company posts (e.g. 'How we measure alignment', Dec 3), which are not model releases.",
+  "Anthropic: no new model release dated December 4 or 5 was confirmed on the official newsroom; the newest model item seen is Claude Fable 5.2 / Mythos 5.2 dated November 9.",
+  "Google: Gemini 4 Live / Live Translate is dated 2 December 2026 on the official DeepMind model card and was covered in No.47; the December 3 Gemini API feature post is an API feature, not a new model.",
+  "xAI: no December 2026 item on the official news index; the newest model item is Grok 4.7 dated September 21.",
+  "DeepSeek: the official changelog's newest entry is 2026-11-13; no December 4 entry was confirmed.",
+  "Mistral AI: the newest item is Mistral Crash Dynamics (Crashtral) dated December 3, covered in No.48; nothing newer in the window.",
+  "Cohere: newest blog post is November 13 company news; the newest model post is Rerank 5 dated October 21.",
+  "Meta AI: no December 2026 model release on the official blog.",
+  "Microsoft: the newest Azure blog item is a December 2 platform post, not a model release.",
+  "Moonshot AI: no new announcement in the window; Kimi K3.1 Pro remains the presented flagship (October rollout per secondary sources).",
+  "Ai2: Molmo 3 is dated December 3 and was covered in No.48; nothing newer in the window.",
+  "MiniMax: Forge V2.0 (published 2026-12-04) is a reinforcement-learning infrastructure post, not a model release; MiniMax M4 was covered in No.48.",
+  "ByteDance Seed and Apple ML Research: no model release dated December 4 was confirmed on official pages in this round."
+ ]
+}
