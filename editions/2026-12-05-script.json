@@ -1,0 +1,161 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-05-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-05-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-05.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-05.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "b35e0aa8f0e2b46c2b175785c8b0cdc8eadccd499d589b0a66f1bb7c4b7f6242",
+    "backup_sha256": "b35e0aa8f0e2b46c2b175785c8b0cdc8eadccd499d589b0a66f1bb7c4b7f6242",
+    "duration_seconds": 47.97,
+    "file_size_bytes": 576621,
+    "generated_at_jst": "2026-12-05T04:10+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-05",
+  "issue_id": "2026-12-05",
+  "issue_number": 49,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-04T04:11:00+09:00",
+  "previous_issue_id": "2026-12-04",
+  "research_cutoff": "2026-12-05T04:10:00+09:00",
+  "research_cutoff_utc": "2026-12-04T19:10:00Z",
+  "research_file": "../production/2026-12-05-research.json",
+  "scheduled_target_cutoff": "2026-12-05T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 15,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第49号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月5日の確認号です。",
+      "characters": 17
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回確認できた新しいモデル発表は、1件です。",
+      "characters": 22
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "AlibabaのQwenチームによる、Qwen4-35B-A3Bです。",
+      "characters": 35
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "公式ページの日付表示は、12月4日です。",
+      "characters": 20
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "テキスト、画像、動画を扱うマルチモーダルモデルです。",
+      "characters": 26
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "主パラメータは、約350億です。",
+      "characters": 16
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "文脈は、約105万トークンです。",
+      "characters": 16
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みは、Apache 2.0で公開されています。",
+      "characters": 24
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "料金は、公式ページに記載がありませんでした。",
+      "characters": 22
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "数値は、Qwenチーム自身の公表です。",
+      "characters": 19
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "大手各社に、新しいモデル発表は確認できませんでした。",
+      "characters": 26
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "確認できた範囲での話です。",
+      "characters": 13
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "詳しくは、記事と発表元のページをご覧ください。",
+      "characters": 23
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "以上、第49号でした。",
+      "characters": 11
+    }
+  ]
+}
