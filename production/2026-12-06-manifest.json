@@ -55,7 +55,18 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-06.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "pages_commit": "a591114",
+    "main_commit": "1752431",
+    "read_back": {
+      "edition_url_http": 200,
+      "top_url_http": 200,
+      "audio_primary_http": 200,
+      "audio_backup_http": 200,
+      "audio_sha256_public_matches_local": true,
+      "audio_full_decode_public_copy": "passed",
+      "verified_at_jst": "2026-12-06T04:20+09:00"
+    }
   },
   "research_cutoff": "2026-12-06T04:11:00+09:00",
   "research_cutoff_utc": "2026-12-05T19:11:00Z",
