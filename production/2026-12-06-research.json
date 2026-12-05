@@ -1,0 +1,56 @@
+{
+ "issue_date": "2026-12-06",
+ "issue_number": 50,
+ "scheduled_target_cutoff": "2026-12-06T08:00:00+09:00",
+ "research_cutoff": "2026-12-06T04:11:00+09:00",
+ "research_cutoff_utc": "2026-12-05T19:11:00Z",
+ "previous_issue_id": "2026-12-05",
+ "previous_issue_cutoff": "2026-12-05T04:10:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Amazon FAR (Frontier AI & Robotics)",
+   "date": "2026-12-04",
+   "item": "Amazon's Frontier AI & Robotics (FAR) team introduced FAR-1, a 62B-parameter robotics-native omni base model, in its official blog post 'FAR-1: a robotics-native omni model' (read directly this round; the post itself carries no explicit publication date in the fetched text, and the December 4, 2026 date is the date given for the post by the FAR citation entry (December 2026) and secondary coverage that checked the post on December 4; no publication time or timezone is stated and none is inferred). FAR-1 has two parts: a 1B foundation vision encoder with vision decoders totaling 1B, and a 60B decoder-only Mixture-of-Experts any-to-any 'Omni' transformer handling text, images, segmentation and depth as both input and output, in a fully discrete token formulation that also makes it a world model able to generate future RGB frames with masks and depth. It runs at three inference budgets: fast (vision stack only, 2B), thinking (adds the 60B MoE) and harness (multi-stage, more tools/time). Amazon states it closes the loop from a fresh camera image to a 34-token answer in under 200 ms including image tokenization, and that FAR-1 has already shipped to power about 500 robots in production with Amazon Robotics, with deployment to scale by an order of magnitude next year. Amazon claims state-of-the-art generalist perception (open-vocabulary segmentation, multi-view depth estimation, camera pose estimation) against specialist models and frontier VLMs; all figures are Amazon's own published results in the blog post and technical report, not independently verified in this round. Availability: no public weights, API, price or license is offered; the blog says FAR hopes to make its models generally available in the future, with no date given.",
+   "sources": [
+    "https://far.amazon/blog/far-1-base/",
+    "https://far.amazon/FAR_1_tech_report.pdf"
+   ],
+   "date_only": true,
+   "note": "Primary source is the official Amazon FAR blog post, read directly this round, plus the official technical report PDF it links. The blog page text fetched this round shows no explicit publication date; December 4, 2026 is the date attached to the post by secondary coverage that read it on December 4, 2026 (checked 22:45 CET that day, i.e. after the previous issue's cutoff of 2026-12-05T04:10+09:00), and the report's citation entry is dated December 2026. No time/timezone is inferred."
+  },
+  {
+   "vendor": "Google",
+   "date": "2026-12-03",
+   "item": "Google announced the general availability of MedGemma 2, its open model for health AI developers, on the official Google Research blog dated December 3, 2026 (read directly this round; date only, no time or timezone stated, and none is inferred). This is an older item than this issue's window, included because it had not been covered in any previous issue and remains useful; it is not presented as a new announcement of December 5-6. Built on Gemma 4, MedGemma 2 adds native tool calling (chain-of-thought reasoning with structured function calling) for clinical workflows such as generating SQL/FHIR queries over EHRs, writing code for clinical scores, and grounding answers in cited sources. It comes in two bfloat16 base sizes: 26B MoE (4B active per token, for on-premises hospital servers/private cloud, single 80GB+ GPU) and E4B (for mobile devices and offline workstations; 24GB GPU or 24GB+ Mac, with a mixed-precision 4-bit LiteRT-LM build for phones/tablets/desktops). It is also available in Model Garden on the Gemini platform and supports Transformers, vLLM, Ollama, Unsloth, llama.cpp and MLX. Benchmark improvements over Gemma 4 quoted in the post (e.g. MedAgentBench, AgentEHR, MedCalc-Bench) are Google's own published figures, not independently verified in this round. The post states no API pricing; the model is distributed as an open model under Google's HAI-DEF terms, which the post links but whose full text was not reproduced here.",
+   "sources": [
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+   ],
+   "date_only": true,
+   "note": "Primary source is the official Google Research blog post, read directly this round. Dated December 3, 2026 on the Google Research blog index. Older than this issue's window; explicitly labelled as such in the article and not previously covered (checked Nos.47-49)."
+  },
+  {
+   "vendor": "Black Forest Labs",
+   "date": "2026-12-03",
+   "item": "Black Forest Labs introduced FLUX 3.1 Image, its image generation and editing model, in its official blog post (read directly this round) and official release notes (docs updated 2026-12-03T17:56:21Z); secondary coverage dates the launch December 3, 2026, and no publication time/timezone is stated on the blog page itself, so none is inferred. This is an older item than this issue's window, included because it had not been covered in any previous issue; it is not presented as a new announcement of December 5-6. FLUX 3.1 Image is generally available in Image Studio and via the BFL API (POST /v1/flux-3.1-image) in two modes with the same features: fast at $0.015 per image at 1 MP and quality at $0.030 per image at 1 MP, input images included in both prices; the release notes state launch promotional discounts apply automatically (50% off December 3-17, 2026; 25% off December 17-31, 2026), with per-image billing at the nearest megapixel tier up to 16 MP (4K). The blog claims generation/editing from 1 MP in about 3 seconds to 16 MP in under 15 seconds, mask-based editing, hex-colour and bounding-box control, in-image text editing, and a 14-place rise over FLUX 3 in third-party Elo rankings, above Nano Banana 2.1; these speed and ranking figures are Black Forest Labs' own published claims, not independently verified in this round. Companies can license FLUX weights for fine-tuning; the blog post does not announce open weights for FLUX 3.1 itself.",
+   "sources": [
+    "https://bfl.ai/blog/flux-3-1",
+    "https://docs.bfl.ml/release-notes"
+   ],
+   "date_only": true,
+   "note": "Primary sources are the official Black Forest Labs blog post and official release notes, both read directly this round. Launch dated December 3, 2026 by the release notes' update stamp and secondary coverage. Older than this issue's window; explicitly labelled as such in the article and not previously covered (checked Nos.47-49)."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: the newest official news item is a December 5, 2026 joint statement with Anthropic on recent advances in cryptography (security), which is not a model release; no new model release dated December 5 was confirmed on the official news index.",
+  "Anthropic: no new model release dated December 5 or 6 was confirmed on the official newsroom; the newest model item remains Claude Fable 5.2 / Mythos 5.2 dated November 9. The December 5 cryptography item is a joint statement, not a model release.",
+  "Google: apart from MedGemma 2 (December 3, selected above as a clearly-dated older item), the newest Google Research blog item is a December 4 research post on commitment tuning, which is not a model release; Gemini 4 Live / Live Translate was covered in No.47.",
+  "xAI: no December 2026 item on the official company page; the newest model item is Grok 4.7 dated September 21.",
+  "DeepSeek: the official changelog's newest entry remains 2026-11-13; no December 5 entry was confirmed. December coverage of a possible future open-source download policy is a policy report, not a model release, and was not confirmed on the official changelog this round.",
+  "Mistral AI: the newest official news item remains Mistral Crash Dynamics (Crashtral), covered in No.48; nothing newer in the window.",
+  "Cohere: no new model release was confirmed on the official blog this round; the newest product items remain previously seen ones (Rerank 5 etc.).",
+  "Alibaba Qwen: Qwen4-35B-A3B was covered in No.49; nothing newer in the window.",
+  "MiniMax: Forge V2.0 is a reinforcement-learning infrastructure post (noted in No.49), and MiniMax M4 was covered in No.48; nothing newer in the window.",
+  "Meta AI, Microsoft, Moonshot AI, Ai2, ByteDance Seed, Apple ML Research: no model release dated December 5 was confirmed on official pages in this round."
+ ]
+}

@@ -1,0 +1,203 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-06-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-06-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-06.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-06.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "f2382614875c5b39b637c0aac7bc3e0cc1cec69c3e7e52ef72c075deb11ddceb",
+    "backup_sha256": "f2382614875c5b39b637c0aac7bc3e0cc1cec69c3e7e52ef72c075deb11ddceb",
+    "duration_seconds": 70.6,
+    "file_size_bytes": 848205,
+    "generated_at_jst": "2026-12-06T04:13+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-06",
+  "issue_id": "2026-12-06",
+  "issue_number": 50,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-05T04:10:00+09:00",
+  "previous_issue_id": "2026-12-05",
+  "research_cutoff": "2026-12-06T04:11:00+09:00",
+  "research_cutoff_utc": "2026-12-05T19:11:00Z",
+  "research_file": "../production/2026-12-06-research.json",
+  "scheduled_target_cutoff": "2026-12-06T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 21,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第50号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月6日の確認号です。",
+      "characters": 17
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は3件です。まず、Amazonのロボット向けモデル、FAR-1です。",
+      "characters": 36
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "公式ブログは、12月4日付とされています。",
+      "characters": 21
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "全体で620億パラメータの基盤モデルです。",
+      "characters": 21
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "画像やテキスト、深度などをまとめて扱います。",
+      "characters": 22
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "すでに、約500台の実働ロボットで使われています。",
+      "characters": 25
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "外部向けの公開は、まだありません。",
+      "characters": 17
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "次は、少し前の発表です。Googleの医療向けモデル、MedGemma 2です。",
+      "characters": 40
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "公式ブログの日付は、12月3日です。",
+      "characters": 18
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "医療データ向けのツール呼び出しに対応しました。",
+      "characters": 23
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "大きい版と、端末向けの小さい版があります。",
+      "characters": 21
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "3件目は、画像生成のFLUX 3.1 Imageです。",
+      "characters": 27
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Black Forest Labsの発表で、日付は12月3日です。",
+      "characters": 33
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "1メガピクセルの画像を、約3秒で作れます。",
+      "characters": 21
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "料金は、1枚0.015ドルからです。",
+      "characters": 18
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "数値は、いずれも発表元の公表です。",
+      "characters": 17
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "大手各社に、新しいモデル発表は確認できませんでした。",
+      "characters": 26
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "確認できた範囲での話です。",
+      "characters": 13
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "詳しくは、記事と発表元のページをご覧ください。",
+      "characters": 23
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "以上、第50号でした。",
+      "characters": 11
+    }
+  ]
+}
