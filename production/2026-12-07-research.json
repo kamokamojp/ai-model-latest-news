@@ -1,0 +1,54 @@
+{
+ "issue_date": "2026-12-07",
+ "issue_number": 51,
+ "scheduled_target_cutoff": "2026-12-07T08:00:00+09:00",
+ "research_cutoff": "2026-12-07T04:10:00+09:00",
+ "research_cutoff_utc": "2026-12-06T19:10:00Z",
+ "previous_issue_id": "2026-12-06",
+ "previous_issue_cutoff": "2026-12-06T04:11:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Amazon",
+   "date": "2026-12-04",
+   "item": "Amazon released Chronos-3, its time series foundation model that can be steered with natural language, in the official Amazon Science blog post 'Introducing Chronos-3: Steering forecasts with natural language' (read directly this round; the post carries an explicit publication timestamp of 2026-12-04T21:43:06.871Z). It was not covered in No.50 or any earlier issue, so it is introduced here with its date stated; it is not presented as an announcement of December 6-7. Chronos-3 comes in five sizes (Tiny, Mini, Small, Base, Large); Amazon states even the smallest outperforms Chronos-2, that Base is more accurate than Chronos-2 on 90% of the benchmark tasks shown, and that Large ranks first on the fev-bench, GIFT-Eval and TIME benchmarks among the models Amazon evaluated. A text encoder (a frozen Qwen3-Embedding-0.6B) turns templated statements into prefix tokens; at inference a large language model translates domain context into that restricted vocabulary. On Amazon's new fev-text benchmark, text context reduced forecast error by about 30% on average, and with Claude Opus 5.5 as translator Chronos-3 ran about 12 times faster than having Opus 5.5 revise the forecast (about $27 versus about $1,120 per 1,000 forecasts at Amazon Bedrock on-demand pricing as of December 2026). Chronos-3 also natively forecasts the total, maximum or minimum over a horizon with uncertainty. All figures are Amazon's own published results, not independently verified in this round. Availability: open weights under the Apache 2.0 license; the blog post itself states no per-size parameter counts and no hosted API price for Chronos-3 itself, and none is inferred here.",
+   "sources": [
+    "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+   ],
+   "date_only": false,
+   "note": "Primary source is the official Amazon Science blog post, read directly this round, including its explicit Published timestamp 2026-12-04T21:43:06.871Z (2026-12-05 06:43 JST). The post fell inside No.50's research window but was not selected or mentioned there; this issue introduces it as a dated, previously uncovered item, not as a new announcement."
+  },
+  {
+   "vendor": "Fish Audio",
+   "date": "2026-12-02",
+   "item": "Fish Audio released its S3 Pro text-to-speech model and the Transcribe 2 speech-to-text series, recorded in the official Fish Audio documentation changelog dated December 2, 2026 (read directly this round; date only, no time or timezone stated, and none is inferred). This is an older item than this issue's window, included because it had not been covered in any previous issue; it is not presented as a new announcement of December 6-7. S3 Pro (model ID s3-pro) is the TTS model Fish Audio now recommends: the changelog states it is tied for #1 overall on the Artificial Analysis Speech Arena, #1 on Artificial Analysis Pronunciation Robustness, scores 100% on the Cekura TTS benchmark, and has a median server-side time to first audio of about 40 ms with latency 'low'; it costs $15.00 per million UTF-8 bytes, and a free tier s3-pro-free offers the same model at $0 for testing under fair-use limits. Transcribe 2 comprises transcribe-2-pro for recordings (POST /v1/asr) and transcribe-stream-2 for live voice agents, at launch prices through December 31, 2026 of $0.06 per audio hour (then $0.16) and $0.12 per session hour (then $0.26) respectively; the older transcribe-1 and S1 are deprecated and retire on December 31, 2026, with requests then served by the new models. The benchmark rankings quoted are Fish Audio's own published claims, not independently verified in this round.",
+   "sources": [
+    "https://docs.fish.audio/developer-guide/getting-started/changelog"
+   ],
+   "date_only": true,
+   "note": "Primary source is the official Fish Audio documentation changelog, read directly this round, entries dated December 2, 2026 (S3 Pro, S3 Pro Free, Transcribe 2, and the two retirement notices). Older than this issue's window; explicitly labelled as such and not previously covered."
+  },
+  {
+   "vendor": "Mistral AI",
+   "date": "2026-11-30",
+   "item": "Mistral AI released Mistral Multimodal Embed (codename Clipstral), an open-weight multimodal embedding model, with the official model card on Hugging Face under the mistralai organisation (read directly this round). Secondary coverage and the linked technical paper date the release November 30, 2026; the model card itself carries no explicit publication date, so no time or timezone is inferred. This is an older item than this issue's window, included because it had not been covered in any previous issue; it is not presented as a new announcement of December 6-7. Clipstral is a 1.24B-parameter dual encoder (vision transformer 409M, spatio-temporal video encoder 50M, text tower 783M) that embeds images, videos and multilingual text into one shared 1,024-dimensional space for retrieval, zero-shot classification and dataset curation. Images are processed at native resolution and aspect ratio (stable from 224 to 1036 px), videos from 16 frames per clip, and Mistral states large collections can be indexed on a single NVIDIA H100. In Mistral's own zero-shot comparison across 37 benchmarks against 13 open-weight encoders up to 4B parameters, Clipstral scored best on image retrieval (80.2 R@1) and video retrieval (64.0) and reached 59.7 R@1 on the multilingual XM3600 benchmark (36 languages); these are Mistral's own published figures, not independently verified in this round. Scope limits stated on the card: documents, OCR-heavy content and code are out of scope, and each input is embedded on its own. License: Apache License 2.0 open weights; the card states no hosted API price.",
+   "sources": [
+    "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+   ],
+   "date_only": true,
+   "note": "Primary source is Mistral AI's official Hugging Face model card for mistralai/Mistral-Multimodal-Embed-1B, read directly this round (card crawled 2026-12-03). Release dated November 30, 2026 by secondary coverage of Mistral's announcement and the arXiv paper (2611.40240); the card itself shows no publication date. Older than this issue's window; explicitly labelled as such and not previously covered."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: the newest official items in the window are the December 5 joint statement with Anthropic on cryptography and a December 6 post on measuring alignment; neither is a model release, and no new model release dated December 6 was confirmed on the official news index.",
+  "Anthropic: no new model release dated December 6 was confirmed on the official newsroom; the December 5 cryptography item is a joint statement, not a model release, and the newest model item remains Claude Fable 5.2 / Mythos 5.2 dated November 9.",
+  "Google: no new model release dated December 6 was confirmed on official pages in this round; MedGemma 2 was covered in No.50 and Gemini 4 Live / Live Translate in No.47.",
+  "xAI: Grok 4.8 appears only as a teaser/expected release in secondary coverage; no official xAI release was confirmed, and the newest official model item remains Grok 4.7 dated September 21.",
+  "DeepSeek: the official changelog's newest entry remains 2026-11-13; no December 6 entry was confirmed.",
+  "Mistral AI: apart from Clipstral (November 30, selected above as a clearly-dated older item), the newest official model item remains Mistral Crash Dynamics (Crashtral), covered in No.48. Z.ai's GLM-5.4 becoming available on Mistral Cloud is a hosting listing of another vendor's model, not a Mistral model release.",
+  "Cohere: no new model release was confirmed on the official blog this round.",
+  "Microsoft: the seven MAI models recirculated in December 6 roundups were announced at Build 2026 in June 2026, not in this window, and are not presented as new.",
+  "Amazon: FAR-1 was covered in No.50; Chronos-3 is selected above as a previously uncovered dated item.",
+  "Alibaba Qwen, MiniMax, Meta AI, Moonshot AI, Ai2, ByteDance Seed, Apple ML Research: no model release dated December 6 was confirmed on official pages in this round; Qwen4-35B-A3B was covered in No.49 and MiniMax M4 in No.48."
+ ]
+}
