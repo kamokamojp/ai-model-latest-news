@@ -1,0 +1,84 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第51号。Amazon Chronos-3、Fish Audio S3 Pro／Transcribe 2、Mistral AI Clipstralを公式資料で確認。いずれも過去号未紹介分で、発表日は12月4日、12月2日、11月30日です。"><title>AIモデル最新情報ラジオ 第51号｜12月7日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 051 · 2026.12.07</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 051</span><span>確認基準時 2026-12-07 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第51号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 1分5秒</span></div><audio controls preload="metadata" src="../audio/2026-12-07.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-07.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-07-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-07-script.md">台本</a> · <a href="../production/2026-12-07-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：e48263c1de0451e711bbd75ecc7b9252ba6d698e98efa29238c96b7077206cd6。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 51</p><h1>予測に、言葉で<br><em>指示を出す。</em></h1><p class="dek">AmazonのChronos-3は、文章のメモで調整できる時系列モデルです。あわせてFish Audioの音声モデルと、MistralのClipstralを紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月6日 04:11 JSTです。今回の確認では、OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral、Cohereといった大手の公式ページで、この期間の新しいモデル発表は今回確認した範囲では見つかりませんでした。そのため今回は、過去号で未紹介だった発表3件（AmazonのChronos-3、Fish AudioのS3 ProとTranscribe 2、Mistral AIのClipstral）を、それぞれの発表日を明記して紹介します。いずれも新しい発表として扱うことはしません。</p>
+
+      <section class="story-section" id="chronos-3">
+        <h2>Amazon：Chronos-3</h2>
+        <p>Amazonは、時系列予測の基盤モデルChronos-3を、Amazon Scienceの公式ブログで公開しました。ブログには公開時刻として2026年12月4日21:43 UTCの明示があります。第50号の調査範囲に含まれていたものの未紹介だったため、ここで日付を明記して紹介します。12月6日から7日の新しい発表ではありません。</p>
+        <p>Chronos-3の特徴は、自然言語で予測を調整できることです。祝日や方針の変更、イベントの告知、運用メモといった、数値化しにくい文脈を文章で渡せます。凍結したテキストエンコーダが定型文を接頭トークンへ変換し、時系列トークンとあわせて処理します。推論の際は、大規模言語モデルが利用者の文脈をこの制限語彙へ翻訳します。</p>
+        <p>大きさはTiny、Mini、Small、Base、Largeの5種類です。Amazonによれば、最小のTinyでも前世代のChronos-2を上回り、Baseは掲載したベンチマーク課題の90％でChronos-2より高精度で、Largeはfev-bench、GIFT-Eval、TIMEの3つのベンチマークで、Amazonが評価したモデルの中で首位でした。新しい評価fev-textでは、テキストを併せると予測誤差が平均で約30％減り、Claude Opus 5.5を翻訳役に使う構成は、Opus 5.5に予測そのものを修正させるより約12倍速く、費用は1,000件の予測で約27ドル対約1,120ドル（2026年12月時点のAmazon Bedrockオンデマンド価格）だとしています。また、予測期間全体の合計・最大・最小を、不確実性の目安つきで直接予測できます。これらの数値はすべてAmazon自身の公表であり、今回の確認では独立した検証は得ていません。重みはApache 2.0ライセンスで公開されています。ブログ本文には、サイズ別のパラメータ数や、Chronos-3自体のホスト型API料金の記載はありません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language" target="_blank" rel="noopener">Amazon — Introducing Chronos-3（Amazon Science公式ブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="fish-audio">
+        <h2>Fish Audio：S3 ProとTranscribe 2</h2>
+        <p>Fish Audioは、音声合成モデルS3 Proと、音声認識シリーズTranscribe 2を、公式ドキュメントの変更履歴で発表しました。変更履歴の日付は2026年12月2日です（日付のみで、時刻とタイムゾーンの記載はありません）。過去号で未紹介だったため、日付を明記して紹介します。新しい発表ではありません。</p>
+        <p>S3 Pro（モデルIDは s3-pro）は、同社が現在推奨する読み上げモデルです。変更履歴によれば、Artificial AnalysisのSpeech Arenaで首位タイ、発音の堅牢性の評価で1位、CekuraのTTSベンチマークで100％の正確さで、低遅延設定ではサーバ側の初音までの中央値が約40ミリ秒です。料金は100万UTF-8バイトあたり15ドルで、テストや試作用には、同じモデルをフェアユースの範囲で0ドルにする s3-pro-free も用意されています。</p>
+        <p>Transcribe 2は2モデルからなります。録音向けの transcribe-2-pro は従来と同じ形式で言語のヒントや固有名詞の指定ができ、ライブ音声エージェント向けの transcribe-stream-2 は発話の区切り検出を備えます。発売価格は2026年12月31日までで、前者が1音声時間あたり0.06ドル（以後0.16ドル）、後者が1セッション時間あたり0.12ドル（以後0.26ドル）です。旧モデルのtranscribe-1とS1は2026年12月31日に廃止され、以後は新しいモデルが処理を引き継ぎます。順位などの数値は同社自身の公表であり、今回の確認では独立した検証は得ていません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://docs.fish.audio/developer-guide/getting-started/changelog" target="_blank" rel="noopener">Fish Audio — Changelog（公式ドキュメント）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="clipstral">
+        <h2>Mistral AI：Clipstral</h2>
+        <p>Mistral AIは、マルチモーダル埋め込みモデルMistral Multimodal Embed（開発名Clipstral）を公開しました。一次資料として、Hugging FaceのMistral公式モデルカードを直接確認しました。発表日は二次報道と技術論文が2026年11月30日としており、モデルカード自体に公開日の明示はないため、時刻とタイムゾーンは補っていません。過去号で未紹介だったため、日付を明記して紹介します。新しい発表ではありません。</p>
+        <p>Clipstralは全体で12.4億パラメータのデュアルエンコーダです。内訳は視覚トランスフォーマー4.09億、時空間ビデオエンコーダ0.5億、テキストタワー7.83億で、画像、動画、多言語テキストを共通の1,024次元の空間へ埋め込みます。用途は、文章から画像や動画を探す検索（とその逆）、画像を手がかりにした視覚検索、ゼロショット分類、データセットの重複除去などです。</p>
+        <p>画像は本来の解像度と縦横比のまま処理され、224から1036ピクセルまで精度が安定し、動画は1クリップ16フレームから埋め込みを作ります。大規模なコレクションもNVIDIA H100 1基で索引化できるとしています。40億パラメータ以下のオープンモデル13種と比べた37件のゼロショット評価（Mistral自身の実施）では、画像検索で80.2、動画検索で64.0と最良の成績で、多言語のXM3600（36言語）では59.7でした。これらはMistral自身の公表であり、今回の確認では独立した検証は得ていません。対象は自然な画像と動画で、文書、文字認識の多い内容、コードは対象外です。各入力は1件ずつ処理されます。ライセンスはApache 2.0のオープンウェイトで、モデルカードにホスト型APIの料金記載はありません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B" target="_blank" rel="noopener">Mistral AI — Mistral Multimodal Embed / Clipstral（公式モデルカード）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>Amazon FARのFAR-1、GoogleのMedGemma 2、Black Forest LabsのFLUX 3.1 Imageは第50号で、Alibaba QwenのQwen4-35B-A3Bは第49号で、MistralのCrashtralは第48号で紹介済みです。この号では新しい発表として繰り返していません。12月6日のまとめ記事で再び取り上げられたMicrosoftのMAIモデル7種は、2026年6月のBuild 2026での発表であり、新しい発表としては扱っていません。OpenAIとAnthropicの暗号技術に関する共同声明も、モデル発表ではないため選定していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Chronos-3の発表（Amazon Science公式ブログ）、Fish AudioのS3 ProとTranscribe 2（公式ドキュメント変更履歴）、Clipstral（Mistral AI公式モデルカード）を直接確認しました。OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral、Cohereの公式ページも確認しました。</p>
+        <p>OpenAIについては、窓内の最新公式項目が暗号技術に関する共同声明とアラインメント測定の投稿で、モデル発表は確認できませんでした。Anthropicについては、モデルの最新項目は11月9日付のClaude Fable 5.2とMythos 5.2のままです。Googleの公式ページでも12月6日付の新しいモデル発表は確認できませんでした。xAIのGrok 4.8は二次報道上の予告にとどまり、公式発表は確認できていません。DeepSeekの公式変更履歴の最新は2026年11月13日です。Cohereのブログにも新しいモデル発表は確認できませんでした。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できたモデル発表をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language" target="_blank" rel="noopener">Amazon — Introducing Chronos-3（Amazon Science公式ブログ）</a></li>
+          <li><a href="https://docs.fish.audio/developer-guide/getting-started/changelog" target="_blank" rel="noopener">Fish Audio — Changelog（公式ドキュメント）</a></li>
+          <li><a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B" target="_blank" rel="noopener">Mistral AI — Mistral Multimodal Embed / Clipstral（公式モデルカード）</a></li>
+          <li><a href="https://openai.com/news/" target="_blank" rel="noopener">OpenAI ニュース</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+          <li><a href="https://x.ai/company" target="_blank" rel="noopener">xAI 会社ページ</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek 更新</a></li>
+          <li><a href="https://cohere.com/blog" target="_blank" rel="noopener">Cohere ブログ</a></li>
+        </ul><p><a href="../production/2026-12-07-research.md">全カバレッジ調査記録</a> · <a href="2026-12-07-script.md">第51号台本</a> · <a href="2026-12-07-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第51号の台本</h2><p><a href="2026-12-07-script.md">台本テキスト</a> · <a href="2026-12-07-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第51号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月7日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、過去号で未紹介だった3件を紹介します。</p>
+<p><span class="script-speaker">なおと：</span>まず、Amazonの時系列モデル、Chronos-3です。</p>
+<p><span class="script-speaker">あかり：</span>公式ブログの公開は、12月4日です。</p>
+<p><span class="script-speaker">なおと：</span>文章のメモで、予測を調整できるのが特徴です。</p>
+<p><span class="script-speaker">あかり：</span>大きさは5種類で、重みは公開されています。</p>
+<p><span class="script-speaker">なおと：</span>数値は、Amazon自身の公表です。</p>
+<p><span class="script-speaker">あかり：</span>次は、Fish Audioの音声モデルです。</p>
+<p><span class="script-speaker">なおと：</span>発表は12月2日付です。</p>
+<p><span class="script-speaker">あかり：</span>読み上げのS3 Proと、文字起こしのTranscribe 2です。</p>
+<p><span class="script-speaker">なおと：</span>料金は、文字数や音声の時間で決まります。</p>
+<p><span class="script-speaker">あかり：</span>3件目は、Mistralの埋め込みモデル、Clipstralです。</p>
+<p><span class="script-speaker">なおと：</span>発表は、11月30日とされています。</p>
+<p><span class="script-speaker">あかり：</span>画像と動画、文章を、同じ検索の仕組みで扱えます。</p>
+<p><span class="script-speaker">なおと：</span>重みは、Apache 2.0で公開されています。</p>
+<p><span class="script-speaker">あかり：</span>大手各社の新しいモデル発表は、確認できませんでした。</p>
+<p><span class="script-speaker">なおと：</span>確認できた範囲での話です。</p>
+<p><span class="script-speaker">あかり：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">なおと：</span>以上、第51号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
