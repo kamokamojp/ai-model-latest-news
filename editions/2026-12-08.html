@@ -1,0 +1,82 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第52号。Cohere Transcribe 2／Transcribe 2 Nanoを公式資料で確認（12月7日付）。あわせて未紹介分のNVIDIA Nemotron-3.5-Bolt-E2B（12月4日）とMicrosoft MAI-Transcribe-2.5（12月3日）を紹介。"><title>AIモデル最新情報ラジオ 第52号｜12月8日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 052 · 2026.12.08</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 052</span><span>確認基準時 2026-12-08 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第52号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 0分59秒</span></div><audio controls preload="metadata" src="../audio/2026-12-08.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-08.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-08-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-08-script.md">台本</a> · <a href="../production/2026-12-08-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：b3d712d4b29b196cbdbb98d70b308f7bf5a48b6de9b172e4764978e03cf89572。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 52</p><h1>声を、正確に<br><em>文字へ変える。</em></h1><p class="dek">Cohereの新しい文字起こしモデルTranscribe 2を紹介します。あわせてNVIDIAの小型モデルと、Microsoftの文字起こしモデルを日付明記で紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月7日 04:10 JSTです。今回の確認で、前号の基準時以降の新しい公式モデル発表として確認できたのは、CohereのTranscribe 2とTranscribe 2 Nano（12月7日付）の1件だけでした。あわせて、過去号で未紹介だったNVIDIAのNemotron-3.5-Bolt-E2B（12月4日付）とMicrosoftのMAI-Transcribe-2.5（12月3日付）を、それぞれの発表日を明記して紹介します。こちらは新しい発表ではありません。</p>
+
+      <section class="story-section" id="cohere-transcribe-2">
+        <h2>Cohere：Transcribe 2とTranscribe 2 Nano</h2>
+        <p>Cohereは、音声認識モデルTranscribe 2とTranscribe 2 Nanoを発表しました。公式研究論文ページは2026年12月7日付で、公式ドキュメントは2026年12月7日13:37 UTCに更新されています。ブログと変更履歴の本文自体には暦日の表示がないため、それ以上の公開時刻は補っていません。</p>
+        <p>Transcribe 2（モデルIDは cohere-transcribe-2.0、20億パラメータ）は、Cohereの測定で、英語と多言語の評価においてオープンモデルの中で最も低い単語誤り率を記録し、英語7データセットの平均WERは4.39％だと同社は述べます。軽量版のTranscribe 2 Nano（cohere-transcribe-2.0-nano、4.5億パラメータ）は旧Transcribeの4分の1の大きさで、英語WERは5.22％です。どちらも単語レベルのタイムスタンプ、自動言語検出、逐語（verbatim）と整文（clean）の出力切替に対応し、対応言語は14言語です。処理速度は実時間の8,700倍超（Transcribe 2）と20,000倍超（Nano）とされています。これらの数値はすべてCohere自身の公表であり、今回の確認では独立した検証は得ていません。</p>
+        <p>提供形態は、Cohereの音声文字起こしAPIと、Hugging Faceでの重み公開が開始済みで、運用向けのModel Vaultでも使えます。OpenRouterでの提供は近日予定です。ライセンスはApache 2.0です。これらのページに単価の記載はなく、Cohere APIは実験用に無料・レート制限付き、Model VaultはGPU時間あたりの課金（H100 80GBを1台使うレプリカ構成、金額は未記載）とされています。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://cohere.com/blog/transcribe-2" target="_blank" rel="noopener">Cohere — Transcribe 2（公式ブログ）</a></li>
+            <li><a href="https://docs.cohere.com/docs/transcribe" target="_blank" rel="noopener">Cohere — Transcribe（公式ドキュメント）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="nemotron-bolt">
+        <h2>NVIDIA：Nemotron-3.5-Bolt-E2B</h2>
+        <p>NVIDIAは、小型モデルNVIDIA-Nemotron-3.5-Bolt-E2Bを公開しました。一次資料として、Hugging FaceのNVIDIA公式モデルカードを直接確認しました。カードのリリース日は2026年12月4日です（日付のみで、時刻とタイムゾーンの記載はありません）。過去号で未紹介だったため、日付を明記して紹介します。新しい発表ではありません。</p>
+        <p>このモデルはGoogleのGemma-4-E2B-itから事後学習したもので、全体で50億、実効20億パラメータ、入力と出力はどちらも最大64Kトークンです。端末上やローカルで動く音声アシスタント向けに、多ターンのツール使用などの能力を改善したとNVIDIAは述べます。配布形態はBF16版と、約2GBのQ4_K_M量子化版です。ライセンスはOpenMDW-1.1で、モデルカードにホスト型APIの料金記載はありません。能力に関する記述はNVIDIA自身の公表であり、今回の確認では独立した検証は得ていません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16" target="_blank" rel="noopener">NVIDIA — NVIDIA-Nemotron-3.5-Bolt-E2B（公式モデルカード）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="mai-transcribe">
+        <h2>Microsoft：MAI-Transcribe-2.5</h2>
+        <p>Microsoftは、音声認識モデルMAI-Transcribe-2.5を公開プレビューとして発表しました。公式ブログ（Azure AI Foundry Blog）の公開表示は2026年12月3日17:00です。過去号で未紹介だったため、日付を明記して紹介します。新しい発表ではありません。</p>
+        <p>MAI-Transcribe-2.5は65言語に対応し、固有名詞などを寄せるバイアスキーワードを最大10,000件まで指定できます。Microsoftによれば、1時間の音声を6秒未満で文字起こしでき、FLEURSベンチマークの64言語平均ではWER 4.5％で首位でした。料金は音声1時間あたり0.10ドルです。提供先はAzure Speech in Microsoft Foundry、OpenRouter、Vercelで、ページにレート制限の記載はありません。速度や精度の数値はMicrosoft自身の公表であり、今回の確認では独立した検証は得ていません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746" target="_blank" rel="noopener">Microsoft — MAI-Transcribe-2.5（Azure AI Foundry Blog）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>AmazonのChronos-3、Fish AudioのS3 ProとTranscribe 2、Mistral AIのClipstralは第51号で、Alibaba QwenのQwen4-35B-A3Bは第49号で、MistralのCrashtralは第48号で、Z.aiのGLM-5.4は第47号で紹介済みです。この号では新しい発表として繰り返していません。12月3日付のGoogleのGemini APIの会話途中でのシステム指示変更は、API機能のパブリックプレビューであり、モデル発表ではないため選定していません。AnthropicとOpenAIの暗号技術に関する共同声明も、モデル発表ではないため選定していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Transcribe 2の発表（Cohere公式ブログ、公式ドキュメント、公式研究論文ページ）、Nemotron-3.5-Bolt-E2B（NVIDIA公式モデルカード）、MAI-Transcribe-2.5（Microsoft公式ブログ）を直接確認しました。OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral、Cohere、Meta、Amazon、Alibaba Qwen、Moonshotの公式ページも確認しました。</p>
+        <p>OpenAIについては、会社系の最新が12月2日付で、製品の最新は11月17日付のGPT-6.2のままです。Anthropicについては、モデルの最新項目は11月9日付のClaude Fable 5.2とMythos 5.2のままです。xAIの公式の最新モデルは9月21日付のGrok 4.7です。DeepSeekの公式変更履歴の最新は2026年11月13日です。Mistralの最新は12月3日付のCrashtral（紹介済み）です。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できたモデル発表をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://cohere.com/blog/transcribe-2" target="_blank" rel="noopener">Cohere — Transcribe 2（公式ブログ）</a></li>
+          <li><a href="https://docs.cohere.com/docs/transcribe" target="_blank" rel="noopener">Cohere — Transcribe（公式ドキュメント）</a></li>
+          <li><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16" target="_blank" rel="noopener">NVIDIA — NVIDIA-Nemotron-3.5-Bolt-E2B（公式モデルカード）</a></li>
+          <li><a href="https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746" target="_blank" rel="noopener">Microsoft — MAI-Transcribe-2.5（Azure AI Foundry Blog）</a></li>
+          <li><a href="https://openai.com/news/" target="_blank" rel="noopener">OpenAI ニュース</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+          <li><a href="https://x.ai/company" target="_blank" rel="noopener">xAI 会社ページ</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek 更新</a></li>
+          <li><a href="https://cohere.com/blog" target="_blank" rel="noopener">Cohere ブログ</a></li>
+        </ul><p><a href="../production/2026-12-08-research.md">全カバレッジ調査記録</a> · <a href="2026-12-08-script.md">第52号台本</a> · <a href="2026-12-08-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第52号の台本</h2><p><a href="2026-12-08-script.md">台本テキスト</a> · <a href="2026-12-08-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第52号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月8日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回の新しい発表は、Cohereの文字起こしモデルです。</p>
+<p><span class="script-speaker">なおと：</span>Transcribe 2と、軽量版のNanoです。</p>
+<p><span class="script-speaker">あかり：</span>研究論文ページの日付は、12月7日です。</p>
+<p><span class="script-speaker">なおと：</span>重みは、Apache 2.0で公開されています。</p>
+<p><span class="script-speaker">あかり：</span>単語ごとの時刻も、出せるそうです。</p>
+<p><span class="script-speaker">なおと：</span>数値は、Cohere自身の公表です。</p>
+<p><span class="script-speaker">あかり：</span>2件目は、NVIDIAの小型モデルです。</p>
+<p><span class="script-speaker">なおと：</span>Nemotron 3.5 Bolt E2Bで、カードの日付は12月4日です。</p>
+<p><span class="script-speaker">あかり：</span>端末で動く、音声アシスタント向けのモデルです。</p>
+<p><span class="script-speaker">なおと：</span>3件目は、Microsoftの文字起こしモデルです。</p>
+<p><span class="script-speaker">あかり：</span>MAI-Transcribe-2.5で、発表は12月3日です。</p>
+<p><span class="script-speaker">なおと：</span>料金は、音声1時間あたり0.10ドルです。</p>
+<p><span class="script-speaker">あかり：</span>大手各社の新しいモデル発表は、ほかに確認できませんでした。</p>
+<p><span class="script-speaker">なおと：</span>確認できた範囲での話です。</p>
+<p><span class="script-speaker">あかり：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">なおと：</span>以上、第52号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
