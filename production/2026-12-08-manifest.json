@@ -55,7 +55,18 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-08.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "pages_commit": "3fead2d",
+    "main_commit": "4b8718b",
+    "read_back": {
+      "edition_url_http": 200,
+      "top_url_http": 200,
+      "audio_primary_http": 200,
+      "audio_backup_http": 200,
+      "audio_sha256_public_matches_local": true,
+      "note": "Pages deployment was stalled by the GitHub Actions outage on 2026-12-08; verified live on 2026-12-09 after GitHub recovery (status: All Systems Operational).",
+      "verified_at_jst": "2026-12-09T04:15+09:00"
+    }
   },
   "research_cutoff": "2026-12-08T04:09:00+09:00",
   "research_cutoff_utc": "2026-12-07T19:09:00Z",
