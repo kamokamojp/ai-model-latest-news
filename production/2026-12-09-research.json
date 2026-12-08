@@ -1,0 +1,45 @@
+{
+ "issue_date": "2026-12-09",
+ "issue_number": 53,
+ "scheduled_target_cutoff": "2026-12-09T08:00:00+09:00",
+ "research_cutoff": "2026-12-09T04:11:00+09:00",
+ "research_cutoff_utc": "2026-12-08T19:11:00Z",
+ "previous_issue_id": "2026-12-08",
+ "previous_issue_cutoff": "2026-12-08T04:09:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Google",
+   "date": "2026-12-08",
+   "item": "Google introduced Nano Banana 3, its newest image generation/editing model, on the official Google blog (DeepMind post dated Dec 08, 2026, read directly this round; companion product posts carry Published 2026-12-08T17:00:00+00:00). This is a new announcement since the No.52 cutoff (2026-12-08T04:09:00+09:00). Google calls it its best and most precise image model yet: object-level isolation and editing that leaves the rest of the scene untouched, splitting a flat image into layers (background, objects, text) with occluded parts filled in, recoloring by exact hex code and restyling text by font name, transparent backgrounds, live editable text and scene-aware effects via SVG outputs in the API / Google Flow, multi-turn and subject consistency, crisper text rendering and localization, native 1K/2K output with upscaling options to 4K/8K, and grounding in Gemini's real-world knowledge. Every generated or edited image carries an imperceptible SynthID watermark and C2PA Content Credentials. Rollout: Gemini app, Google Search and Gemini Notebook for everyone (18+); Google Pics and Docs/Slides/Drive for Google AI Pro/Ultra/Education subscribers; Google Flow for creatives; builders via Google Antigravity, the paid Gemini API tier and AI Studio with a paid key or Pro/Ultra; enterprise via Gemini for business and Google Ads. The official posts state no API price, model size or benchmark figures; none is inferred here. Capability descriptions are Google's own published statements, not independently verified in this round.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+   ],
+   "date_only": true,
+   "note": "Primary sources are Google's official blog posts (DeepMind model post and Gemini app post), read directly this round. The DeepMind post prints only the date Dec 08, 2026; companion posts print Published 2026-12-08T17:00:00+00:00, which is 2026-12-09 02:00 JST; no earlier publication time is asserted."
+  },
+  {
+   "vendor": "Ant Group inclusionAI",
+   "date": "2026-12-07",
+   "item": "Ant Group's inclusionAI released the open weights of Ling-3.2-flash on its official Hugging Face model card (read directly this round). Ant Ling announced the open-sourcing on December 7, 2026; the model itself had an earlier API-only launch in November, and what is new is the weights release under the MIT license. It was not covered in No.52 or any earlier issue, and is not presented as an announcement of December 8-9. The card describes a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token, accepting text, image and video input in a 1M-token context window (YaRN recipe; the checkpoint's native configuration is 262,144 tokens). Architecture: hybrid-linear MoE, 63 KDA layers plus 9 gated MLA layers, 4 dense layers, 512 routed experts plus 1 shared expert, vocabulary 157,184. The card reports DeepSWE 72.1% (up from 59.7% for Ling-3.1-flash-1019), Artificial Analysis Intelligence Index v5.0.2 score 33, AA-Briefcase Elo 1,534 and OmniDocBench 1.5 92.1. Weights are distributed in FP8 (about 574.7 GB across 54 files) with day-one SGLang and vLLM support; the recommended recipe is 8x 141GB-class GPUs or a 4-GPU Blackwell node. A hosted OpenRouter listing shows $0.30 input / $0.90 output per million tokens (third-party listing, not an inclusionAI price page). All benchmark figures are inclusionAI's own published results, not independently verified in this round.",
+   "sources": [
+    "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+   ],
+   "date_only": true,
+   "note": "Primary source is inclusionAI's official Hugging Face model card for inclusionAI/Ling-3.2-flash, read directly this round. Announced December 7; previously uncovered; explicitly labelled as such."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: no new model release dated December 8 was confirmed on official pages. A December 8 secondary roundup described GPT-6.1 Terra as newly released on December 7, but OpenAI's official announcement of GPT-6.1 Terra is dated October 26, 2026, so it is not new and is not selected.",
+  "Anthropic: no new model release was confirmed. Secondary reports describe a private Enterprise beta of an 'Auto' model router (reported December 7); it is a product feature in private beta, not an official model release, and is not selected.",
+  "Google: Nano Banana 3 (December 8) is selected above. A secondary mention of Gemini Robotics 2.5 was not confirmed on an official page read this round, so it is not selected.",
+  "NVIDIA: the official NeurIPS blog post is dated December 7, 2026 and showcases open research models (Nemotron-Cascade, Nemotron-Labs-Sigma, STRATA and others), several already public before this window; GR00T 2 is described as coming soon, not released. Not selected as a new dated model release.",
+  "Alibaba: secondary reports describe a HappyWan video model launch on December 8; no official Alibaba page was read directly this round, so it is not selected.",
+  "xAI: no official December model release was confirmed; the newest official model item remains Grok 4.7 dated September 21.",
+  "DeepSeek: the official changelog's newest entry remains 2026-11-13.",
+  "Mistral AI: RSS latest remains December 3 Crashtral (covered in No.48); Clipstral was covered in No.51.",
+  "Cohere: Transcribe 2 / Nano were covered in No.52; no newer Cohere model release was confirmed.",
+  "Meta AI: no December model release was confirmed."
+ ]
+}
