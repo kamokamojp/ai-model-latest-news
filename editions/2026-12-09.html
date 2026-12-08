@@ -1,0 +1,69 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第53号。Google Nano Banana 3を公式資料で確認（12月8日付）。あわせて未紹介分のinclusionAI Ling-3.2-flashの重み公開（12月7日発表）を紹介。"><title>AIモデル最新情報ラジオ 第53号｜12月9日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 053 · 2026.12.09</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 053</span><span>確認基準時 2026-12-09 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第53号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 0分57秒</span></div><audio controls preload="metadata" src="../audio/2026-12-09.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-09.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-09-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-09-script.md">台本</a> · <a href="../production/2026-12-09-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：eff231bb4960917bb7501c49db2c1e677f3cc5841146bd740df72c1215ffaab2。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 53</p><h1>画像を、部分ごとに<br><em>直せる時代へ。</em></h1><p class="dek">Googleの新しい画像モデルNano Banana 3を紹介します。あわせてアントの大型オープンモデルLing-3.2-flashの重み公開を日付明記で紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月8日 04:09 JSTです。今回の確認で、前号の基準時以降の新しい公式モデル発表として確認できたのは、GoogleのNano Banana 3（12月8日付）の1件だけでした。あわせて、過去号で未紹介だったinclusionAIのLing-3.2-flashの重み公開（12月7日発表）を、発表日を明記して紹介します。こちらは新しい発表ではありません。</p>
+
+      <section class="story-section" id="nano-banana-3">
+        <h2>Google：Nano Banana 3</h2>
+        <p>Googleは、画像生成・編集モデルNano Banana 3を発表しました。公式ブログ（Google DeepMind）の記事は2026年12月8日付です。併載の製品記事には2026年12月8日17:00 UTCの公開表示があり、日本時間では12月9日02:00にあたります。Googleはこれを「これまでで最も優れ、最も精密な画像モデル」と位置づけます。</p>
+        <p>Nano Banana 3は、画像の中の対象物を認識して分離し、その部分だけを編集して残りの場面をそのまま保てます。平たい画像を背景・対象物・文字のレイヤーに分け、隠れていた部分も補完します。16進数コードを指定して色を変えたり、フォント名を指定して文字を組み替えたり、背景を透明にしたりできます。APIとGoogle FlowではSVG出力により、編集可能な文字や場面に応じた影・反射の効果も扱えます。複数ターンにわたる編集の一貫性、人物や製品の見た目の維持、文字の描画と翻訳の改善も挙げられており、出力はネイティブ1K／2K、拡大は4K／8Kまで対応します。生成・編集した画像にはすべて、SynthIDの透かしとC2PAコンテンツ認証情報が付きます。</p>
+        <p>提供は、Geminiアプリ、Google検索、Gemini Notebookで全員（18歳以上）向けに順次開始されました。Google AI Pro／Ultra等の契約者はGoogle PicsやGoogle Docs／Slides／Driveでも使えます。開発者はGoogle Antigravity、有料のGemini API、AI Studio（有料APIキー、またはPro／Ultra契約）で利用できます。公式記事にAPI料金、モデルサイズ、ベンチマーク数値の記載はありません。能力に関する記述はGoogle自身の公表であり、今回の確認では独立した検証は得ていません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">Google — Nano Banana 3（公式ブログ、DeepMind）</a></li>
+            <li><a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" target="_blank" rel="noopener">Google — Nano Banana 3（公式ブログ、Geminiアプリ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="ling-3-2-flash">
+        <h2>Ant Group inclusionAI：Ling-3.2-flashの重み公開</h2>
+        <p>アント・グループのinclusionAIは、大規模モデルLing-3.2-flashの重みを公開しました。一次資料として、Hugging FaceのinclusionAI公式モデルカードを直接確認しました。公開のアナウンスは2026年12月7日です。モデル自体は11月にAPIのみで先行提供されていたもので、今回新しいのはMITライセンスでの重み公開です。過去号で未紹介だったため、日付を明記して紹介します。12月8日から9日の新しい発表ではありません。</p>
+        <p>Ling-3.2-flashは、テキスト・画像・動画の入力に対応するネイティブマルチモーダルのMoEモデルで、全体で5600億パラメータ、トークンあたりの有効パラメータは250億です。コンテキストはYaRNのレシピで最大100万トークンとされ、チェックポイント自体の設定は262,144トークンです。モデルカードによれば、コード課題のDeepSWEでは72.1％（前世代のLing-3.1-flash-1019は59.7％）、Artificial Analysis Intelligence Index v5.0.2では33、AA-BriefcaseのEloは1,534、OmniDocBench 1.5では92.1を記録しました。重みはFP8で約574.7GB（54ファイル）で、推論フレームワークのSGLangとvLLMに初日から対応します。これらの数値はすべてinclusionAI自身の公表であり、今回の確認では独立した検証は得ていません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/inclusionAI/Ling-3.2-flash" target="_blank" rel="noopener">inclusionAI — Ling-3.2-flash（公式モデルカード）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>CohereのTranscribe 2とTranscribe 2 Nano、NVIDIAのNemotron-3.5-Bolt-E2B、MicrosoftのMAI-Transcribe-2.5は第52号で、AmazonのChronos-3とMistral AIのClipstralは第51号で、Alibaba QwenのQwen4-35B-A3Bは第49号で、MistralのCrashtralは第48号で、Z.aiのGLM-5.4は第47号で紹介済みです。この号では新しい発表として繰り返していません。12月8日付の二次情報まとめの中には、OpenAIのGPT-6.1 Terraを新しい発表のように扱う記述がありましたが、OpenAI公式の発表は2026年10月26日付であり、新発表ではないため選定していません。Anthropicの「Auto」モデルルーターは、二次情報によるEnterprise向け非公開ベータの報道で、公式のモデル発表ではないため選定していません。NVIDIAのNeurIPS公式ブログ（12月7日付）は研究モデルの紹介が中心で、多くはこの期間より前に公開済みのもの、GR00T 2は「近日」とされていたため、日付のある新モデル発表としては選定していません。AlibabaのHappyWan動画モデルは二次情報のみで、公式ページを今回直接確認できなかったため選定していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Nano Banana 3の発表（Google公式ブログのDeepMind記事とGeminiアプリ記事）、Ling-3.2-flash（inclusionAI公式モデルカード）を直接確認しました。OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral、Cohere、Meta、Amazon、Alibaba Qwen、Moonshotの公式ページも確認しました。</p>
+        <p>OpenAIについては、製品の最新は11月17日付のGPT-6.2のままです。Anthropicについては、モデルの最新項目は11月9日付のClaude Fable 5.2とMythos 5.2のままです。xAIの公式の最新モデルは9月21日付のGrok 4.7です。DeepSeekの公式変更履歴の最新は2026年11月13日です。Mistralの最新は12月3日付のCrashtral（紹介済み）です。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できたモデル発表をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">Google — Nano Banana 3（公式ブログ、DeepMind）</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" target="_blank" rel="noopener">Google — Nano Banana 3（公式ブログ、Geminiアプリ）</a></li>
+          <li><a href="https://huggingface.co/inclusionAI/Ling-3.2-flash" target="_blank" rel="noopener">inclusionAI — Ling-3.2-flash（公式モデルカード）</a></li>
+          <li><a href="https://openai.com/news/" target="_blank" rel="noopener">OpenAI ニュース</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+          <li><a href="https://x.ai/company" target="_blank" rel="noopener">xAI 会社ページ</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek 更新</a></li>
+          <li><a href="https://cohere.com/blog" target="_blank" rel="noopener">Cohere ブログ</a></li>
+        </ul><p><a href="../production/2026-12-09-research.md">全カバレッジ調査記録</a> · <a href="2026-12-09-script.md">第53号台本</a> · <a href="2026-12-09-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第53号の台本</h2><p><a href="2026-12-09-script.md">台本テキスト</a> · <a href="2026-12-09-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第53号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月9日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回の新しい発表は、Googleの画像モデルです。</p>
+<p><span class="script-speaker">なおと：</span>Nano Banana 3が、12月8日に発表されました。</p>
+<p><span class="script-speaker">あかり：</span>画像の中の、一部分だけを直せるモデルです。</p>
+<p><span class="script-speaker">なおと：</span>背景を透明にしたり、文字を書き換えたりできます。</p>
+<p><span class="script-speaker">あかり：</span>人物の見た目を、場面をまたいで保てるそうです。</p>
+<p><span class="script-speaker">なおと：</span>発表は、Google公式ブログで確認しました。</p>
+<p><span class="script-speaker">あかり：</span>2件目は、中国アントのオープンなモデルです。</p>
+<p><span class="script-speaker">なおと：</span>Ling-3.2-flashの重みが、公開されました。</p>
+<p><span class="script-speaker">あかり：</span>発表は12月7日で、前号では未紹介でした。</p>
+<p><span class="script-speaker">なおと：</span>全体5600億パラメータの、大きなモデルです。</p>
+<p><span class="script-speaker">あかり：</span>ライセンスは、MITです。</p>
+<p><span class="script-speaker">なおと：</span>数値は、いずれも発表元自身の公表です。</p>
+<p><span class="script-speaker">あかり：</span>大手各社の新しいモデル発表は、ほかに確認できませんでした。</p>
+<p><span class="script-speaker">なおと：</span>確認できた範囲での話です。</p>
+<p><span class="script-speaker">あかり：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">なおと：</span>以上、第53号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
