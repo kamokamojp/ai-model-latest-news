@@ -1,0 +1,35 @@
+{
+ "issue_date": "2026-12-10",
+ "issue_number": 54,
+ "scheduled_target_cutoff": "2026-12-10T08:00:00+09:00",
+ "research_cutoff": "2026-12-10T04:08:00+09:00",
+ "research_cutoff_utc": "2026-12-09T19:08:00Z",
+ "previous_issue_id": "2026-12-09",
+ "previous_issue_cutoff": "2026-12-09T04:11:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Meta",
+   "date": "2026-12-08",
+   "item": "Meta released Muse Ember 1.1, an update to its smallest, most efficient model, on its official Meta AI Research blog (page metadata: Published 2026-12-08T00:00:00Z, date only; the direct page fetch was blocked by the reading tool in this round, so the official page's content was verified through its search-indexed text and corroborated by multiple secondary reports of the same announcement). It was not covered in No.53, whose Meta check recorded no confirmed December release; it is introduced here explicitly as a December 8 announcement that the previous round missed, not as a December 9-10 announcement. Muse Ember 1.0 was introduced in an earlier issue (November). Meta says Ember 1.1 is smarter across agents, coding and multimodal work at about half the cost per task of Ember 1.0. In Meta's presentation of Artificial Analysis Intelligence Index v5.0.2 results at maximum reasoning effort, Ember 1.1 scores 40.8 at a listed cost of $0.077 per task, versus 36.1 at $0.136 for Ember 1.0. Efficiency: with 256K tokens of context, Ember 1.1 costs about as much per generated token as Ember 1.0 did with 48K; cached input reads get a 50% price cut. Pricing: free through December 15, 2026; afterwards $0.07 per million input tokens and $0.35 per million output tokens, 30% below Ember 1.0, with no premium for long prompts. Specification summaries sourced to the official page list a 1M-token context window and up to 512K output tokens, with text, image, audio and video input. API name: muse-ember-1.1, available on Muse Code and the Meta Model API, and also through Google Cloud, Cloudflare, Oracle, OpenCode, OpenRouter, Vercel and Box. Safety: Meta evaluated Ember 1.1 under its Meta Superintelligence Scaling Framework and reports it below the framework's high-risk thresholds in chemical/biological, cybersecurity and loss-of-control areas after mitigation. All performance figures are Meta's own published results or Meta's presentation of Artificial Analysis results, not independently verified in this round.",
+   "sources": [
+    "https://research.meta.ai/blog/muse-ember-1-1"
+   ],
+   "date_only": true,
+   "note": "Primary source is Meta's official research blog post for Muse Ember 1.1. Page metadata gives Published 2026-12-08T00:00:00Z (date only, no time of day asserted beyond that). The reading tool's direct fetch of research.meta.ai was blocked this round; the official page text was confirmed via its indexed copy and cross-checked against several independent reports quoting the same figures and prices."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: no new model release dated December 9 was confirmed on official pages. The newest official news items are a company story (Mazda, December 9) and a security post (December 8); the newest product model remains GPT-6.2 dated November 17.",
+  "Anthropic: the newsroom's newest model item remains Claude Fable 5.2 / Mythos 5.2 dated November 9. December 8 items are a usage-policy / cyber-safeguards update and the WAG agent-authorization standard in beta; neither is a model release.",
+  "Google: the December 9 Gemini Agent global rollout for Workspace is a product/agent rollout over the existing Gemini 4 family (with optional third-party models), not a new model release. Nano Banana 3 was covered in No.53.",
+  "Moonshot AI: the UK AI Security Institute evaluation of Kimi K3.1 Pro (published December 8-9) is a third-party evaluation of an existing model (released in autumn, open weights in November), not a new model release.",
+  "World Labs: the Atlas 14B world-model technical report was published December 9, but code and weights are only planned for early 2027; nothing was released, so it is not selected.",
+  "xAI: no official December model release was confirmed; the newest official model item remains Grok 4.7 dated September 21.",
+  "DeepSeek: the official changelog's newest entry remains 2026-11-13 (read directly this round).",
+  "Mistral AI: latest remains December 3 Crashtral (covered in No.48); no newer model release was confirmed.",
+  "Cohere: Transcribe 2 / Nano were covered in No.52; no newer Cohere model release was confirmed.",
+  "NVIDIA: no new dated model release since the NeurIPS showcase noted in No.53 was confirmed.",
+  "Alibaba: HappyWan remains secondary-only; no official Alibaba page was read directly this round, so it is not selected."
+ ]
+}
