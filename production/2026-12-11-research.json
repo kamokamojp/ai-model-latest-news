@@ -1,0 +1,40 @@
+{
+ "issue_date": "2026-12-11",
+ "issue_number": 55,
+ "scheduled_target_cutoff": "2026-12-11T08:00:00+09:00",
+ "research_cutoff": "2026-12-11T04:10:00+09:00",
+ "research_cutoff_utc": "2026-12-10T19:10:00Z",
+ "previous_issue_id": "2026-12-10",
+ "previous_issue_cutoff": "2026-12-10T04:08:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Google",
+   "date": "2026-12-10",
+   "item": "Google announced two new speech-to-text models, Gemini Transcribe 1 and Gemini Transcribe Live 1, on its official blog (blog.google, dated Dec 10, 2026; date only, no time or timezone shown on the page). Both are the first models under a new Gemini Audio naming system and are adapted from Gemini 3 Pro (model card, Published 10 December 2026); both are listed as Generally Available on the DeepMind Gemini Audio page. Gemini Transcribe 1 (API name gemini-transcribe-1, Interactions API and generateContent) transcribes pre-recorded audio up to 8 hours in one request, with word-level timestamps, diarization for up to 8 speakers on recordings under 15 minutes, 93 languages, and up to 1,000 custom-vocabulary terms; model card context is 1M input tokens and 256K max output. Google cites a 2.2% non-streaming WER on Artificial Analysis (down from 2.6% for the predecessor Gemini 3.5 Transcribe) and about 30% faster processing; these are Google's cited external-benchmark figures, not independently verified in this round. Official pricing page (Standard, paid tier): $1.25 per 1M audio input tokens and $7.50 per 1M text output tokens, free on the free tier; the API changelog states paid pricing is 37% lower than gemini-3.5-transcribe, for which it is a drop-in upgrade. Gemini Transcribe Live 1 (API name gemini-transcribe-live-1, Gemini Live API) is a real-time streaming transcription model for cascaded voice agents and live phone calls, supporting 8 kHz and 16 kHz PCM telephony, 88 languages, 1,000-term custom vocabulary, sessions up to 10 minutes, 32K input tokens and 8K max output; Google cites #1 on Voice Arena for streaming WER and entity accuracy and a 2.6% streaming WER on Artificial Analysis, again publisher-cited. Pricing (Standard, paid): $2.50 per 1M audio input tokens and $15.00 per 1M text output tokens, free on the free tier. Availability per the blog: developers via the Gemini API and Google AI Studio from the announcement day; enterprises generally available in Gemini for business; consumer surfaces include Gemini app dictation (Live 1), YouTube automatic captions (Transcribe 1), and rollouts on Chrome and Google Antigravity; partner integrations named for Live 1 are Pipecat, Agora, LiveKit and Stream. Model knowledge cutoff is January 2025 (model card). Secondary aggregators reported a publication time around 17:00-17:17 UTC on Dec 10, but no official page fetched in this round shows a time, so no time is asserted.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+    "https://deepmind.google/models/gemini-audio/ai-transcription/",
+    "https://ai.google.dev/gemini-api/docs/changelog",
+    "https://ai.google.dev/gemini-api/docs/pricing"
+   ],
+   "date_only": true,
+   "note": "Primary sources are Google's official blog post, the DeepMind model card and Gemini Audio page, and the Gemini API changelog, models list and pricing pages, all read directly this round. The official announcement shows a date only (Dec 10, 2026); times circulating in secondary coverage are not treated as official."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: no new model release dated December 10-11 was confirmed on official pages. The newest product model remains GPT-6.2 Astra and Sol dated November 17; the December 10 item is a company announcement (Investing in San Francisco), and December 9 items are a Mazda company story, an environment report and a security post.",
+  "Anthropic: the newsroom's newest model item remains Claude Fable 5.2 / Mythos 5.2 dated November 9. December 9-10 items (Claude Explore page, async tools GA, pretraining research, cryptography usage-policy update) are not model releases.",
+  "Google DeepMind AlphaFold Kinome (December 10) is a science model release built on AlphaFold 3 with EMBL-EBI, releasing over 150 million kinase predictions for non-commercial research; it is a science release rather than a Gemini/API model release, so it is recorded here but not selected as this issue's model story.",
+  "Google Gemini API changelog, same December 10 entry: Gemini Omni 1.1 Flash was deprecated (requests route to gemini-omni-1.2-flash); a deprecation is not a new model release. Omni 1.2 Flash itself dates from November 5.",
+  "xAI: no official December model release was confirmed; the newest official model item remains Grok 4.7 dated September 21.",
+  "DeepSeek: the official changelog's newest entry remains 2026-11-13 (read directly this round).",
+  "Mistral AI: latest remains December 3 Crashtral (covered in No.48); no newer model release was confirmed.",
+  "Cohere: Transcribe 2 was covered in No.52; no newer Cohere model release was confirmed.",
+  "Meta: Muse Ember 1.1 (December 8) was covered in No.54; no newer Meta model release was confirmed.",
+  "NVIDIA: the official open-models blog post is dated December 7 (metadata 2026-12-07T22:09:17+00:00) even though several secondary outlets dated it December 10; it is not a December 10 release and its showcased models predate the post.",
+  "Microsoft: latest model item remains MAI-Transcribe-2.5 dated December 3 (covered in No.52). Amazon: latest remains Ergo 1.0 dated December 1; a December 9-10 Kiro preview rollout of the same model is a product rollout. Alibaba Qwen: latest remains Qwen4-35B-A3B dated December 4 (covered in No.49); Qwen-Audio-3.1-Live was announced November 30, not in this window.",
+  "Moonshot: a 'Kimi K3.1 Pro Cyber' item in aggregator roundups could not be confirmed on any official Moonshot/Kimi page, so it is not selected."
+ ]
+}
