@@ -1,0 +1,168 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-11-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-11-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-11.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-11.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "5ef7b7fdc2405a0e2614b96ee24601cb825409b7f2236dcfbe47c0f37f41d66a",
+    "backup_sha256": "5ef7b7fdc2405a0e2614b96ee24601cb825409b7f2236dcfbe47c0f37f41d66a",
+    "duration_seconds": 53.06,
+    "file_size_bytes": 637677,
+    "generated_at_jst": "2026-12-11T04:11+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-11",
+  "issue_id": "2026-12-11",
+  "issue_number": 55,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-10T04:08:00+09:00",
+  "previous_issue_id": "2026-12-10",
+  "research_cutoff": "2026-12-11T04:10:00+09:00",
+  "research_cutoff_utc": "2026-12-10T19:10:00Z",
+  "research_file": "../production/2026-12-11-research.json",
+  "scheduled_target_cutoff": "2026-12-11T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 16,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第55号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月11日の確認号です。",
+      "characters": 18
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は、Googleの新しい音声書き起こしモデルです。",
+      "characters": 27
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Gemini Transcribe 1が、12月10日に発表されました。",
+      "characters": 36
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "録音済みの音声を、最大8時間まで書き起こせます。",
+      "characters": 24
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "対応は93言語で、話者は最大8人まで分けられます。",
+      "characters": 25
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "価格は、音声入力100万トークンで1.25ドルです。",
+      "characters": 26
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "前の世代より、37パーセント安くなりました。",
+      "characters": 22
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "リアルタイム版の、Transcribe Live 1もあります。",
+      "characters": 32
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "音声エージェントや、電話の通話向けです。",
+      "characters": 20
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こちらは88言語に対応します。",
+      "characters": 15
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "性能の数値は、Google自身の公表です。",
+      "characters": 21
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ほかの大手の新しいモデル発表は、確認できませんでした。",
+      "characters": 27
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "確認できた範囲での話です。",
+      "characters": 13
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "詳しくは、記事と発表元のページをご覧ください。",
+      "characters": 23
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "以上、第55号でした。",
+      "characters": 11
+    }
+  ]
+}
