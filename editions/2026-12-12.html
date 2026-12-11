@@ -1,0 +1,66 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第56号。OpenAI GPT-6.3 Astraを公式資料で確認（12月11日付）。ほかの大手の新しいモデル発表は確認した範囲ではなし。"><title>AIモデル最新情報ラジオ 第56号｜12月12日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 056 · 2026.12.12</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 056</span><span>確認基準時 2026-12-12 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第56号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 0分55秒</span></div><audio controls preload="metadata" src="../audio/2026-12-12.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-12.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-12-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-12-script.md">台本</a> · <a href="../production/2026-12-12-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：ecf731df95b100798525a26aa9a41abfb8c5ef2b1b8b85682c060793cc9e4352。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 56</p><h1>音と映像を、<br><em>そのまま理解する。</em></h1><p class="dek">OpenAIの新しい旗艦モデルGPT-6.3 Astraを紹介します。発表は12月11日です。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月11日 04:10 JSTです。今回の確認で、OpenAIが12月11日付で新しい旗艦モデルGPT-6.3 Astraを発表したことを公式資料で確認しました。ほかの大手各社の新しいモデル発表は、確認した範囲ではほかに見つかりませんでした。</p>
+
+      <section class="story-section" id="gpt-6-3-astra">
+        <h2>OpenAI：GPT-6.3 Astra</h2>
+        <p>OpenAIは、新しい旗艦モデルGPT-6.3 Astraを発表しました。公式ニュース索引とAPI変更履歴はいずれも2026年12月11日付で、変更履歴には gpt-6.3-astra の項目が3件あります。API名は gpt-6.3-astra で、発表当日からChatGPTとCodexの全Plus／Pro／Business／Edu／Enterprise利用者へ順次提供され、APIではResponses APIとChat Completionsで使えます。発表ページにGA（一般提供）の明記はなく、提供は順次展開とされています。</p>
+        <p>価格はGPT-6.2 Astraから据え置きで、100万トークンあたり入力8ドル、キャッシュ入力0.40ドル、出力40ドルです。OpenAIによれば、ChatGPTのPlus／Pro／Businessでは利用量が6.2 Astraの3倍に増え、APIの標準モードと高速モードの提供速度は25％速くなりました。</p>
+        <p>新しい能力の中心は、音声と動画のネイティブ理解です。音声をトークンとして直接処理し、話し手の声の調子や背景の音まで捉えるとされています。Responses APIでは、録音を文字起こしせずに音声を直接送って質問できます。動画については、モデルの判断で見る箇所を選ぶ video_read ツールが用意されました。また、CodexとResponses APIに長時間作業のpersistent modeが入り、Responses APIのpersistent reasoningはベータで、1ターンあたり最大24時間まで使えます。</p>
+        <p>性能についてOpenAIは、Terminal-Bench 4.1で67.3％、Vals Code Migrationで89.6％など、複数のベンチマークで最高水準の値を公表しています。これらはOpenAI自身の公表値で、今回の確認では独立した検証は得ていません。安全性については、準備フレームワークの基準が6.2 Astraと同じ（サイバーセキュリティはCritical、生物・化学能力とAIの自己改善はHigh）とされ、同日にGPT-6.3 Astraのシステムカードも公開されました。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI — GPT-6.3 Astra（公式発表）</a></li>
+            <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+            <li><a href="https://openai.com/news/" target="_blank" rel="noopener">OpenAI ニュース</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="gemini-caching-pricing">
+        <h2>Google：Gemini 4のキャッシュ料金変更の予告</h2>
+        <p>モデル発表ではありませんが、GoogleのGemini API変更履歴に12月11日付で料金変更の予告がありました。2027年1月12日から、すべてのGemini 4モデルでキャッシュの書き込みがサービステアの基本入力料金の1.25倍になります。その代わり、95％の読み取り割引（0.05倍）には、デフォルトで最低5分の保持期間（TTL）が付きます。新しいモデルの発表ではないため、本号のモデル記事としては選定せず、ここに記録します。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">Gemini API 変更履歴</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>GoogleのGemini Transcribe 1／Live 1は第55号で、MetaのMuse Ember 1.1は第54号で、GoogleのNano Banana 3は第53号で、CohereのTranscribe 2とMicrosoftのMAI-Transcribe-2.5は第52号で、Alibaba QwenのQwen4-35B-A3Bは第49号で、MistralのCrashtralは第48号で紹介済みです。この号では新しい発表として繰り返していません。Alibaba Qwenについては、2026年12月11日の日付だけがある空のページがありましたが、タイトルも本文もなく発表を裏付けられないため、発表として扱っていません。OpenAIの12月10日の項目「Reconstructing molecular structures with AI」は研究記事であり、モデルやAPIの発表ではないため選定していません。Anthropicの12月10日付のリスク報告書の更新も、モデル発表ではないため選定していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>GPT-6.3 Astraの発表（OpenAI公式発表ページ、公式API変更履歴、公式ニュース索引）を直接確認しました。GoogleのGemini API変更履歴、Anthropicの公式ニュース、DeepSeekの公式変更履歴も確認し、xAI、Mistral、Cohere、Meta、NVIDIA、Microsoft、Amazon、Alibaba Qwen、Moonshotについても確認しています。</p>
+        <p>Anthropicについては、モデルの最新項目は11月9日付のClaude Fable 5.2とMythos 5.2のままです。xAIの公式の最新モデルは9月21日付のGrok 4.7です。DeepSeekの公式変更履歴の最新は2026年11月13日です。Mistralの最新は12月3日付のCrashtral（紹介済み）です。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できたモデル発表をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI — GPT-6.3 Astra（公式発表）</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+          <li><a href="https://openai.com/news/" target="_blank" rel="noopener">OpenAI ニュース</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">Gemini API 変更履歴</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek 更新</a></li>
+        </ul><p><a href="../production/2026-12-12-research.md">全カバレッジ調査記録</a> · <a href="2026-12-12-script.md">第56号台本</a> · <a href="2026-12-12-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第56号の台本</h2><p><a href="2026-12-12-script.md">台本テキスト</a> · <a href="2026-12-12-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第56号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月12日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、OpenAIの新しい旗艦モデルです。</p>
+<p><span class="script-speaker">なおと：</span>GPT-6.3 Astraが、12月11日に発表されました。</p>
+<p><span class="script-speaker">あかり：</span>APIの名前は、gpt-6.3-astraです。</p>
+<p><span class="script-speaker">なおと：</span>価格は前の世代と同じ、入力100万トークン8ドルです。</p>
+<p><span class="script-speaker">あかり：</span>音声と動画を、そのまま理解できるようになりました。</p>
+<p><span class="script-speaker">なおと：</span>Responses APIでは、音声を直接送れます。</p>
+<p><span class="script-speaker">あかり：</span>動画を見る箇所を選ぶ、video_readもあります。</p>
+<p><span class="script-speaker">なおと：</span>長く考えるpersistent reasoningは、ベータです。</p>
+<p><span class="script-speaker">あかり：</span>1回で最大24時間まで、考え続けられます。</p>
+<p><span class="script-speaker">なおと：</span>性能の数値は、OpenAI自身の公表です。</p>
+<p><span class="script-speaker">あかり：</span>Googleからは、料金変更の予告もありました。</p>
+<p><span class="script-speaker">なおと：</span>Gemini 4のキャッシュ料金が、1月12日に変わります。</p>
+<p><span class="script-speaker">あかり：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">なおと：</span>以上、第56号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>

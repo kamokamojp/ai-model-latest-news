@@ -1,0 +1,38 @@
+{
+ "issue_date": "2026-12-12",
+ "issue_number": 56,
+ "scheduled_target_cutoff": "2026-12-12T08:00:00+09:00",
+ "research_cutoff": "2026-12-12T04:10:00+09:00",
+ "research_cutoff_utc": "2026-12-11T19:10:00Z",
+ "previous_issue_id": "2026-12-11",
+ "previous_issue_cutoff": "2026-12-11T04:10:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "OpenAI",
+   "date": "2026-12-11",
+   "item": "OpenAI announced GPT-6.3 Astra, its new flagship model, on December 11, 2026 (OpenAI News index date; the API changelog carries three Dec 11 entries for gpt-6.3-astra). The announcement page itself was read directly this round. API name gpt-6.3-astra, rolling out starting the announcement day in ChatGPT and Codex for all Plus, Pro, Business, Edu and Enterprise users, and available in the API via the Responses API and Chat Completions. Pricing is unchanged from GPT-6.2 Astra: $8 input / $0.40 cached input / $40 output per 1M tokens. New capabilities per OpenAI: native audio and video understanding (sound processed directly as tokens; direct audio input in the Responses API; a video_read tool in the Responses API that lets the model choose which parts of a video to inspect); persistent mode in Codex and persistent reasoning in beta in the Responses API (up to 24 hours per turn). OpenAI states usage is increased 3x versus GPT-6.2 Astra for ChatGPT Plus, Pro and Business users, and API serving speeds for standard and fast modes are increased 25%. Vendor-cited benchmarks include Terminal-Bench 4.1 at 67.3% and Vals Code Migration at 89.6%; these are OpenAI's published figures, not independently verified in this round. Safety: OpenAI states the model meets the same Preparedness Framework thresholds as GPT-6.2 Astra (Critical for cybersecurity; High for biological/chemical capabilities and AI self-improvement), and a GPT-6.3 Astra System Card was published the same day. The announcement page shows no explicit GA label; availability is described as a rollout starting that day.",
+   "sources": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://developers.openai.com/api/docs/changelog",
+    "https://openai.com/news/"
+   ],
+   "date_only": true,
+   "note": "Primary sources are OpenAI's official announcement page, the official API changelog and the OpenAI News index, all read directly this round. The announcement is dated December 11, 2026 on the official News index and changelog; no time or timezone is asserted."
+  }
+ ],
+ "checked_not_selected": [
+  "Google: no new model release dated December 11 was confirmed. The Gemini API changelog entry dated December 11, 2026 announces upcoming Gemini 4 prompt-caching updates and pricing changes effective January 12, 2027 (cache writes at 1.25x the service tier's base input rate; a default minimum 5-minute TTL for the 95% read discount at 0.05x). It is a pricing-change notice, not a model release, so it is recorded here and summarised briefly in the article rather than selected as the model story. Gemini Transcribe 1 / Live 1 (December 10) were covered in No.55.",
+  "Anthropic: no model release, API model or pricing change dated December 11-12 was confirmed. The newest Announcements item is a December 10 update to the alignment and AI R&D risk assessments from the August Risk Report (not a model release; date only). The latest model release remains Claude Fable 5.2 / Mythos 5.2 dated November 9.",
+  "xAI: no December items at all on the official news index; the latest product/model item remains Grok 4.7 dated September 21, and the newest item overall is an October 22 company announcement.",
+  "DeepSeek: the official changelog's newest entry remains 2026-11-13 (read directly in previous rounds; re-confirmed this round).",
+  "Mistral AI: latest remains December 3 Crashtral (covered in No.48); December 2 items are research/tooling posts, not model releases.",
+  "Cohere: Transcribe 2 was covered in No.52; no newer Cohere model release was confirmed.",
+  "Meta: Muse Ember 1.1 (December 8) was covered in No.54; no December model release was found on the official blog index.",
+  "Microsoft: latest model item remains MAI-Transcribe-2.5 dated December 3 (covered in No.52); the December 8 item is a policy post. Amazon/AWS: no new Nova model; the top ML blog item concerns a December 1 preview of Claude Managed Agents for Amazon Bedrock, a third-party model service, not an AWS model release.",
+  "Alibaba Qwen: latest dated research item is Qwen-SVG (December 9, research category); an empty page stamped 2026/12/11 with no title or content could not substantiate any release and is not reported as one. Latest release item remains Qwen4-Max (November 15); Qwen4-35B-A3B (December 4) was covered in No.49.",
+  "Moonshot/Kimi: Kimi K3.1 Pro is featured on official pages without a stated publication date (API docs updated 2026-11-12); no dated December 11-12 item was found.",
+  "NVIDIA: the official open-models blog post is dated December 7; December 10 developer-blog items are developer tools (OptiX, Halos SAFE), not model releases.",
+  "OpenAI, December 10 item 'Reconstructing molecular structures with AI' is a research post, not a model/API release, so it is not selected."
+ ]
+}
