@@ -24,7 +24,7 @@
       "naoto": 10001
     },
     "speed": "standard",
-    "status": "available_locally",
+    "status": "available_published",
     "style": "normal"
   },
   "checks": {
@@ -55,7 +55,9 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-12.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "read_back": "edition page HTTP 200 (title/date/GPT-6.3 Astra confirmed), top page HTTP 200 with No.56 linked, primary and backup MP3 HTTP 200 with SHA-256 matching local, full ffmpeg decode of the public primary copy passed; editions/index.json latest_issue=2026-12-12, 56 issues",
+    "verified_at_jst": "2026-12-12T04:20+09:00"
   },
   "research_cutoff": "2026-12-12T04:10:00+09:00",
   "research_cutoff_utc": "2026-12-11T19:10:00Z",
