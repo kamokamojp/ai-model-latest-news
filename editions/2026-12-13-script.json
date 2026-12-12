@@ -1,0 +1,168 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-13-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-13-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-13.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-13.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "98b9bce63d006a94f0dd55a95f60211dbf036972d689a27dc682fd4ce30309b2",
+    "backup_sha256": "98b9bce63d006a94f0dd55a95f60211dbf036972d689a27dc682fd4ce30309b2",
+    "duration_seconds": 55.15,
+    "file_size_bytes": 662733,
+    "generated_at_jst": "2026-12-13T04:10+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-13",
+  "issue_id": "2026-12-13",
+  "issue_number": 57,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-12T04:10:00+09:00",
+  "previous_issue_id": "2026-12-12",
+  "research_cutoff": "2026-12-13T04:09:00+09:00",
+  "research_cutoff_utc": "2026-12-12T19:09:00Z",
+  "research_file": "../production/2026-12-13-research.json",
+  "scheduled_target_cutoff": "2026-12-13T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 16,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第57号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月13日の確認号です。",
+      "characters": 18
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は、新しい旗艦モデルの発表はありませんでした。",
+      "characters": 25
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "代わりに、日付を明記して3件を紹介します。",
+      "characters": 21
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "MetaのUniversal Brain Modelは、12月9日公開です。",
+      "characters": 38
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "5種類の脳記録を、1つのモデルで読みます。",
+      "characters": 21
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みは非商用ライセンスで、小さい版が公開済みです。",
+      "characters": 25
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "大きな308M版は、まだ公開されていません。",
+      "characters": 22
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "Brain Perception Decoderは、12月10日公開です。",
+      "characters": 37
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "脳の記録から、映像と音の大意を再構成します。",
+      "characters": 22
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "コードは未公開で、論文は査読前です。",
+      "characters": 18
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "PerplexityのDeciderが、NVIDIA NIMで使えます。",
+      "characters": 36
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "提供開始は12月12日、モデル本体は11月公開です。",
+      "characters": 26
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "ホスト版とコンテナ版で、版が違う点に注意です。",
+      "characters": 23
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "詳しくは、記事と発表元のページをご覧ください。",
+      "characters": 23
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "以上、第57号でした。",
+      "characters": 11
+    }
+  ]
+}
