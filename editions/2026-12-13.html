@@ -1,0 +1,84 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第57号。新しいモデル発表は確認した範囲でなし。発表日を明記してMetaの脳モデル2件（12月9日・10日）とPerplexity DeciderのNIM提供開始（12月12日）を紹介。"><title>AIモデル最新情報ラジオ 第57号｜12月13日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 057 · 2026.12.13</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 057</span><span>確認基準時 2026-12-13 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第57号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 0分55秒</span></div><audio controls preload="metadata" src="../audio/2026-12-13.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-13.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-13-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-13-script.md">台本</a> · <a href="../production/2026-12-13-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：6e46a4cfa3a43e2bc4c1ae1ccfbe2ae8f55cc2dd05a824681e834465113ccc68。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 57</p><h1>脳の記録を、<br><em>1つのモデルで読む。</em></h1><p class="dek">Meta FAIRの脳モデル2件と、Perplexity DeciderのNIM提供開始を、発表日を明記して紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月12日 04:10 JSTです。今回の確認では、大手各社の新しいモデル発表は確認した範囲ではありませんでした。そのため本号では、発表日を明記したうえで、Meta FAIRの脳モデル2件とPerplexity DeciderのNVIDIA NIM提供開始を紹介します。いずれも当日発表ではありません。</p>
+
+      <section class="story-section" id="universal-brain-model">
+        <h2>Meta FAIR：Universal Brain Model（公開は12月9日）</h2>
+        <p>Meta FAIRのBrain & AIチームが、Universal Brain Modelを公開しました。公式GitHubリポジトリは2026年12月9日に作成されています。EEG、MEG、頭蓋内EEG（iEEG）、fMRI、fNIRSという5種類の脳記録を、それぞれ専用の入力層を通して1つのモデルで読む基盤モデルです。マスクした脳信号の再構成と、刺激（文章・音声・画像・動画）の予測によって、113,000時間の記録から事前学習されています。</p>
+        <p>公開されているチェックポイントはv0.1の4つで、エンコーダの大きさはxtinyが160万、tinyが530万、smallが2,100万、baseが8,500万パラメータ（入力層込みでは1億3,000万）です。最大のlarge（3億800万）は「近日公開」とされ、まだ出ていません。リポジトリには、公開済みのv0.1は事前学習に使った研究の一部だけで学習された、とも書かれています。</p>
+        <p>Metaは、74課題・60モデルからなるNeuralBenchで、このモデルが全デバイスで1位だったと報告しています。これはMeta自身のベンチマークにおけるMeta自身の公表値で、今回の確認では独立した検証は得ていません。コードはMITライセンス、重みはCC BY-NC 4.0で商用利用はできません。Python 3.12以降で、pip install universal-brain で導入できます。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://github.com/facebookresearch/universal-brain" target="_blank" rel="noopener">Meta FAIR — Universal Brain Model（公式リポジトリ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="brain-perception-decoder">
+        <h2>Meta FAIR：Brain Perception Decoder（公開は12月10日）</h2>
+        <p>Brain Perception Decoderは、Universal Brain Modelの上に作られたマルチモーダルモデルです。公式GitHubリポジトリは2026年12月10日に作成されています。長編映画を見ている間のfMRIから、最大30秒分の動画・音・言語を連続して再構成します。</p>
+        <p>論文の要旨によれば、再構成はピクセル・波形・単語の水準では不完全ですが、映画の場面の大意は再現できることが多いとされています。著者らの評価では、既存のデコーダをほぼすべての指標で上回ったとされますが、これは発表元自身の評価です。コードはまだ公開されておらず、リポジトリには「論文が受理されたらコードを公開する」とあります。論文自体も査読前の原稿です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://github.com/facebookresearch/brain-perception-decoder" target="_blank" rel="noopener">Meta FAIR — Brain Perception Decoder（公式リポジトリ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="pplx-decider-nim">
+        <h2>Perplexity：DeciderがNVIDIA NIMで提供開始（12月12日）</h2>
+        <p>Perplexityの判断モデルpplx-deciderが、2026年12月12日にNVIDIA NIMで提供開始されました。PerplexityのモデルがNIMに載るのは初めてです。使い方は2通りで、build.nvidia.comの無料ホスト型エンドポイントで試すか、NIMコンテナをダウンロードして自分の基盤で動かすかです。</p>
+        <p>注意点は版の差です。モデル本体のv1.3は11月12日に公開されたもので、12月12日のニュースはNIMでの提供開始です。NVIDIAのNIMドキュメントに基づく二次報道によれば、ホスト型エンドポイントはv1.3を提供する一方、ダウンロード用コンテナはv1.2のままで、v1.2には該当箇所を取り出すlocate質問とWebグラウンディングがありません。DeciderはQwen3.8-27Bを基にした27Bのモデルで、文章を生成するのではなく、分類・振り分け・採点のための型付きの回答と確率を返します。重みはApache 2.0と二次報道にあります。build.nvidia.comのモデルページは今回開いて到達を確認しましたが、取得できた本文は最小限だったため、版の差などの詳細は二次報道に基づくものとして扱います。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://build.nvidia.com/perplexity-ai/pplx-decider" target="_blank" rel="noopener">NVIDIA NIM — pplx-decider（モデルページ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-model-releases">
+        <h2>ベンチマークの公表（モデル発表ではないもの）</h2>
+        <p>Metaは12月11日、長期にわたって人のために働く個人エージェントを測る研究評価PSIValを公表しました。モデル発表ではないため、本号のモデル記事としては選定せず、ここに記録します。MicrosoftのMAI Code 2.1は12月10日に公式ソーシャル投稿とArtificial Analysisの結果で明かされましたが、公開API・モデルカード・提供日がないため、同様に記録にとどめます。</p>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>OpenAIのGPT-6.3 Astraは第56号で、GoogleのGemini Transcribe 1／Live 1は第55号で、MetaのMuse Ember 1.1は第54号で、GoogleのNano Banana 3は第53号で、CohereのTranscribe 2とMicrosoftのMAI-Transcribe-2.5は第52号で、Alibaba QwenのQwen4-35B-A3Bは第49号で、MistralのCrashtralは第48号で紹介済みです。この号では新しい発表として繰り返していません。本号の3件はいずれも過去号で紹介していない情報で、発表日を明記して紹介しています。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>OpenAIの公式ニュース索引とAPI変更履歴、GoogleのGemini API変更履歴、Anthropicの公式ニュース、DeepSeekの公式変更履歴、Meta FAIRの公式GitHubリポジトリ2件を直接確認しました。xAI、Mistral、Cohere、Meta、NVIDIA、Microsoft、Amazon、Alibaba Qwen、Moonshotについても確認しています。</p>
+        <p>Anthropicについては、モデルの最新項目は11月9日付のClaude Fable 5.2とMythos 5.2のままです。xAIの公式の最新モデルは9月21日付のGrok 4.7です。DeepSeekの公式変更履歴の最新は2026年11月13日です。Mistralの最新は12月3日付です。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://github.com/facebookresearch/universal-brain" target="_blank" rel="noopener">Meta FAIR — Universal Brain Model（公式リポジトリ）</a></li>
+          <li><a href="https://github.com/facebookresearch/brain-perception-decoder" target="_blank" rel="noopener">Meta FAIR — Brain Perception Decoder（公式リポジトリ）</a></li>
+          <li><a href="https://build.nvidia.com/perplexity-ai/pplx-decider" target="_blank" rel="noopener">NVIDIA NIM — pplx-decider（モデルページ）</a></li>
+          <li><a href="https://research.meta.ai/blog/psival" target="_blank" rel="noopener">Meta — PSIVal</a></li>
+          <li><a href="https://openai.com/news/" target="_blank" rel="noopener">OpenAI ニュース</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">Gemini API 変更履歴</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek 更新</a></li>
+        </ul><p><a href="../production/2026-12-13-research.md">全カバレッジ調査記録</a> · <a href="2026-12-13-script.md">第57号台本</a> · <a href="2026-12-13-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第57号の台本</h2><p><a href="2026-12-13-script.md">台本テキスト</a> · <a href="2026-12-13-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第57号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月13日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、新しい旗艦モデルの発表はありませんでした。</p>
+<p><span class="script-speaker">なおと：</span>代わりに、日付を明記して3件を紹介します。</p>
+<p><span class="script-speaker">あかり：</span>MetaのUniversal Brain Modelは、12月9日公開です。</p>
+<p><span class="script-speaker">なおと：</span>5種類の脳記録を、1つのモデルで読みます。</p>
+<p><span class="script-speaker">あかり：</span>重みは非商用ライセンスで、小さい版が公開済みです。</p>
+<p><span class="script-speaker">なおと：</span>大きな308M版は、まだ公開されていません。</p>
+<p><span class="script-speaker">あかり：</span>Brain Perception Decoderは、12月10日公開です。</p>
+<p><span class="script-speaker">なおと：</span>脳の記録から、映像と音の大意を再構成します。</p>
+<p><span class="script-speaker">あかり：</span>コードは未公開で、論文は査読前です。</p>
+<p><span class="script-speaker">なおと：</span>PerplexityのDeciderが、NVIDIA NIMで使えます。</p>
+<p><span class="script-speaker">あかり：</span>提供開始は12月12日、モデル本体は11月公開です。</p>
+<p><span class="script-speaker">なおと：</span>ホスト版とコンテナ版で、版が違う点に注意です。</p>
+<p><span class="script-speaker">あかり：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">なおと：</span>以上、第57号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>

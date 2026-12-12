@@ -1,0 +1,54 @@
+{
+ "issue_date": "2026-12-13",
+ "issue_number": 57,
+ "scheduled_target_cutoff": "2026-12-13T08:00:00+09:00",
+ "research_cutoff": "2026-12-13T04:09:00+09:00",
+ "research_cutoff_utc": "2026-12-12T19:09:00Z",
+ "previous_issue_id": "2026-12-12",
+ "previous_issue_cutoff": "2026-12-12T04:10:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Meta (FAIR)",
+   "date": "2026-12-09",
+   "item": "Meta FAIR's Brain & AI team published the Universal Brain Model (repository created 2026-12-09, read directly this round): a single foundation model for five kinds of human brain recording (EEG, MEG, iEEG, fMRI, fNIRS), each read through its own input layer. Pretrained on 113k hours of recordings by reconstructing masked brain signals and predicting the stimuli (text, speech, images, video). Released checkpoints are v0.1 xtiny (1.6M encoder params), tiny (5.3M), small (21M) and base (85M; 130M including input projections); the large model (308M encoder params) is listed as coming soon and is not released. The repository README states the released v0.1 checkpoints were trained on a subset of the pretraining studies. Meta reports the model ranks first on every device on NeuralBench (74 tasks, 60 models); these are Meta's own reported results on its own benchmark, not independently verified in this round. Code is MIT-licensed; weights are CC BY-NC 4.0 (non-commercial use). Python 3.12+; install via pip install universal-brain. This is a research release dated December 9, 2026, presented in this issue with its date stated explicitly; it is not a December 12-13 announcement.",
+   "sources": [
+    "https://github.com/facebookresearch/universal-brain"
+   ],
+   "date_only": true,
+   "note": "Primary source is Meta's official facebookresearch/universal-brain repository, read directly this round (created 2026-12-09T09:17:43Z)."
+  },
+  {
+   "vendor": "Meta (FAIR)",
+   "date": "2026-12-10",
+   "item": "Meta FAIR published the Brain Perception Decoder (repository created 2026-12-10, read directly this round), a multimodal architecture built on the Universal Brain Model that reconstructs continuous videos, sounds and language from up to 30 seconds of fMRI recorded while participants watch full-length movies. The manuscript abstract states the reconstructions are imperfect at the level of pixels, waveforms or words but often reconstruct the gist of movie scenes for individual participants, and that the model outperforms existing decoders on almost all metrics in the authors' evaluation. Code is not yet released: the repository states 'Code will be released upon acceptance.' The paper is an unpublished manuscript (not peer reviewed). This is a research release dated December 10, 2026, presented with its date stated explicitly.",
+   "sources": [
+    "https://github.com/facebookresearch/brain-perception-decoder"
+   ],
+   "date_only": true,
+   "note": "Primary source is Meta's official facebookresearch/brain-perception-decoder repository, read directly this round (created 2026-12-10T07:58:15Z)."
+  },
+  {
+   "vendor": "NVIDIA / Perplexity",
+   "date": "2026-12-12",
+   "item": "Perplexity's decision model pplx-decider became available on NVIDIA NIM on December 12, 2026 (NVIDIA AI official announcement). It can be run two ways: a free hosted endpoint on build.nvidia.com, or a downloadable NIM container for self-hosting. The model itself (v1.3) was released on November 12; the December 12 news is the NIM distribution. Secondary reporting based on NVIDIA's NIM documentation notes a version split: the hosted endpoint serves v1.3, while the downloadable container serves v1.2, which lacks locate questions and web grounding. Decider is a 27B model adapted from Qwen3.8-27B that returns typed answers with probabilities instead of generating text; weights are Apache 2.0 per the same reporting. The build.nvidia.com model page was opened this round and resolves, but its fetched text was minimal, so version-split details are attributed to secondary reporting, not asserted from NVIDIA's page text.",
+   "sources": [
+    "https://build.nvidia.com/perplexity-ai/pplx-decider"
+   ],
+   "date_only": true,
+   "note": "Distribution announcement dated December 12, 2026; underlying model v1.3 dated November 12. Not a new model release."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: official News index newest item remains GPT-6.3 Astra dated December 11 (covered in No.56); the API changelog's newest entries are also December 11. No December 12-13 model release was confirmed (both read directly this round).",
+  "Google: Gemini API changelog newest entry remains December 11 (Gemini 4 prompt-caching pricing notice, covered in No.56); no new model release (read directly this round).",
+  "Anthropic: Newsroom/Announcements newest items are the December 10 risk-report update (not a model release); latest model release remains Claude Fable 5.2 / Mythos 5.2 dated November 9 (read directly this round).",
+  "DeepSeek: official changelog newest entry remains 2026-11-13 (read directly this round).",
+  "xAI: no December model release confirmed; latest model remains Grok 4.7 dated September 21. Grok 4.8 / Grok 5 remain unreleased per official docs checked in secondary reporting.",
+  "Mistral AI: release notes newest item remains December 3 (Vibe Work / Crashtral covered in No.48); no new model release.",
+  "Cohere: Transcribe 2 (December 7) was covered in No.52; no newer model release confirmed.",
+  "Meta: PSIVal (December 11) is a research evaluation benchmark for personal superintelligence over long horizons, not a model release, so it is recorded here and mentioned briefly in the article rather than selected as a model story. Muse Ember 1.1 (December 8) was covered in No.54.",
+  "Microsoft: MAI Code 2.1 was revealed December 10 via Microsoft AI's official social post and Artificial Analysis results, with no public API, model card or release date; it falls before the previous issue's cutoff window and no official Microsoft product/docs page for 2.1 was confirmed, so it is recorded here rather than selected.",
+  "Alibaba Qwen: Qwen-SVG (December 9, research) was noted in No.56's record; no December 12-13 release confirmed. NVIDIA: blog index shows no December 12 model release; the Perplexity Decider NIM item is a distribution announcement (selected above as such). Amazon/AWS and Moonshot/Kimi: no dated December 12-13 model release confirmed in this round's checked scope."
+ ]
+}
