@@ -55,7 +55,11 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-13.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "pages_commit": "5252273",
+    "main_commit": "1d43f44",
+    "read_back": "edition page HTTP 200 (SHA-256 matches local staging; title/date/Universal Brain Model confirmed), top page HTTP 200 (SHA-256 matches local) with No.57 linked, primary and backup MP3 HTTP 200 (662,733 bytes) with SHA-256 98b9bce63d006a94f0dd55a95f60211dbf036972d689a27dc682fd4ce30309b2 matching local, full ffmpeg decode of the public primary copy passed; past issue 2026-12-12 page HTTP 200 retained; editions/index.json latest_issue=2026-12-13, 57 issues",
+    "verified_at_jst": "2026-12-13T04:16+09:00"
   },
   "research_cutoff": "2026-12-13T04:09:00+09:00",
   "research_cutoff_utc": "2026-12-12T19:09:00Z",
