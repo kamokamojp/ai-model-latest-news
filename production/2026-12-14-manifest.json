@@ -55,7 +55,11 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-14.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "pages_commit": "9e1f931",
+    "main_commit": "20d15b4",
+    "read_back": "edition page HTTP 200 (title/date/Inkling 2 Mini Base and Midjourney V9 confirmed), top page HTTP 200 with No.58 linked, primary and backup MP3 HTTP 200 (734,445 bytes) with SHA-256 aec6a179046cc83b581e387efe9bdaa81f3b3339b72133190d54a64db208f897 matching local, full ffmpeg decode of the public primary copy passed; past issue 2026-12-13 page HTTP 200 retained; editions/index.json latest_issue=2026-12-14, 58 issues",
+    "verified_at_jst": "2026-12-14T04:17+09:00"
   },
   "research_cutoff": "2026-12-14T04:08:00+09:00",
   "research_cutoff_utc": "2026-12-13T19:08:00Z",
