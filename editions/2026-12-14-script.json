@@ -1,0 +1,168 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-14-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-14-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-14.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-14.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "aec6a179046cc83b581e387efe9bdaa81f3b3339b72133190d54a64db208f897",
+    "backup_sha256": "aec6a179046cc83b581e387efe9bdaa81f3b3339b72133190d54a64db208f897",
+    "duration_seconds": 61.11,
+    "file_size_bytes": 734445,
+    "generated_at_jst": "2026-12-14T04:09+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-14",
+  "issue_id": "2026-12-14",
+  "issue_number": 58,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-13T04:09:00+09:00",
+  "previous_issue_id": "2026-12-13",
+  "research_cutoff": "2026-12-14T04:08:00+09:00",
+  "research_cutoff_utc": "2026-12-13T19:08:00Z",
+  "research_file": "../production/2026-12-14-research.json",
+  "scheduled_target_cutoff": "2026-12-14T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 16,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第58号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月14日の確認号です。",
+      "characters": 18
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は、新しい旗艦モデルの発表はありませんでした。",
+      "characters": 25
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "代わりに、日付を明記して3件を紹介します。",
+      "characters": 21
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "Thinking MachinesのInkling 2 Mini Baseは、12月11日公開です。",
+      "characters": 50
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "事後学習前の土台モデルで、重みはApache 2.0です。",
+      "characters": 29
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "安全面の学習は未実施で、直接の提供には向きません。",
+      "characters": 25
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Midjourney V9は、12月9日に既定版になりました。",
+      "characters": 31
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "長い指示と文字の描画が強くなり、4K化も新しくなりました。",
+      "characters": 29
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "編集はV8.2の編集モデルが担う点に注意です。",
+      "characters": 23
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "Mistral Vibe 3.2.3は、12月11日のツールの更新です。",
+      "characters": 36
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "モデルの発表ではなく、検索やWeb取得が強化されました。",
+      "characters": 28
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "GoogleのLyria RealTimeは、12月15日に止まります。",
+      "characters": 36
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "自動の振り替えはないため、利用者は対応が必要です。",
+      "characters": 25
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "詳しくは、記事と発表元のページをご覧ください。",
+      "characters": 23
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "以上、第58号でした。",
+      "characters": 11
+    }
+  ]
+}
