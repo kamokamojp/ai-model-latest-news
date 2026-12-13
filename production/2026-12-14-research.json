@@ -1,0 +1,52 @@
+{
+ "issue_date": "2026-12-14",
+ "issue_number": 58,
+ "scheduled_target_cutoff": "2026-12-14T08:00:00+09:00",
+ "research_cutoff": "2026-12-14T04:08:00+09:00",
+ "research_cutoff_utc": "2026-12-13T19:08:00Z",
+ "previous_issue_id": "2026-12-13",
+ "previous_issue_cutoff": "2026-12-13T04:09:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Thinking Machines Lab",
+   "date": "2026-12-11",
+   "item": "Thinking Machines Lab released Inkling 2 Mini Base on December 11, 2026 (official Hugging Face model card, read directly this round; card states 'Date of release: December 11, 2026', license Apache 2.0). It is the pretrained multimodal base checkpoint (text and image inputs, text outputs) from which the post-trained Inkling 2 Mini assistant (released November 20, covered in an earlier issue) was built, released prior to post-training. Architecture: 24-layer decoder-only looped MoE transformer, middle 12 layers run three times with shared weights (48 layer applications per token), 8 of 128 experts per token, 26.4B total parameters and 5.4B active including looping (3.4B per single pass), trained with a context window of up to 512K tokens. Distributed as a single checkpoint of about 20GB in mixed NVFP4 and MXFP8; supported on 1x NVIDIA DGX Spark, other GPUs with 32GB or more VRAM recommended; serving via SGLang, vLLM and Hugging Face Transformers, and on the Tinker platform for LoRA fine-tuning and raw completion sampling. The card publishes no standalone benchmark suite for the base model. The card states explicitly that it has not undergone safety post-training, has no chat template or built-in refusals, behaves as a next-token predictor, and is not intended for direct end-user or production deployment as a chatbot or assistant; the lab recommends Inkling 2 Mini for production use and gives its own risk assessment that the release is not likely to present material incremental risk beyond the existing open-weight ecosystem. That risk assessment is the lab's own, not independently verified in this round.",
+   "sources": [
+    "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+   ],
+   "date_only": true,
+   "note": "Primary source is the official thinkingmachines/Inkling-2-Mini-Base model card on Hugging Face, read directly this round."
+  },
+  {
+   "vendor": "Midjourney",
+   "date": "2026-12-09",
+   "item": "Midjourney V9 was released as the default version on December 9, 2026 (official Midjourney documentation Version page, read directly this round). Per the official docs: V9 follows prompts more closely than earlier versions and prompts can be up to four times longer than in V8.2; it renders text more reliably including longer passages, and small objects, fine textures and details come through more clearly. New features: a Thinking mode (--thinking); a new 4K upscaler replacing the Subtle and Creative upscalers (SD images 4x and HD images 2x, both to 4096px; 4K upscale costs 2.5 GPU minutes, and an HD 2048px image costs 2 GPU minutes in V9 against 1.3 in V8.2 per the docs comparison chart); one-direction tiling (--tile x / --tile y). Edits on V9 images use the V8.2 Edit Model, which was updated with the V9 release and, per the docs, keeps details such as faces and characters more consistent between scenes; edited results are therefore V8.2 Edit Model outputs. V9 has no Omni Reference per the docs chart. Midjourney publishes no benchmark scores for V9 in the docs, so quality descriptions are the company's own. This is a closed subscription product; the docs page gives no API, weights or parameter count, and none is asserted here.",
+   "sources": [
+    "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+   ],
+   "date_only": true,
+   "note": "Primary source is Midjourney's official documentation (Version page), read directly this round."
+  },
+  {
+   "vendor": "Mistral AI",
+   "date": "2026-12-11",
+   "item": "Mistral AI released Mistral Vibe v3.2.3 on December 11, 2026 (official GitHub release page mistralai/mistral-vibe, read directly this round). Vibe is Mistral's CLI coding agent tool, not a model release; it is included in this issue as a dated tooling update, labelled as such. Added per the release notes: conversation search (Ctrl+/, /find); a hardened local web_fetch tool with SSRF protection, DNS pinning and origin-scoped approvals; a native web_search tool backed by the Mistral Conversations API returning synthesized answers with citations (runs with permission='always' by default in this version); Mistral OIDC sign-in on the EU and US regional API endpoints (api.eu.mistral.ai, api.us.mistral.ai); vibe --session-id UUID to start a session under a chosen ID; provider configurations reading custom HTTP headers from environment variables. The release also changes sign-in precedence (explicit Mistral OIDC sign-in takes precedence over an exported MISTRAL_API_KEY in interactive sessions, while CI runs, vibe -p and VIBE_AUTH_MECHANISM=api_key continue to honor the API key) and fixes, among others, /mcp login failures on Windows with large OAuth tokens. No new Mistral model was released in this item.",
+   "sources": [
+    "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.3"
+   ],
+   "date_only": true,
+   "note": "Primary source is the official mistralai/mistral-vibe GitHub release v3.2.3 page, read directly this round. Tooling update, not a model release."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: official News index newest item remains GPT-6.3 Astra dated December 11 (covered in No.56); the API changelog's newest entries are also December 11. No December 12-14 model release was confirmed (both read directly this round).",
+  "Google: Gemini API changelog newest entry remains December 11 (Gemini 4 prompt-caching pricing notice, covered in No.56); no new model release (read directly this round). Recorded as a deadline, not selected: the December 8 changelog entry deprecates lyria-realtime-exp, which shuts down on December 15, 2026 with no automatic rerouting and no drop-in real-time replacement (non-real-time alternatives lyria-3.5 / lyria-3-clip-preview are named in the changelog); and the December 1 entry states Gemini 4 Argon requests route to gemini-4-carbon at Carbon rates from December 15, 2026.",
+  "Anthropic: Announcements newest item is the December 10 risk-report update (not a model release); latest model release remains Claude Fable 5.2 / Mythos 5.2 dated November 9 (read directly this round). The newsroom header date of December 13 does not correspond to a new model announcement in the Announcements list.",
+  "DeepSeek: official changelog newest entry remains 2026-11-13 (read directly this round).",
+  "xAI: no December model release confirmed in this round's checked scope; latest model remains Grok 4.7 dated September 21.",
+  "Cohere: Transcribe 2 (December 7) was covered in No.52; no newer model release confirmed.",
+  "Meta: Universal Brain Model and Brain Perception Decoder were covered in No.57; no newer model release confirmed in this round's checked scope.",
+  "Amazon: Chronos-3 (December 4) was already covered in No.51, so it is not reused here. Microsoft, NVIDIA, Alibaba Qwen, Moonshot: no dated December 12-14 model release confirmed in this round's checked scope; the Perplexity Decider NIM distribution was covered in No.57."
+ ]
+}
