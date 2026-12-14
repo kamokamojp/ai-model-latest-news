@@ -1,0 +1,161 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-15-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-15-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-15.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-15.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "e6a659f5f52f1a6df474fbaed0c3a40fcf04ec6162f76a60e8a2bb53734070a4",
+    "backup_sha256": "e6a659f5f52f1a6df474fbaed0c3a40fcf04ec6162f76a60e8a2bb53734070a4",
+    "duration_seconds": 59.41,
+    "file_size_bytes": 713997,
+    "generated_at_jst": "2026-12-15T04:12+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-15",
+  "issue_id": "2026-12-15",
+  "issue_number": 59,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-14T04:08:00+09:00",
+  "previous_issue_id": "2026-12-14",
+  "research_cutoff": "2026-12-15T04:11:00+09:00",
+  "research_cutoff_utc": "2026-12-14T19:11:00Z",
+  "research_file": "../production/2026-12-15-research.json",
+  "scheduled_target_cutoff": "2026-12-15T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 15,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第59号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月15日の確認号です。",
+      "characters": 18
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は、DeepSeekの新しい版と、本日発効の期限を紹介します。",
+      "characters": 33
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "DeepSeek V4.1 Flash 1214は、12月14日の更新です。",
+      "characters": 38
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "WebとアプリとAPIで、すでに新しい版に切り替わっています。",
+      "characters": 31
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "呼び出し方と料金は変わらず、モデル名も同じです。",
+      "characters": 24
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "長い作業を任せる力と、パソコン操作が強くなったとされます。",
+      "characters": 29
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "数値はDeepSeek自身の測定です。重みの公開は断定しません。",
+      "characters": 32
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "Googleでは、Lyria RealTimeが本日15日に止まります。",
+      "characters": 36
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "自動の振り替えはなく、代替は非リアルタイムのモデルです。",
+      "characters": 28
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "Gemini 4 Argonも本日から、Carbonへ自動で振り替えられます。",
+      "characters": 39
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "料金は同じですが、思考の量で費用が増える場合があります。",
+      "characters": 28
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "大手の新しい旗艦モデルの発表は、確認した範囲ではありません。",
+      "characters": 30
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "詳しくは、記事と発表元のページをご覧ください。",
+      "characters": 23
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "以上、第59号でした。",
+      "characters": 11
+    }
+  ]
+}

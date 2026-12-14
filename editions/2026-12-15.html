@@ -1,0 +1,62 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第59号。DeepSeek-V4.1-Flash-1214（12月14日更新）と、Googleの12月15日発効の期限2件（Lyria RealTime停止、Gemini 4 ArgonのCarbonへの振替）を紹介。"><title>AIモデル最新情報ラジオ 第59号｜12月15日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 059 · 2026.12.15</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 059</span><span>確認基準時 2026-12-15 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第59号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 0分59秒</span></div><audio controls preload="metadata" src="../audio/2026-12-15.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-15.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-15-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-15-script.md">台本</a> · <a href="../production/2026-12-15-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：bd808ff254aa390209655a748418a2cb00a0001c60e003d019a41e9d368c2181。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 59</p><h1>名前は同じで、<br><em>中身が新しくなる。</em></h1><p class="dek">DeepSeek-V4.1-Flash-1214と、本日発効するGoogleの期限2件を紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月14日 04:08 JSTです。今回の確認では、DeepSeekの公式変更履歴に12月14日付の新しい版の更新がありました。大手各社の新しいモデル発表は、確認した範囲ではありません。あわせて、Googleで本日12月15日に発効する期限2件を紹介します。期限はモデル発表ではありません。</p>
+
+      <section class="story-section" id="deepseek-v41-flash-1214">
+        <h2>DeepSeek：DeepSeek-V4.1-Flash-1214（2026年12月14日更新）</h2>
+        <p>DeepSeekは、V4.1 FlashをDeepSeek-V4.1-Flash-1214に更新しました。公式API変更履歴の2026年12月14日付の項目で確認しています。V4.1 FlashはNVIDIAとAscend 950DTのGPUで共同学習されたモデルで、新しい版はWeb、アプリ、APIのすべてで提供が始まっています。APIの呼び出し方法と料金は変わらず、モデル名は deepseek-flash のままです。</p>
+        <p>公式が示すベンチマークは、Terminal-Bench 4.1が61.1、Terminal-Bench Science 0.1が46.5、SWE-sweepが13.1、OSWorld V2.1が83.3、THU-ResearchMathが65.7です。OSWorldの数値はインターネットに接続しない公式オフライン部分（82課題）での評価で、コーディングエージェントのスコアはClaude Codeのハーネスで取得されました。いずれもDeepSeek自身の測定です。総出力の長さは前版と同程度のまま、ツールを並列に呼ぶことでタスク全体の時間を短縮したと公式は説明します。</p>
+        <p>特に強くなったとされるのがComputer Useで、エージェントの枠組みと権限、明確な指示があれば、モデルがバックグラウンドでコンピュータを操作できます。対応する枠組みとしてDeepSeek Harness、Codex、Claude Code、OpenCodeが挙げられています。公式変更履歴には、このチェックポイントのパラメータ数、文脈の長さ、ライセンス、重みの公開の有無は書かれておらず、本号では断定しません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek — 更新（公式変更履歴）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="google-deadlines">
+        <h2>Google：本日12月15日に発効する期限2件（モデル発表ではない）</h2>
+        <p>音楽生成モデルlyria-realtime-expは、2026年12月15日に停止し、同日からGemini APIとGoogle AI Studioで利用できなくなります。自動の振り替えはなく、Live MusicのセッションはWebSocketのエラーで閉じ、REST呼び出しはHTTP 4xxを返します。リアルタイムの代替はなく、非リアルタイムの代替としてlyria-3.5とlyria-3-clip-previewが変更履歴に挙げられています。</p>
+        <p>Gemini 4 Argonは、12月15日からGoogle AI Studioで選択できなくなり、APIへのリクエストはすべてgemini-4-carbonへCarbonの料金で自動的に振り替えられます。両モデルは同じAPI形式とレート制限を共有し、Standardの料金は入力100万トークンあたり4.00ドル、出力20.00ドルで一致します。ただしCarbonは思考トークンを多く使うことがあり、出力側の費用と待ち時間が増える可能性があります。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">Google — Gemini API 変更履歴</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>OpenAIのGPT-6.3 Astraは第56号で、Thinking Machines LabのInkling 2 Mini Base、Midjourney V9、Mistral Vibe 3.2.3は第58号で紹介済みです。この号では新しい発表として繰り返していません。本号で初めて紹介するのは、DeepSeek-V4.1-Flash-1214の更新と、Googleの期限2件の発効です。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>OpenAIの公式ニュース索引とAPI変更履歴、GoogleのGemini API変更履歴、Anthropicの公式ニュースルーム、DeepSeekの公式変更履歴を直接確認しました。xAI、Mistral、Cohere、Meta、Microsoft、NVIDIA、Alibaba Qwen、Moonshotについても確認しています。</p>
+        <p>OpenAIのAPI変更履歴の最新は12月11日付のGPT-6.3 Astraのままです。GoogleのGemini API変更履歴の最新項目も12月11日付です。Anthropicのモデルの最新項目は11月9日付のClaude Fable 5.2とMythos 5.2のままです。二次報道で見たSuno v6.1とTencent Hunyuan Hy ASR 3.0については、発表元の一次資料を今回直接確認できなかったため、確認済みとして扱っていません。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek — 更新（公式変更履歴）</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">Gemini API 変更履歴</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+          <li><a href="https://openai.com/news/" target="_blank" rel="noopener">OpenAI ニュース</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+        </ul><p><a href="../production/2026-12-15-research.md">全カバレッジ調査記録</a> · <a href="2026-12-15-script.md">第59号台本</a> · <a href="2026-12-15-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第59号の台本</h2><p><a href="2026-12-15-script.md">台本テキスト</a> · <a href="2026-12-15-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第59号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月15日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、DeepSeekの新しい版と、本日発効の期限を紹介します。</p>
+<p><span class="script-speaker">なおと：</span>DeepSeek V4.1 Flash 1214は、12月14日の更新です。</p>
+<p><span class="script-speaker">あかり：</span>WebとアプリとAPIで、すでに新しい版に切り替わっています。</p>
+<p><span class="script-speaker">なおと：</span>呼び出し方と料金は変わらず、モデル名も同じです。</p>
+<p><span class="script-speaker">あかり：</span>長い作業を任せる力と、パソコン操作が強くなったとされます。</p>
+<p><span class="script-speaker">なおと：</span>数値はDeepSeek自身の測定です。重みの公開は断定しません。</p>
+<p><span class="script-speaker">あかり：</span>Googleでは、Lyria RealTimeが本日15日に止まります。</p>
+<p><span class="script-speaker">なおと：</span>自動の振り替えはなく、代替は非リアルタイムのモデルです。</p>
+<p><span class="script-speaker">あかり：</span>Gemini 4 Argonも本日から、Carbonへ自動で振り替えられます。</p>
+<p><span class="script-speaker">なおと：</span>料金は同じですが、思考の量で費用が増える場合があります。</p>
+<p><span class="script-speaker">あかり：</span>大手の新しい旗艦モデルの発表は、確認した範囲ではありません。</p>
+<p><span class="script-speaker">なおと：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">あかり：</span>以上、第59号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
