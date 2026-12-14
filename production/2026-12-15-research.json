@@ -1,0 +1,43 @@
+{
+ "issue_date": "2026-12-15",
+ "issue_number": 59,
+ "scheduled_target_cutoff": "2026-12-15T08:00:00+09:00",
+ "research_cutoff": "2026-12-15T04:11:00+09:00",
+ "research_cutoff_utc": "2026-12-14T19:11:00Z",
+ "previous_issue_id": "2026-12-14",
+ "previous_issue_cutoff": "2026-12-14T04:08:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "DeepSeek",
+   "date": "2026-12-14",
+   "item": "DeepSeek released DeepSeek-V4.1-Flash-1214 on December 14, 2026 (official DeepSeek API changelog, read directly this round). V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and updated to V4.1-Flash-1214; the new model is live across Web, App and API. The API calling method and pricing remain unchanged: use deepseek-flash to access the latest model. Official benchmark table (company's own measurements; coding-agent scores obtained with the Claude Code harness): Terminal-Bench 4.1: 61.1 (up from 39.2 for Flash-1017 per secondary coverage of the same table), Terminal-Bench Science 0.1: 46.5, SWE-sweep: 13.1, OSWorld V2.1: 83.3 on the official offline subset (82 tasks without internet access), THU-ResearchMath: 65.7 (private set of 65 research-level problems from Tsinghua University). With total output length similar to the previous version, parallel tool calls reduce waits for tool results and shorten end-to-end task time. Computer Use is substantially improved for long-horizon autonomous computer operation: with an agent harness, permissions and clear instructions, the model can operate a computer in the background; supported frameworks include DeepSeek Harness, Codex, Claude Code and OpenCode, with backends such as DSH CUA, Trycua and Codex CUA. Project building from scratch and capabilities used in model self-training (kernel authoring, infrastructure/framework design) are also described as stronger. The official changelog entry does not state parameter count, context length, license or open-weights availability for this checkpoint, and none is asserted here (secondary reports conflict on weights availability).",
+   "sources": [
+    "https://api-docs.deepseek.com/updates"
+   ],
+   "date_only": true,
+   "note": "Primary source is DeepSeek's official API changelog entry dated 2026-12-14, read directly this round."
+  },
+  {
+   "vendor": "Google",
+   "date": "2026-12-15",
+   "item": "Two previously announced Gemini API changes take effect on December 15, 2026 (official Gemini API changelog, read directly this round; both were recorded as upcoming deadlines in No.58). (1) Lyria RealTime deprecation (changelog entry dated December 8): lyria-realtime-exp shuts down on December 15, 2026; from that date it is no longer available in the Gemini API or Google AI Studio, API requests do not automatically reroute, Live Music sessions fail with WebSocket close errors and REST calls return HTTP 4xx. lyria-realtime-exp is the only model on the Live Music API (BidiGenerateMusic), which retires the same date. There is no drop-in real-time replacement; for non-real-time music generation the changelog names lyria-3.5 and lyria-3-clip-preview. (2) Gemini 4 Argon deprecation (changelog entry dated December 1): effective December 15, 2026, gemini-4-argon can no longer be selected in Google AI Studio, and all API requests to gemini-4-argon automatically route to gemini-4-carbon at Gemini 4 Carbon rates; both models share the same API schema and rate limits (Standard $4.00 input / $20.00 output per 1M tokens), though Carbon can spend more thinking tokens, which can raise output spend and latency. These are effective-date items, not new model releases, and are labelled as such.",
+   "sources": [
+    "https://ai.google.dev/gemini-api/docs/changelog"
+   ],
+   "date_only": true,
+   "note": "Primary source is Google's official Gemini API changelog (December 8 and December 1 entries), read directly this round. Effective date is December 15, 2026."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: official API changelog newest entries remain December 11 (GPT-6.3 Astra, covered in No.56); official News index likewise. No December 12-15 model release confirmed (both read directly this round).",
+  "Google: Gemini API changelog newest entry remains December 11 (Gemini 4 prompt-caching pricing notice, covered in No.56); no new model release. The December 15 effective items (Lyria RealTime shutdown, Argon routing) are selected as deadline items, not releases.",
+  "Anthropic: official Newsroom read directly this round; Announcements newest model item remains Claude Fable 5.2 / Mythos 5.2 dated November 9. The December 10 risk-report update is not a model release (covered as a record in No.57/58 scope). No new model release confirmed.",
+  "DeepSeek: besides the selected December 14 entry, the official changelog's previous entry is 2026-11-13 (read directly this round).",
+  "xAI: no December model release confirmed in this round's checked scope; latest model remains Grok 4.7 dated September 21.",
+  "Mistral AI: Mistral Vibe v3.2.3 (December 11) was covered in No.58; no newer model release confirmed in this round's checked scope.",
+  "Cohere: Transcribe 2 (December 7) was covered in No.52; no newer model release confirmed.",
+  "Meta, Microsoft, NVIDIA, Alibaba Qwen, Moonshot: no dated December 14-15 model release confirmed in this round's checked scope.",
+  "Secondary reports seen but not selected because the primary official announcement was not directly verified in this round: Suno v6.1 / v6.1-wild rollout reported December 14, and Tencent Hunyuan Hy ASR 3.0 reported December 14. Both are recorded here as unverified-at-primary-source and are not presented as confirmed in the article."
+ ]
+}
