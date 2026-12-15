@@ -1,0 +1,53 @@
+{
+ "issue_date": "2026-12-16",
+ "issue_number": 60,
+ "scheduled_target_cutoff": "2026-12-16T08:00:00+09:00",
+ "research_cutoff": "2026-12-16T04:12:00+09:00",
+ "research_cutoff_utc": "2026-12-15T19:12:00Z",
+ "previous_issue_id": "2026-12-15",
+ "previous_issue_cutoff": "2026-12-15T04:11:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Sakana AI",
+   "date": "2026-12-15",
+   "item": "Sakana AI announced Sakana Code and Fugu Max v2 on December 15, 2026 (official Sakana AI blog post dated December 15, 2026, read directly this round; the page shows a date only, no time). Sakana Code is a high-performance, extensible open-source coding agent; its core engine and CLI are on GitHub under Apache 2.0. It is available as a desktop app for macOS and a CLI for macOS and Linux (Windows support not yet available), with Fugu Max v2 as the default model. Fugu Max v2 is a next-generation orchestration model that brings together open, closed and customized models and is trained end-to-end to schedule each piece of work to the most suitable model; improvements claimed are multi-stage training, a rebuilt training pipeline (stable lower-precision training at larger scale), real-world training data, and adaptive mid-response re-routing on outages or failures. Pricing stated on the announcement page: $1.0 input / $4.5 output / $0.1 cached input per 1M tokens, also accessible directly through the Sakana API. A $10 credit offer runs until January 31, 2027 (while supplies last, first 5,000 accounts per the business coverage of the same announcement). The announcement page does not state a context window or an API model ID, and none is asserted here. Benchmarks are Sakana AI's own runs, averaged over three repetitions of every task, with competitor scores taken from published third-party evaluations (OpenRouter, Artificial Analysis, Zapier AutomationBench) under those sources' own settings: Terminal-Bench 4.0 72.2 (xhigh) / 67.7 (high) at $1.53/$0.82 per task; DeepSWE 85.0 (high) at $0.56; SWE-Atlas-QnA 76.9 (xhigh) / 76.1 (high); MMMU-Pro (Vision) 89.0 (high); SWE-Fish 2.0 (Sakana internal) 80.2 (xhigh) / 76.7 (high); AutomationBench 55.3 (xhigh) / 53.2 (high); Tau3-Banking 52.9 (high); Terminal-Bench-Science 0.1 69.0 (high). Harness comparison: Sakana Code + Fugu Max v2 averaged 75.4% at $0.57 per task (xhigh) and 72.1% at $0.33 (high) across five benchmarks; Sakana disclosed that SWE-PolyBench Verified was excluded from the average because some runs did not isolate the network and some agents downloaded the reference fix.",
+   "sources": [
+    "https://sakana.ai/sakana-code-release/"
+   ],
+   "date_only": true,
+   "note": "Primary source is Sakana AI's official announcement dated December 15, 2026, read directly this round."
+  },
+  {
+   "vendor": "NVIDIA",
+   "date": "2026-12-15",
+   "item": "NVIDIA announced Nemotron 3.5 Decision on its official Technical Blog (page metadata: Published 2026-12-15T16:00:00+00:00, Updated 2026-12-15T19:03:34+00:00; read directly this round). It is an open, customizable 8B model, described as NVIDIA's first decision model: it does not generate text; given a state, a question and a set of options, it returns a probability for every option. Two modes: Fast (reads the state once and answers all questions in the same pass) and Accurate (reads the state together with each question). Availability stated on the page: Hugging Face in NVFP4 (recommended) or BF16; hosted on OpenRouter and BLACKBOX.AI; deployable on Amazon SageMaker JumpStart, Google Cloud and Microsoft Foundry, and via GPU clouds/inference providers including Baseten, Crusoe, DeepInfra, GMI Cloud and Lambda; local runs via vLLM, SGLang and llama.cpp; post-training recipes in NVIDIA NeMo AutoModel and PyTorch. The blog page itself does not state a license name or hosted pricing, and none is asserted here. Performance figures are as reported on NVIDIA's page: median latency about 18 ms per decision on one NVIDIA RTX PRO 6000 on the Hugging Face Decision Index, the lowest of any model with 5B-10B parameters; the model sits on the speed-accuracy frontier in EXO Labs' independent local.ai benchmark on DGX Spark. Partner results quoted by NVIDIA (each partner's own evaluation, not independently verified here): CrowdStrike +15% relative accuracy at about one-fifth the compute; SAP 98.7% of 4,062 held-out invoice decisions; Thoughtworks banking benchmark 59 of 66 prompt injections and 72 of 72 sensitive-data cases, 0.48 s vs 14.2 s per message; Docusign LoRA F1 about 66% to 82%; Plurai 37.6% to 52.3%; WRITER +17 points.",
+   "sources": [
+    "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+   ],
+   "date_only": false,
+   "note": "Primary source is NVIDIA's official Technical Blog post with Published 2026-12-15T16:00:00+00:00 (= 2026-12-16 01:00 JST), read directly this round."
+  },
+  {
+   "vendor": "Google",
+   "date": "2026-12-14",
+   "item": "Supplementary record (not a new model release): Google announced a new proactive Gemini agent and a Gemini Live upgrade on blog.google, Published 2026-12-14T17:00:00+00:00 (= 2026-12-15 02:00 JST), which is BEFORE the previous issue's research cutoff (2026-12-15T04:11+09:00) but was not covered in No.59, whose Google check centred on the Gemini API changelog; it is recorded here explicitly as a supplement, not as a December 15-16 announcement. The new Gemini agent works in one continuous conversation (an Agent tab), gives a morning rundown from Gmail and Calendar, can act across Gmail/Calendar/Drive/Photos and the web, place calls to businesses and make Google Pay purchases with approval, and runs background web work in an isolated virtual machine (Google Cloud Agent Compute Engine). Rollout: free, starting in the US, Canada, Australia and South Korea on Android/iOS/web/macOS/Windows, more countries early next year; Japan is not in the first wave. Gemini Live becomes a proactive personal agent powered by Gemini 4 Live (the model itself was released in the Gemini API on December 2, 2026); Live rollout is global on Android/iOS, free, 70+ languages/dialects per Google. Usage and speed figures in the posts (e.g. daily Live users doubling in six months, responses over 30% faster) are Google's own claims.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   ],
+   "date_only": false,
+   "note": "Primary sources are Google's official blog.google posts with Published 2026-12-14T17:00:00+00:00, read directly in this round's research. Labelled as a pre-cutoff supplement, not a new release of this window."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: official API changelog newest entry remains December 11 (GPT-6.3 Astra, covered in No.56); no December 15-16 model release confirmed in this round's research. Skydive (December 14) is a ChatGPT desktop product feature, not a new model.",
+  "Anthropic: official Newsroom read directly this round; latest model item remains Claude Fable 5.2 / Mythos 5.2 dated November 9; Announcements latest is the December 10 risk-assessment update. No new model release.",
+  "Google: Gemini API changelog newest entries remain December 11 and earlier; no December 15-16 model entry. The December 15 blog post on Gemini 4 accelerating scientific discovery is a case-study post, not a model release.",
+  "DeepSeek: official changelog latest remains the December 14 DeepSeek-V4.1-Flash-1214 entry covered in No.59; no December 15-16 entry.",
+  "xAI: no December 15-16 model announcement confirmed on official xAI sources; flagship remains Grok 4.7 (September). A secondary claim of a December 12 Grok 5 launch contradicts official-docs checks and was not used.",
+  "Mistral AI: Mistral Crash Dynamics is dated December 3 on Mistral's own RSS despite December 15 secondary articles; not new. Mistral Vibe v3.2.3 was covered in No.58.",
+  "Cohere: Transcribe 2 (December 7) was covered in No.52; no newer model release confirmed.",
+  "Meta, Microsoft, Alibaba Qwen, Moonshot, Midjourney, Thinking Machines Lab, Stability, Black Forest Labs, Runway, ElevenLabs: no model release dated December 15-16 confirmed on primary sources in this round's research. Qwen Code v0.30.1 (December 15) is coding-agent tooling, not a model. Moonshot's K3 dates to July 2026 despite secondary 'goes live December 15' claims.",
+  "Suno v6.1 / v6.1-wild (announced December 14) and Tencent Hunyuan Hy ASR 3.0 official version (December 14): both were recorded as unverified in No.59. This round, multiple secondary reports cite the same official announcements (Suno's blog post URL; Tencent Hunyuan's official WeChat account), but the Suno primary page could not be opened directly (domain blocked for the research agent) and no Hy ASR 3.0 model card or repository was found on Tencent's GitHub/Hugging Face (it is a hosted product release, not open weights). Both are therefore still recorded here rather than presented as directly verified, and are dated December 14 in any case."
+ ]
+}
