@@ -1,0 +1,168 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-16-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-16-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-16.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-16.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "c5351f43575204c65fb063e8861e11090ed64d9ed49bce859b2b77201514b749",
+    "backup_sha256": "c5351f43575204c65fb063e8861e11090ed64d9ed49bce859b2b77201514b749",
+    "duration_seconds": 61.35,
+    "file_size_bytes": 737325,
+    "generated_at_jst": "2026-12-16T04:14+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-16",
+  "issue_id": "2026-12-16",
+  "issue_number": 60,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-15T04:11:00+09:00",
+  "previous_issue_id": "2026-12-15",
+  "research_cutoff": "2026-12-16T04:12:00+09:00",
+  "research_cutoff_utc": "2026-12-15T19:12:00Z",
+  "research_file": "../production/2026-12-16-research.json",
+  "scheduled_target_cutoff": "2026-12-16T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 16,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第60号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月16日の確認号です。",
+      "characters": 18
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は、日本のSakana AIと、NVIDIAの新しいモデルです。",
+      "characters": 34
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Sakana AIは、Fugu Max v2とSakana Codeを発表しました。",
+      "characters": 42
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "Fuguは、作業ごとに合うモデルへ振り分ける調整役のモデルです。",
+      "characters": 32
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "価格は入力100万トークンで1ドルと、公式に書かれています。",
+      "characters": 30
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ベンチマークは、Sakana自身の測定です。割り引いて聞いてください。",
+      "characters": 35
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "NVIDIAは、判断専用のNemotron 3.5 Decisionを出しました。",
+      "characters": 41
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "文章を作らず、選択肢ごとの確率だけを返す8Bモデルです。",
+      "characters": 28
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "速さと精度の数値は、NVIDIAと各パートナーの公表です。",
+      "characters": 29
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "補足として、GoogleのGeminiエージェントも記録しています。",
+      "characters": 34
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "こちらは15日午前2時の公開で、前号に入らなかった分です。",
+      "characters": 29
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "新しいモデル発表ではなく、製品の提供開始です。",
+      "characters": 23
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "大手の新しい旗艦モデルは、確認した範囲ではありません。",
+      "characters": 27
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "詳しくは、記事と発表元のページをご覧ください。",
+      "characters": 23
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "以上、第60号でした。",
+      "characters": 11
+    }
+  ]
+}

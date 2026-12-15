@@ -1,0 +1,77 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第60号。Sakana AIのFugu Max v2とSakana Code（12月15日）、NVIDIAのNemotron 3.5 Decision（12月15日16:00 UTC公開）と、GoogleのGeminiエージェントの補足記録を紹介。"><title>AIモデル最新情報ラジオ 第60号｜12月16日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 060 · 2026.12.16</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 060</span><span>確認基準時 2026-12-16 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第60号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 1分1秒</span></div><audio controls preload="metadata" src="../audio/2026-12-16.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-16.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-16-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-16-script.md">台本</a> · <a href="../production/2026-12-16-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：b2f68d3fd32871e530a08571c0b6e76d12c0b047cc6f12d5509096760faaa306。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 60</p><h1>振り分けるモデルと、<br><em>判断だけするモデル。</em></h1><p class="dek">Sakana AIのFugu Max v2と、NVIDIAのNemotron 3.5 Decisionを紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月15日 04:11 JSTです。今回の確認では、Sakana AIのFugu Max v2とSakana Code、NVIDIAのNemotron 3.5 Decisionを確認しました。あわせて、前号に未収録だったGoogleのGeminiエージェント発表を補足として記録します。</p>
+
+      <section class="story-section" id="sakana-fugu-max-v2">
+        <h2>Sakana AI：Fugu Max v2とSakana Code（2026年12月15日）</h2>
+        <p>Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」と、次世代のオーケストレーションモデル「Fugu Max v2」を発表しました。公式ブログは2026年12月15日付です。Sakana CodeのコアエンジンとCLIはApache 2.0でGitHubに公開され、macOS向けアプリとmacOS／Linux向けCLIで提供が始まっています。</p>
+        <p>Fugu Max v2は、オープン、クローズド、カスタムの各モデルを束ね、作業ごとに最も適したモデルへ振り分けるよう学習されたモデルです。価格は公式ページ明記で、入力100万トークンあたり1.0ドル、出力4.5ドル、キャッシュ入力0.1ドルです。公式ページには文脈の長さとAPIのモデルIDの記載はなく、本号では断定しません。</p>
+        <p>ベンチマークは、Fugu Max v2の数値はSakana AI自身の実行（各タスク3回の平均）で、競合値は第三者評価の公表値の流用だと同社が明記しています。Terminal-Bench 4.0が72.2（xhigh）、DeepSWEが85.0（high）、MMMU-Pro（画像）が89.0（high）などです。SWE-PolyBench Verifiedは、一部の実行で正解の修正が取り込まれたため平均から除外したと同社が開示しています。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://sakana.ai/sakana-code-release/" target="_blank" rel="noopener">Sakana AI — Sakana Code and Fugu Max v2（公式ブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="nvidia-nemotron-decision">
+        <h2>NVIDIA：Nemotron 3.5 Decision（2026年12月15日16:00 UTC公開）</h2>
+        <p>NVIDIAは、公式Technical Blogで「Nemotron 3.5 Decision」を発表しました。公開時刻は2026年12月15日16:00（UTC）、日本時間では12月16日01:00です。オープンでカスタマイズ可能な8Bモデルで、文章を生成せず、状態と質問と選択肢から選択肢ごとの確率を返します。エージェントの小さな判断を速く安く済ませるためのモデルです。</p>
+        <p>読み方にはFast（状態を1回読んで全質問に回答）とAccurate（質問ごとに読み直す）の2モードがあります。提供はHugging Face（NVFP4推奨、またはBF16）、OpenRouter、BLACKBOX.AI、Amazon SageMaker JumpStart、Google Cloud、Microsoft Foundryなどです。ブログページ自体にはライセンス名とホスト価格の記載はなく、本号では断定しません。</p>
+        <p>性能はNVIDIAのページの記載で、Hugging FaceのDecision IndexではRTX PRO 6000を1枚使った中央値が1判断あたり約18ミリ秒とされます。パートナーの結果は各社の自己評価の引用で、CrowdStrikeの相対精度15%向上、SAPの請求書判断98.7%などです。独立に検証された数値ではありません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/" target="_blank" rel="noopener">NVIDIA — Nemotron 3.5 Decision（公式Technical Blog）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="google-gemini-agent">
+        <h2>Google：GeminiエージェントとGemini Live（補足記録、モデル発表ではない）</h2>
+        <p>Googleの新しいGeminiエージェントとGemini Liveの更新は、公式ブログで2026年12月14日17:00（UTC）、日本時間12月15日02:00に公開されました。前号の調査基準時より前の公開ですが、第59号では未収録だったため、補足として明示して記録します。新しい発表として扱っていません。</p>
+        <p>Geminiエージェントは、1つの続く会話の中で用事を先回りして処理し、毎朝GmailとCalendarからまとめを提示します。提供は無料で米国、カナダ、オーストラリア、韓国から始まり、日本は初回の対象に含まれません。Gemini LiveはGemini 4 Live（12月2日にAPI提供開始済み）を基盤とする製品の更新で、モデルの発表ではありません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">Google — 新しいGeminiエージェント（公式ブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>DeepSeek-V4.1-Flash-1214は第59号で、OpenAIのGPT-6.3 Astraは第56号で紹介済みです。この号では新しい発表として繰り返していません。本号で初めて紹介するのは、Sakana AIのFugu Max v2とSakana Code、NVIDIAのNemotron 3.5 Decisionで、Googleの件は未収録分の補足記録です。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Sakana AIの公式ブログ、NVIDIAの公式Technical Blog、Googleの公式ブログを直接確認しました。OpenAIの公式ニュース索引とAPI変更履歴、Anthropicの公式ニュースルーム、DeepSeekの公式変更履歴についても確認しています。</p>
+        <p>OpenAIのAPI変更履歴の最新は12月11日付のGPT-6.3 Astraのままです。Anthropicのモデルの最新項目は11月9日付のClaude Fable 5.2とMythos 5.2のままです。DeepSeekの変更履歴の最新も12月14日付のままです。Suno v6.1とTencent Hunyuan Hy ASR 3.0については、公式発表を指す複数の報道までは確認できましたが、一次ページを直接確認できなかったため、確認済みとして扱っていません。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://sakana.ai/sakana-code-release/" target="_blank" rel="noopener">Sakana AI — Sakana Code and Fugu Max v2</a></li>
+          <li><a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/" target="_blank" rel="noopener">NVIDIA — Nemotron 3.5 Decision</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">Google — 新しいGeminiエージェント</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">Gemini API 変更履歴</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+        </ul><p><a href="../production/2026-12-16-research.md">全カバレッジ調査記録</a> · <a href="2026-12-16-script.md">第60号台本</a> · <a href="2026-12-16-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第60号の台本</h2><p><a href="2026-12-16-script.md">台本テキスト</a> · <a href="2026-12-16-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第60号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月16日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、日本のSakana AIと、NVIDIAの新しいモデルです。</p>
+<p><span class="script-speaker">なおと：</span>Sakana AIは、Fugu Max v2とSakana Codeを発表しました。</p>
+<p><span class="script-speaker">あかり：</span>Fuguは、作業ごとに合うモデルへ振り分ける調整役のモデルです。</p>
+<p><span class="script-speaker">なおと：</span>価格は入力100万トークンで1ドルと、公式に書かれています。</p>
+<p><span class="script-speaker">あかり：</span>ベンチマークは、Sakana自身の測定です。割り引いて聞いてください。</p>
+<p><span class="script-speaker">なおと：</span>NVIDIAは、判断専用のNemotron 3.5 Decisionを出しました。</p>
+<p><span class="script-speaker">あかり：</span>文章を作らず、選択肢ごとの確率だけを返す8Bモデルです。</p>
+<p><span class="script-speaker">なおと：</span>速さと精度の数値は、NVIDIAと各パートナーの公表です。</p>
+<p><span class="script-speaker">あかり：</span>補足として、GoogleのGeminiエージェントも記録しています。</p>
+<p><span class="script-speaker">なおと：</span>こちらは15日午前2時の公開で、前号に入らなかった分です。</p>
+<p><span class="script-speaker">あかり：</span>新しいモデル発表ではなく、製品の提供開始です。</p>
+<p><span class="script-speaker">なおと：</span>大手の新しい旗艦モデルは、確認した範囲ではありません。</p>
+<p><span class="script-speaker">あかり：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">なおと：</span>以上、第60号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
