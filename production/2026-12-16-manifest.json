@@ -24,7 +24,7 @@
       "naoto": 10001
     },
     "speed": "standard",
-    "status": "available_locally",
+    "status": "published_verified",
     "style": "normal"
   },
   "checks": {
@@ -55,7 +55,11 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-16.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "pages_commit": "469308f",
+    "main_commit": "06f6c11",
+    "read_back": "edition page HTTP 200 (No.60/Fugu Max v2 confirmed), top page HTTP 200 with No.60 linked, primary and backup MP3 HTTP 200 (737,325 bytes) with SHA-256 c5351f43575204c65fb063e8861e11090ed64d9ed49bce859b2b77201514b749 matching local, full ffmpeg decode of the public primary copy passed; past issue 2026-12-15 page HTTP 200 retained; editions/index.json latest_issue=2026-12-16, 60 issues",
+    "verified_at_jst": "2026-12-16T04:20+09:00"
   },
   "research_cutoff": "2026-12-16T04:12:00+09:00",
   "research_cutoff_utc": "2026-12-15T19:12:00Z",
