@@ -1,0 +1,175 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-17-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-17-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-17.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-17.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "226bff070c4f97f8d0e635c1868efa172b4e87c9a665b777296af8241c2cb289",
+    "backup_sha256": "226bff070c4f97f8d0e635c1868efa172b4e87c9a665b777296af8241c2cb289",
+    "duration_seconds": 70.19,
+    "file_size_bytes": 843309,
+    "generated_at_jst": "2026-12-17T04:18+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-17",
+  "issue_id": "2026-12-17",
+  "issue_number": 61,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-16T04:12:00+09:00",
+  "previous_issue_id": "2026-12-16",
+  "research_cutoff": "2026-12-17T04:16:00+09:00",
+  "research_cutoff_utc": "2026-12-16T19:16:00Z",
+  "research_file": "../production/2026-12-17-research.json",
+  "scheduled_target_cutoff": "2026-12-17T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 17,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第61号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月17日の確認号です。",
+      "characters": 18
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は、Googleの新しいモデルが3件と、Perplexityの研究モデルです。",
+      "characters": 41
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "まず、判断専用のGemini Decision 2です。15日付の発表です。",
+      "characters": 38
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "文章を書かず、選択肢ごとの確率だけを返すモデルです。",
+      "characters": 26
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "価格は入力100万トークンで0.1ドル、出力は無料と公式にあります。",
+      "characters": 34
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "音楽モデルのLyria 4も、15日付で発表されました。",
+      "characters": 28
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "曲の設計図を先に作って、部分ごとに直せるのが特徴です。",
+      "characters": 27
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "48キロヘルツで最大5分。価格は公式ページに書かれていません。",
+      "characters": 31
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Perplexityは、調査エージェントのHydra 1 Flashを公開しました。",
+      "characters": 42
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みと実行の仕組みを公開し、独立評価の結果も載っています。",
+      "characters": 29
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "16日には、セキュリティ専用のGemini Titaniumも発表されました。",
+      "characters": 39
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こちらは、審査を通った提携先だけが使える限定提供です。",
+      "characters": 27
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "数値はGoogleの公表で、独立にはまだ確かめられていません。",
+      "characters": 31
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "大手の新しい主力モデルは、確認した範囲ではありませんでした。",
+      "characters": 30
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "詳しくは、記事と発表元のページをご覧ください。",
+      "characters": 23
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "以上、第61号でした。",
+      "characters": 11
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+ "issue_date": "2026-12-17",
+ "issue_number": 61,
+ "scheduled_target_cutoff": "2026-12-17T08:00:00+09:00",
+ "research_cutoff": "2026-12-17T04:16:00+09:00",
+ "research_cutoff_utc": "2026-12-16T19:16:00Z",
+ "previous_issue_id": "2026-12-16",
+ "previous_issue_cutoff": "2026-12-16T04:12:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Google",
+   "date": "2026-12-15",
+   "item": "Google announced Gemini Decision 2 on its official blog (page dated Dec 15, 2026, date only, no time; read directly this round). It is a decision model, not a generative one: given an input (text, images, audio, video or PDFs) plus fixed questions, it returns probability scores for each option in one step; hundreds of yes/no (noul), multiple-choice (choice) or rubric-scoring (score) questions can be asked against one shared input. API model name from the page's code sample: gemini-decision-2. Pricing on the page: $0.10 per 1M input tokens, $0 output tokens (same as Decision 1); the shared input is billed once per request; a no-cost tier for prototyping is offered in Google AI Studio. Availability: available now through the Gemini Decisions API in Google AI Studio, and in public preview in Gemini for business via Google Cloud. Context: up to 256K tokens in a single request. Vendor claims (Google's own evaluations, on the page): ties for the top spot on the Artificial Analysis Decision Index with 79, up 13 points vs Decision 1; end-to-end API latency lowered to 120-170 ms; more than 30 billion decisions scored through the API since its launch last month (Google teams and external developers). License and parameter count are not stated on the page and are not asserted here. Note: this is Google's decision model and is distinct from NVIDIA's Nemotron 3.5 Decision covered in No.60.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+   ],
+   "date_only": true,
+   "note": "Primary source is Google's official blog post dated December 15, 2026, read directly this round."
+  },
+  {
+   "vendor": "Google DeepMind",
+   "date": "2026-12-15",
+   "item": "Google DeepMind introduced Lyria 4 on its official blog (page dated Dec 15, 2026, date only, no time; read directly this round), described as its newest and best music model, built to work like a collaborator in the studio. Before generating, it maps out a structured, timestamped song plan (sections, BPM, instrumentation, styling, lyrics) for tracks from 45 seconds up to five minutes. It accepts audio references (a single stem, a hummed melody, or a 5-to-20-second style clip), and supports section editing, stem editing/extraction/swap, genre swap, and covers preserving vocals. Lyric translation covers English, Spanish, French, Italian, Portuguese and Japanese while preserving vocal timbre, melody and cadence. Output renders at 48 kHz, up to five minutes, and every generated or edited track carries an imperceptible SynthID watermark. Availability stated on the page: rolling out in Google Flow Music (available today), the Gemini API and Google AI Studio; early preview in the Gemini app for eligible Google AI Ultra subscribers; private preview in Gemini for business via the API; YouTube Dream Track rolling out in Shorts, soon in Studio. Limitations stated by Google: very short local tweaks in a dense mix, fine-grained mixing adjustments, complex time-signature shifts and lyric pronunciation in certain languages are still improving. Pricing, API model ID, license and parameter count are not stated on the page and are not asserted here.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+   ],
+   "date_only": true,
+   "note": "Primary source is Google DeepMind's official blog post dated December 15, 2026, read directly this round."
+  },
+  {
+   "vendor": "Perplexity",
+   "date": "2026-12-16",
+   "item": "Perplexity published Hydra, a multi-agent reinforcement-learning system for open-ended research, on its official hub blog (the page's own citation block dates it 2026-12-16; read directly this round). Hydra trains teams of language-model agents that run short programs in a code sandbox to search and verify primary sources, coordinate over a shared message board and workspace, and learn from reference-free citation graders shaped by dollar costs and modelled parallel latency. Perplexity is releasing the Perplexity Hydra 1 Flash (hydra-1-flash) weights, the standalone code-execution and message-board harness, and the CLI; the harness and CLI are described as open-sourced. Training (Perplexity's own figures): from the open-weight GLM-5.3-Flash, a 321B-parameter mixture-of-experts model kept frozen, using pure RL with rank-32 LoRA adapters (CISPO), no continued pretraining or SFT; the final run used 1,000 NVIDIA GB300 GPUs for roughly five days, over 200B tokens, up to 12,000 concurrent live-web sandboxes, over 70,000 tasks and over 300,000 rollouts; about 43 trillion tokens across a month of experiments. Single-agent held-out reward on WANDR (Perplexity's benchmark) rose from 29.8% to 63.6%. Independent verification noted on the page: Vals AI independently evaluated high-effort single-agent Hydra on Legal Research Bench v2 and Finance Agent v2.1 under external harnesses; it ranks first among open-weight models on Legal Research Bench v2 while more than halving per-task model cost relative to the base model. License, context window and API pricing are not stated on the official page opened and are not asserted here (secondary claims of an MIT license were not verified on the page).",
+   "sources": [
+    "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"
+   ],
+   "date_only": true,
+   "note": "Primary source is Perplexity's official hub blog post (citation date 2026-12-16 on the page), read directly this round."
+  },
+  {
+   "vendor": "Google DeepMind",
+   "date": "2026-12-16",
+   "item": "Google announced Gemini Titanium, a frontier cybersecurity model, in an official blog post titled 'Advancing frontier cyber defense with Gemini Titanium' by Raluca Ada Popa (Google DeepMind), dated December 16, 2026. Provenance note: in this round the official post itself could not be opened directly; the facts here are as carried by multiple independent reports of that same official post (9to5Google, whose item carries the timestamp 2026-12-16T16:00:01+00:00 = December 17, 01:00 JST, and others reproducing the post's text), and the post is listed on Google's official blog. Availability: NOT general availability; only to approved partners through the new Fairwind Beacon tier of the Fairwind Program (additional vetting and the strongest security controls), for approved critical-infrastructure operators, allied governments and authorized red-team/security research providers; also rolling out to select Google teams internally, and available via CodeMender and the API (with Gemini for business) for Fairwind Beacon partners. Pricing as reported from the announcement: $6 per million input tokens / $30 per million output tokens. Seven capabilities listed by Google: vulnerability discovery, exploitation, penetration testing, patching, reverse engineering of sophisticated malware, assisting security operations, and AI red teaming. Vendor claims (Google's own, not independently verified): SEC-Bench Pro 92.2% pass@1; ExploitBench PLUS 63.5%; SRE-Bench 99.2%; CWE-Bench v2 patching 76.9% (one secondary report gives 77.1% - the reports conflict, so the patching figure is not asserted as settled); Chromium testing via CodeMender found 5x more verified vulnerabilities than competing models in its class, including 140 previously unknown vulnerabilities; a 48-hour early test with five leading cyber researchers/groups reported more than 100 zero-days on critical systems (in responsible disclosure, not independently assessable). API model ID, context window, license and parameter count are not stated in the material reviewed and are not asserted here.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/technology/ai/"
+   ],
+   "date_only": false,
+   "note": "Official Google blog post dated December 16, 2026; this round verified via the official blog listing and multiple reports reproducing the post (9to5Google timestamp 2026-12-16T16:00:01Z). The post itself was not opened directly - flagged explicitly."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: official API changelog newest entry remains December 11 (GPT-6.3 Astra, covered in No.56); December 16 items are platform/product updates only, no new model confirmed in this round's research.",
+  "Anthropic: December 16 platform release notes (API tracing, Managed Agents compactions, OpenTelemetry export, Sign in with Claude beta, Rust SDK beta) and Claude for Outlook GA are product/platform updates; latest model remains Claude Fable 5.2 / Mythos 5.2 dated November 9. No new model.",
+  "Google: Gemini API changelog newest entries remain December 11 and earlier; the December 15-16 model items selected here are the blog announcements (Gemini Decision 2, Lyria 4, Gemini Titanium).",
+  "DeepSeek: official changelog latest remains the December 14 DeepSeek-V4.1-Flash-1214 entry covered in No.59; no December 15-16 entry.",
+  "xAI: developer docs still list Grok 4.7 only; December 15-16 items are product features and distribution, no new model.",
+  "Mistral AI: Codestral 3 (claimed December 16 by one secondary site) has no page on mistral.ai / docs.mistral.ai and is unverified - excluded. Mistral Crash Dynamics (Crashtral) exists in official docs (1.5B physics model, GA) but the docs page is undated and secondary coverage dates it earlier in December - not presented as a December 16 release.",
+  "Cohere: latest remains Transcribe 2 (December 7, covered in No.52); nothing in the window.",
+  "Meta, Microsoft, Alibaba Qwen, Moonshot, Zhipu, MiniMax, StepFun, Amazon, Apple, Stability, Black Forest Labs, Runway, Suno, Baidu, Groq, Cerebras, Together, Fireworks: no model release dated December 15-16 confirmed on primary sources in this round's research. Qwen3.8 Flash Next appears as an OpenRouter listing dated December 16, which is not an official Qwen announcement - not confirmed.",
+  "ByteDance / Volcano Engine: Seedance 2.6 and 2.6 Flash were announced December 16 at the FORCE conference per multiple secondary reports citing the official presentation and BytePlus ModelArk listings (dreamina-seedance-2-6 / -flash, both 'coming soon', API not yet open, no official pricing). No standalone official page could be opened directly in this round, so - like Suno v6.1 in No.59/60 - it is recorded here rather than presented as directly verified. Doubao Seed-World 1.0 Preview (invite-only on Ark) and Doubao Seed 2.2 Turbo (December 16) are likewise secondary-only at this point and are recorded, not selected.",
+  "Perplexity Guardian 1 Decider (guardian-1-decider) in the Decisions API as of December 15: known only from secondary summaries citing the official Perplexity API changelog, which was not opened directly this round - recorded, not selected.",
+  "NVIDIA: latest remains Nemotron 3.5 Decision (December 15), covered in No.60. Sakana AI: latest remains Fugu Max v2 + Sakana Code (December 15), covered in No.60; the December 16 Hitachi partnership item is not a model release."
+ ]
+}
