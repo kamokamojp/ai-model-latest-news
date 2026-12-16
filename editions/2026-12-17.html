@@ -1,0 +1,91 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第61号。GoogleのGemini Decision 2とLyria 4（12月15日）、PerplexityのHydra 1 FlashとGoogleのGemini Titanium（12月16日）を紹介。"><title>AIモデル最新情報ラジオ 第61号｜12月17日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 061 · 2026.12.17</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 061</span><span>確認基準時 2026-12-17 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第61号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 1分10秒</span></div><audio controls preload="metadata" src="../audio/2026-12-17.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-17.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-17-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-17-script.md">台本</a> · <a href="../production/2026-12-17-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：ab383d0e5dbb67e3ee382725331a920dc9e12dbe292920ef026fac758ce9bd05。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 61</p><h1>判断するモデル、曲を作るモデル、<br><em>守るモデル。</em></h1><p class="dek">GoogleのGemini Decision 2とLyria 4、PerplexityのHydra 1 Flash、GoogleのGemini Titaniumを紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月16日 04:11 JSTです。今回の確認では、GoogleのGemini Decision 2とLyria 4、PerplexityのHydra 1 Flash、GoogleのGemini Titaniumを確認しました。</p>
+
+      <section class="story-section" id="google-gemini-decision-2">
+        <h2>Google：Gemini Decision 2（2026年12月15日）</h2>
+        <p>Googleは、公式ブログで「Gemini Decision 2」を発表しました。ページは2026年12月15日付です。文章を生成せず、入力と固定の質問から選択肢ごとの確率を返す判断モデルで、はい／いいえ、多肢選択、ルーブリック評価の質問を、1つの共有入力に対して数百件まとめて評価できます。第60号のNVIDIAのNemotron 3.5 Decisionとは別のモデルです。</p>
+        <p>APIのモデル名はページのコード例で gemini-decision-2 です。価格は公式ページ明記で、入力100万トークンあたり0.10ドル、出力は0ドルです。提供はGemini Decisions API（Google AI Studio）で開始済み、Gemini for businessではパブリックプレビューで、1リクエスト最大256Kトークンまで扱えます。ライセンスとパラメータ数はページに記載がなく、本号では断定しません。</p>
+        <p>性能はGoogle自身の評価で、Artificial Analysis Decision Indexでは79点の同率首位、Decision 1から13点向上、APIの遅延は120〜170ミリ秒とされます。独立に検証された数値ではありません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener">Google — Gemini Decision 2（公式ブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="google-lyria-4">
+        <h2>Google DeepMind：Lyria 4（2026年12月15日）</h2>
+        <p>Google DeepMindは、音楽モデル「Lyria 4」を発表しました。公式ブログは2026年12月15日付です。音を出す前に、構成・BPM・楽器編成・歌詞を含む時刻付きの楽曲プランを作り、45秒から最大5分の曲を共同制作のように育てる設計です。</p>
+        <p>自分の録音（ステム、鼻歌、短いスタイルクリップ）を素材にでき、セクション編集、ステムの差し替え、ジャンル変更、ボーカルを保ったカバーができます。歌詞の翻訳は日本語を含む6言語に対応し、出力は48kHz、SynthIDの透かし入りです。提供はFlow Music、Gemini API、AI Studio、Geminiアプリの早期プレビューなどです。価格、APIのモデルID、ライセンスはページに記載がなく、本号では断定しません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" target="_blank" rel="noopener">Google DeepMind — Lyria 4（公式ブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="perplexity-hydra">
+        <h2>Perplexity：Hydra／Hydra 1 Flash（2026年12月16日）</h2>
+        <p>Perplexityは、オープンエンドな調査を行う複数エージェントの強化学習システム「Hydra」を公式ハブブログで発表しました。ページ末尾の引用ブロックに2026年12月16日とあります。モデル「Hydra 1 Flash」（hydra-1-flash）の重みと、コード実行・メッセージボード用ハーネス、CLIが公開されました。</p>
+        <p>学習はPerplexity自身の公表で、GLM-5.3-Flash（321BのMoE）を凍結し、LoRAによる純粋な強化学習を行いました。最終ランはGB300を1,000基、約5日間です。独立評価として、Vals AIがLegal Research Bench v2でオープンウェイト首位と評価し、コストはベースモデルの半分以下だったとページに記されています。ライセンス、文脈長、API価格は開いた公式ページに記載がなく、本号では断定しません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research" target="_blank" rel="noopener">Perplexity — Hydra（公式ハブブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="google-gemini-titanium">
+        <h2>Google DeepMind：Gemini Titanium（2026年12月16日）</h2>
+        <p>Googleは、サイバーセキュリティ専用のフロンティアモデル「Gemini Titanium」を発表しました。公式ブログの記事は2026年12月16日付です。今回は公式記事そのものを直接開くことができなかったため、内容は、同じ公式発表を本文引用つきで伝える複数の独立報道と、公式ブログの一覧掲載で確認したものとして明示します。</p>
+        <p>一般提供はなく、審査付きの新ティアFairwind Beaconを通じた承認済み提携先（重要なインフラの運用者、同盟国の政府、認可されたレッドチーム等）に限られます。価格は報道では入力100万トークンあたり6ドル、出力30ドルです。</p>
+        <p>性能はすべてGoogle自身の公表で、SEC-Bench Proで92.2%、ExploitBench PLUSで63.5%、SRE-Benchで99.2%とされます。パッチ作成の数値は報道間で76.9%と77.1%に食い違うため、確定値として扱いません。Chromiumで未知の脆弱性140件、48時間の早期テストで100件超のゼロデイが報告されたとされますが、独立には評価できません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://blog.google/innovation-and-ai/technology/ai/" target="_blank" rel="noopener">Google — 公式ブログ一覧（Gemini Titanium掲載）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>NVIDIAのNemotron 3.5 DecisionとSakana AIのFugu Max v2は第60号で、DeepSeek-V4.1-Flash-1214は第59号で、OpenAIのGPT-6.3 Astraは第56号で紹介済みです。この号では新しい発表として繰り返していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Googleの公式ブログ（Gemini Decision 2、Lyria 4）とPerplexityの公式ハブブログを直接確認しました。Gemini Titaniumは公式ブログの一覧掲載と公式発表を引用する複数の報道で確認しています。OpenAIの公式API変更履歴、Anthropicの公式ニュース、DeepSeekの公式変更履歴についても確認しています。</p>
+        <p>OpenAIのAPI変更履歴の最新は12月11日付のGPT-6.3 Astraのままです。Anthropicのモデルの最新項目は11月9日付のClaude Fable 5.2とMythos 5.2のままです。DeepSeekの変更履歴の最新も12月14日付のままです。ByteDanceのSeedance 2.6／2.6 Flashは、公式発表を伝える複数の二次報道までは確認できましたが、単体の公式ページを直接開けなかったため、確認済みとして扱っていません。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、独立評価として明記したものを除き、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener">Google — Gemini Decision 2</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" target="_blank" rel="noopener">Google DeepMind — Lyria 4</a></li>
+          <li><a href="https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research" target="_blank" rel="noopener">Perplexity — Hydra</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/technology/ai/" target="_blank" rel="noopener">Google — 公式ブログ一覧（Gemini Titanium）</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">Gemini API 変更履歴</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+        </ul><p><a href="../production/2026-12-17-research.md">全カバレッジ調査記録</a> · <a href="2026-12-17-script.md">第61号台本</a> · <a href="2026-12-17-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第61号の台本</h2><p><a href="2026-12-17-script.md">台本テキスト</a> · <a href="2026-12-17-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第61号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月17日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、Googleの新しいモデルが3件と、Perplexityの研究モデルです。</p>
+<p><span class="script-speaker">なおと：</span>まず、判断専用のGemini Decision 2です。15日付の発表です。</p>
+<p><span class="script-speaker">あかり：</span>文章を書かず、選択肢ごとの確率だけを返すモデルです。</p>
+<p><span class="script-speaker">なおと：</span>価格は入力100万トークンで0.1ドル、出力は無料と公式にあります。</p>
+<p><span class="script-speaker">あかり：</span>音楽モデルのLyria 4も、15日付で発表されました。</p>
+<p><span class="script-speaker">なおと：</span>曲の設計図を先に作って、部分ごとに直せるのが特徴です。</p>
+<p><span class="script-speaker">あかり：</span>48キロヘルツで最大5分。価格は公式ページに書かれていません。</p>
+<p><span class="script-speaker">なおと：</span>Perplexityは、調査エージェントのHydra 1 Flashを公開しました。</p>
+<p><span class="script-speaker">あかり：</span>重みと実行の仕組みを公開し、独立評価の結果も載っています。</p>
+<p><span class="script-speaker">なおと：</span>16日には、セキュリティ専用のGemini Titaniumも発表されました。</p>
+<p><span class="script-speaker">あかり：</span>こちらは、審査を通った提携先だけが使える限定提供です。</p>
+<p><span class="script-speaker">なおと：</span>数値はGoogleの公表で、独立にはまだ確かめられていません。</p>
+<p><span class="script-speaker">あかり：</span>大手の新しい主力モデルは、確認した範囲ではありませんでした。</p>
+<p><span class="script-speaker">なおと：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">あかり：</span>以上、第61号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
