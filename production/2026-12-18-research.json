@@ -1,0 +1,79 @@
+{
+ "issue_date": "2026-12-18",
+ "issue_number": 62,
+ "scheduled_target_cutoff": "2026-12-18T08:00:00+09:00",
+ "research_cutoff": "2026-12-18T04:18:00+09:00",
+ "research_cutoff_utc": "2026-12-17T19:18:00Z",
+ "previous_issue_id": "2026-12-17",
+ "previous_issue_cutoff": "2026-12-17T04:16:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Mistral AI",
+   "date": "2026-12-17",
+   "item": "Mistral AI announced the preview of the Mistral 5 family ('the NemoChonks') on its official news page (Published: 2026-12-17T12:00:06Z; Updated: 2026-12-17T18:11:03Z; read directly this round), jointly pre-trained with NVIDIA through the Nemotron Coalition on NVIDIA's DSX AI Factory Platform and post-trained by Mistral. Mistral 5 Nano: 95B total parameters, about 7B active (blog text; the official Hugging Face card gives 95.2B / 6.7B active), runs on a single NVIDIA Hopper GPU. Mistral 5 Flash: 422B total, 24B active (HF card: 422.1B / 24.1B). Both are mixture-of-experts, accept text and image input with a 1M-token context window per the official HF model cards (the Flash card was read directly this round: 1M-token context, text+image in / text out, reasoning effort low/high/max, required hardware 8xH100, 4xH200, 2xB200 or 2xB300, tokenizer n4-v6 ~262k vocabulary). Pricing on the official blog (Preview): Flash $0.21 input / $0.025 cached input / $0.60 output per 1M tokens; Nano $0.105 / $0.0125 / $0.30. Availability: preview - weights on Hugging Face, OpenRouter, Mistral platform, and Mistral Vibe for paid users. License: Mistral Ecosystem Open-Weight 5 license (a modified MIT license); the blog says the models are free to use unless the user makes a lot of money from them (model hosters or big companies); testing and benchmarking are permitted. Vendor claims: Flash scores 40.4 on the Artificial Analysis Intelligence Index v5.0.2 (as printed on Mistral's own card, credited to Artificial Analysis; no independent Artificial Analysis post or independent runs were found as of Dec 17 - vendor-reported); preliminary malicious-cyber refusal rates 97.7%-100%; external red teaming is ongoing with more safety results in early January. API model IDs are not stated on the blog page; secondary reports name mistral-5-0-flash / mistral-5-0-nano on the Mistral API, not verified on the official page opened.",
+   "sources": [
+    "https://mistral.ai/news/mistral-5/",
+    "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+   ],
+   "date_only": false,
+   "note": "Primary sources are Mistral's official news page (published 2026-12-17T12:00:06Z) and the official Hugging Face model cards (Flash card read directly; changelog on the card: 'December 17, 2026: Initial release of Mistral 5 Flash Preview')."
+  },
+  {
+   "vendor": "Google DeepMind",
+   "date": "2026-12-16",
+   "item": "Google announced Gemini Live 1 and Gemini Live Duplex 1 on its official blog (page dated Dec 16, 2026, date only; read directly this round). Timing note: the official blog/RSS feeds listed the post on Dec 17 at 05:00 JST, after the previous issue's research cutoff (Dec 17 04:16 JST), and No.61 did not cover it, so it is introduced in this issue with the page date stated as Dec 16. Both models share an upgraded foundation from Gemini 4 Live, with real-time video and screen understanding and SynthID-watermarked audio. Gemini Live 1 (API ID gemini-live-1, from the blog's Getting started section): production-grade real-time dialogue model for voice agents at global scale, 70+ languages and 2000+ voices; available in Google AI Studio, via the Gemini API / Live Interactions API, and in Gemini Live on mobile in the Gemini app. Gemini Live Duplex 1 (API ID gemini-live-duplex-1): Google's first full-duplex model - it can see, listen and talk at the same time, with active listening cues and proactive interruption; primarily optimised for English, 2000+ voices; available in Google AI Studio and via the Live Interactions API (WebRTC/WebSocket) with async tool calling and Google Search grounding. Both support implicit context caching with a 95% discount on cached input tokens. Vendor-cited results: on the Artificial Analysis Speech-to-Speech Index, Duplex 1 debuts at #1 overall and Live 1 at #3 (a third-party index as cited by Google); Duplex 1 averages 88.4% on Full-Duplex-Bench v1.5; Live 1 lifts Sierra Tau-Bench 3.0 Voice task completion to 88.0% from 79.2% for the previous model. Google also introduced LiveAV-Bench alongside. Pricing is not stated on the blog post; secondary trackers reading the official Gemini API pricing page on Dec 17 report Live 1 at $0.75 input / $4.50 output per 1M text tokens and $3.00 / $12.00 per 1M audio tokens, and Duplex 1 billed per minute ($0.09/min audio, $0.105/min with video) - recorded here as secondary checks of the official pricing page, not read on the announcement page itself. License: proprietary hosted API, no weights.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+   ],
+   "date_only": true,
+   "note": "Primary source is Google's official blog post dated December 16, 2026, read directly this round; the feed listing time (Dec 17, 05:00 JST) is from a secondary cross-check of the official feeds."
+  },
+  {
+   "vendor": "Meta",
+   "date": "2026-12-16",
+   "item": "Catch-up (published before the previous cutoff but not covered in No.61): Meta announced Muse Image 2 and Muse Video 2 on its official news page (Published: 2026-12-16T10:00:38Z = Dec 16 19:00 JST; page updated Dec 17). API model IDs per Meta's developer docs (via secondary checks of the official pages): muse-image-2.0 and muse-video-2.0 on the Meta Model API. Pricing per Meta's official developer pricing page (via the same secondary checks): Muse Video 2 at $0.08 per second generated plus $0.08 per second of input video; Muse Image 2 at $0.01 per generated image. Video 2 specs per the official research material as reported: clips of 4-30 seconds at 720p, 24 fps, with synced audio and multi-shot support. Availability: rolling out across Muse, Instagram, Edits, WhatsApp and Messenger, plus the Meta Model API. Independent note: Artificial Analysis's AA-Video-T2V v2.1 ranked Muse Video 2 first (Elo 1260 +/-13) per a Dec 17 reading - a third-party ranking, not Meta's claim. This item is presented explicitly as a Dec 16 catch-up, not as a Dec 17-18 announcement.",
+   "sources": [
+    "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/",
+    "https://dev.meta.ai/docs/pricing-rate-limits"
+   ],
+   "date_only": false,
+   "note": "Official Meta news page published 2026-12-16T10:00:38Z; API IDs, specs and pricing rest on secondary checks of Meta's official developer docs/pricing pages, flagged as such."
+  },
+  {
+   "vendor": "Cohere",
+   "date": "2026-12-16",
+   "item": "Catch-up (published before the previous cutoff but not covered in No.61): Cohere announced Parse 5.1, a document-parsing model, on its official blog (Published: 2026-12-16T16:00:00Z = Dec 17 01:00 JST). API model ID parse-v5.1 (official changelog); 2.3B parameters; context length 8192; input is page images, output is clean Markdown. Pricing: $1.00 per 1,000 pages on the Cohere API (down from $1.50), also via Model Vault, Microsoft Foundry, Amazon SageMaker and private/on-prem deployment. Language support expands from 9 to 80 languages. Throughput claim (vendor): 8.7 pages per second on one H100 versus 2.3 for Parse 5.0. Benchmarks are all vendor-run with no independent verification yet: a 12-benchmark average of 78.5, ParseBench 2 overall 88.1, MDPBench 89.6. Parse 5.0 is deprecated on Feb 15, 2027. Presented explicitly as a Dec 16 catch-up.",
+   "sources": [
+    "https://cohere.com/blog/parse-5-1",
+    "https://docs.cohere.com/changelog/parse-v5-1"
+   ],
+   "date_only": false,
+   "note": "Primary source is Cohere's official blog post published 2026-12-16T16:00:00Z and the official changelog entry for parse-v5.1 (via the research round's checks)."
+  },
+  {
+   "vendor": "Perplexity",
+   "date": "2026-12-16",
+   "item": "Follow-up to No.61 (where this item was recorded as secondary-only): Perplexity's official hub blog post for Guardian 1 Decider was read directly this round. Guardian 1 Decider is a decision model for cybersecurity detection: it screens logs, agent sessions and untrusted content against plain-English policy questions in one forward pass and returns a probability, without generating text. The blog post is dated Dec 16, 2026; Perplexity's official X announcement was posted at 04:38 JST on Dec 17, just after the previous cutoff. Available through the Perplexity Decisions API, the new Batch API and OpenRouter as perplexity/guardian-1-decider (alias perplexity/guardian-decider-latest). Pricing stated on the official page: the same list price as Decider v1.3, $0.02 per million input tokens (output free per the official pricing page as checked by secondary trackers). Architecture (vendor): the dense 27B backbone of Decider v1.3 was replaced with the latest Qwen4 mixture-of-experts model (linked by Perplexity to Qwen4-35B-A3B), with sliding-window attention in selected layers; on 256k-token samples it runs 1.3x as fast as Decider Flash v1.3 and 4.5x as fast as Decider v1.3 on a single H200 (vendor tests). Vendor-reported evaluation on SecDetect, Perplexity's own internal benchmark (5,463 cases, 2,342 violations): 0.9229 AUPRC versus 0.8736 for Decider v1.3; on 48 external benchmarks held out of training, its mean AUPRC is 0.8136, narrowly ahead of Claude Haiku 5.5 at 0.8120 - all Perplexity-run, with refusals counted as errors; no third-party verification is presented. Two open-source tools (Numbat and Gleaner, Apache-2.0) accompany the release for endpoint monitoring and log screening.",
+   "sources": [
+    "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity"
+   ],
+   "date_only": true,
+   "note": "Primary source is Perplexity's official hub blog post (dated Dec 16, 2026), read directly this round; No.61 had recorded this item from secondary summaries only."
+  }
+ ],
+ "checked_not_selected": [
+  "OpenAI: no new model since GPT-6.3 Astra (Dec 11, covered in No.56). Dec 17 official items are a customer story and a post-election report; the Skydive computer-control feature (Dec 17) is a product feature, not a model release.",
+  "Anthropic: no new model. Dec 17 items are Claude Conjectures (a biology conjecture catalog and grant program of up to $100M, plus the open-source VIA-align tool - not a model) and the Claude 'quick write' dictation feature with expanded voice languages (a feature, not a model). Latest models remain Claude Fable 5.2 / Mythos 5.2 (Nov 9).",
+  "Google: Gemini API changelog - the new items selected here are the blog announcements (Gemini Live 1 / Live Duplex 1). Decision 2, Lyria 4 and Titanium were covered in No.61.",
+  "xAI: developer docs still list Grok 4.7 (Sep 21) as the flagship; a 'Grok 5 launched Dec 12' story is contradicted by the official docs and is treated as unverified/false.",
+  "DeepSeek: official changelog latest remains the Dec 14 DeepSeek-V4.1-Flash-1214 entry covered in No.59; nothing in the window.",
+  "Cohere: North Code (official blog published 2026-12-17T14:00Z) is an enterprise coding platform, not a model release; its optional PR security review is powered by an unnamed proprietary model with details promised in January - recorded, not selected as a model item. Parse 5.1 is selected above as a catch-up.",
+  "Meta: Muse Image 2 / Muse Video 2 (Dec 16) are selected above as a catch-up; no post-cutoff model release found.",
+  "Microsoft: no new model; latest model item remains MAI Transcribe 2.5 (Dec 3). NVIDIA: no new model; the Dec 17 item is a fine-tuning tutorial for Nemotron 3.5 Decision (covered in No.60).",
+  "Qwen/Alibaba: no new model; latest is Qwen4-35B-A3B (Dec 3). The Dec 17 Qwen item is Qwen Code v0.30.5, a tool release. Moonshot: no new official model (latest Kimi K3.1 Pro, Oct 24); 'Kimi Flash' and K3-removal stories are secondary-only and unverified.",
+  "ByteDance: no new model since the cutoff; latest items are Seed3D 3.0 (Dec 14) and the Dec 15 Ark listings recorded in No.61. Suno: latest remains v6.1 (Dec 14).",
+  "Japan: no new Japanese model release in the window. LINE Yahoo's 'Agent i+' plan (Dec 17) is a paid plan for the existing Agent i service whose footnote names the Gemini Enterprise Agent Platform / OpenAI API as its base - not a new model. Sakana AI's latest remains Fugu Max v2 / Sakana Code (Dec 15, covered in No.60). SB Intuitions' Sarashina3.2 TTS was published Dec 16 16:00 JST, before the cutoff."
+ ]
+}

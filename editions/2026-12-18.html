@@ -1,0 +1,114 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第62号。Mistral AIのMistral 5 Nano／Flashプレビュー（12月17日）、GoogleのGemini Live 1／Live Duplex 1、MetaのMuse Image 2／Muse Video 2、CohereのParse 5.1、PerplexityのGuardian 1 Deciderを紹介。><title>AIモデル最新情報ラジオ 第62号｜12月18日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 062 · 2026.12.18</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 062</span><span>確認基準時 2026-12-18 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第62号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 1分12秒</span></div><audio controls preload="metadata" src="../audio/2026-12-18.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-18.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-18-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-18-script.md">台本</a> · <a href="../production/2026-12-18-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：908107495c9897c00a71254386b0a6cb41c7325388f73a5a24f6b3669758d89b。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 62</p><h1>小さくて速いオープンなモデルと、<br><em>声のモデル。</em></h1><p class="dek">Mistral AIのMistral 5 Nano／Flash、GoogleのGemini Live 1／Live Duplex 1、MetaのMuse Image 2／Muse Video 2、CohereのParse 5.1、PerplexityのGuardian 1 Deciderを紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月17日 04:16 JSTです。今回の確認では、Mistral AIのMistral 5 Nano／Flashプレビュー、GoogleのGemini Live 1／Live Duplex 1、補足としてMetaのMuse Image 2／Muse Video 2とCohereのParse 5.1、PerplexityのGuardian 1 Deciderを確認しました。</p>
+
+      <section class="story-section" id="mistral-5">
+        <h2>Mistral AI：Mistral 5 Nano／Mistral 5 Flash プレビュー（2026年12月17日）</h2>
+        <p>Mistral AIは、Mistral 5ファミリーのプレビューを公式ニュースページで発表しました。公開タイムスタンプは2026年12月17日12:00（UTC）です。愛称は「NemoChonks」で、NVIDIAおよびNemotron Coalitionと共同で事前学習されました。</p>
+        <p>Nanoは総パラメータ95B・アクティブ約7Bで、Hopper GPU 1基で動くとされます。Flashは422B／24Bです。どちらも文章と画像を入力でき、文脈は100万トークン（公式モデルカード）。価格は公式ブログ明記で、Flashが入力100万トークンあたり0.21ドル、出力0.60ドル、Nanoが入力0.105ドル、出力0.30ドルです。ライセンスは修正版MITのMistral Ecosystem Open-Weight 5です。</p>
+        <p>性能はMistral自身の公表で、FlashはArtificial Analysis Intelligence Index v5.0.2で40.4と自社カードに掲載されています。独立した検証はまだ確認できていません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Mistral AI — Mistral 5（公式ニュース）</a></li>
+            <li><a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview" target="_blank" rel="noopener">Mistral 5 Flash Preview（公式モデルカード）</a></li>
+            <li><a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" target="_blank" rel="noopener">Mistral 5 Nano Preview（公式モデルカード）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="google-gemini-live">
+        <h2>Google DeepMind：Gemini Live 1／Gemini Live Duplex 1（公式ブログは2026年12月16日付）</h2>
+        <p>Googleは、リアルタイム音声モデル「Gemini Live 1」と「Gemini Live Duplex 1」を公式ブログで発表しました。ページは2026年12月16日付です。公式フィードへの掲載は日本時間12月17日05:00で前号の調査基準時より後であり、第61号未収録のため、本号で日付を明示して紹介します。</p>
+        <p>Live 1（gemini-live-1）は実運用向けの対話モデルで、70超の言語と2,000超の声に対応し、AI Studio、Gemini API、Geminiアプリで使えます。Duplex 1（gemini-live-duplex-1）はGoogle初の全二重モデルで、見て・聞いて・話すことを同時に行えます。提供はAI StudioとLive Interactions APIです。両モデルともキャッシュ入力は95%引きです。</p>
+        <p>性能はGoogleが引用する形の公表で、Artificial Analysis Speech-to-Speech IndexではDuplex 1が総合1位、Live 1が3位とされます。Duplex 1はFull-Duplex-Bench v1.5で平均88.4%、Live 1のTau-Bench 3.0 Voice完了率は88.0%とされます。価格はブログ記事に記載がありません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank" rel="noopener">Google — Gemini Live 1／Live Duplex 1（公式ブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="meta-muse">
+        <h2>Meta：Muse Image 2／Muse Video 2（2026年12月16日、補足）</h2>
+        <p>前号の基準時より前の公開で第61号未収録のため、補足として明示します。Metaは公式ニュースページで「Muse Image 2」と「Muse Video 2」を発表しました。公開は2026年12月16日10:00（UTC）です。</p>
+        <p>モデルIDは muse-image-2.0 と muse-video-2.0 です。価格はMeta公式の開発者向け価格ページに基づく二次確認で、Video 2が生成1秒あたり0.08ドル＋入力動画1秒あたり0.08ドル、Image 2が1枚あたり0.01ドルです。提供はMuseやInstagram等への展開とMeta Model APIです。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/" target="_blank" rel="noopener">Meta — Muse Image 2／Muse Video 2（公式ニュース）</a></li>
+            <li><a href="https://dev.meta.ai/docs/pricing-rate-limits" target="_blank" rel="noopener">Meta — 開発者向け価格（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="cohere-parse">
+        <h2>Cohere：Parse 5.1（2026年12月16日、補足）</h2>
+        <p>同じく補足です。Cohereは文書解析モデル「Parse 5.1」を公式ブログで発表しました。公開は2026年12月16日16:00（UTC）です。ページ画像からMarkdownを生成します。</p>
+        <p>モデルIDは parse-v5.1、パラメータ数は2.3B、文脈長は8,192です。価格は1,000ページあたり1.00ドルに下がり、対応言語は80に広がりました。ベンチマークはすべて同社の実施で、独立検証はまだありません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://cohere.com/blog/parse-5-1" target="_blank" rel="noopener">Cohere — Parse 5.1（公式ブログ）</a></li>
+            <li><a href="https://docs.cohere.com/changelog/parse-v5-1" target="_blank" rel="noopener">Cohere — 変更履歴 Parse v5.1（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="perplexity-guardian">
+        <h2>Perplexity：Guardian 1 Decider（公式ブログは2026年12月16日付、第61号の追跡）</h2>
+        <p>第61号で二次情報として記録した件です。今回はPerplexityの公式ハブブログを直接確認しました。Guardian 1 Deciderは、セキュリティ検出専用の判断モデルで、ログやエージェントのセッションを平文の方針に照らして確率を返します。ブログは2026年12月16日付、公式Xの告知は日本時間12月17日04:38でした。</p>
+        <p>IDは perplexity/guardian-1-decider で、価格は公式ページにDecider v1.3と同額の入力100万トークンあたり0.02ドルとあります。評価は同社自身の内部ベンチマークSecDetectでAUPRC 0.9229とされ、第三者の検証は示されていません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity" target="_blank" rel="noopener">Perplexity — Guardian 1 Decider（公式ハブブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>GoogleのGemini Decision 2、Lyria 4、Gemini TitaniumとPerplexityのHydra 1 Flashは第61号で、NVIDIAのNemotron 3.5 Decisionは第60号で、DeepSeek-V4.1-Flash-1214は第59号で、OpenAIのGPT-6.3 Astraは第56号で紹介済みです。この号では新しい発表として繰り返していません。MetaとCohereの2件は、公開日が前号の基準時より前であることを明示した補足です。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Mistral AIの公式ニュースページと公式Hugging Faceモデルカード（Flash）、Googleの公式ブログ、Perplexityの公式ハブブログを直接確認しました。OpenAIの公式API変更履歴、Anthropicの公式ニュース、DeepSeekの公式変更履歴についても確認しています。</p>
+        <p>OpenAIの新しいモデルは確認できず、最新は12月11日付のGPT-6.3 Astraのままです。Anthropicの12月17日の項目はClaude Conjecturesと音声入力機能の拡大で、モデル発表ではありません。CohereのNorth Codeは企業向けコーディング基盤です。日本では、窓内の新しいモデル発表は確認できませんでした。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、独立評価として明記したものを除き、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Mistral AI — Mistral 5</a></li>
+          <li><a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview" target="_blank" rel="noopener">Mistral 5 Flash Preview モデルカード</a></li>
+          <li><a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" target="_blank" rel="noopener">Mistral 5 Nano Preview モデルカード</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank" rel="noopener">Google — Gemini Live 1／Live Duplex 1</a></li>
+          <li><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/" target="_blank" rel="noopener">Meta — Muse Image 2／Muse Video 2</a></li>
+          <li><a href="https://dev.meta.ai/docs/pricing-rate-limits" target="_blank" rel="noopener">Meta — 開発者向け価格</a></li>
+          <li><a href="https://cohere.com/blog/parse-5-1" target="_blank" rel="noopener">Cohere — Parse 5.1</a></li>
+          <li><a href="https://docs.cohere.com/changelog/parse-v5-1" target="_blank" rel="noopener">Cohere — 変更履歴 Parse v5.1</a></li>
+          <li><a href="https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity" target="_blank" rel="noopener">Perplexity — Guardian 1 Decider</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">Gemini API 変更履歴</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+        </ul><p><a href="../production/2026-12-18-research.md">全カバレッジ調査記録</a> · <a href="2026-12-18-script.md">第62号台本</a> · <a href="2026-12-18-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第62号の台本</h2><p><a href="2026-12-18-script.md">台本テキスト</a> · <a href="2026-12-18-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第62号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月18日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、Mistralの新しいオープンなモデルが中心です。</p>
+<p><span class="script-speaker">なおと：</span>Mistral 5のプレビューが、17日に発表されました。</p>
+<p><span class="script-speaker">あかり：</span>小さいNanoと、大きいFlashの2つです。</p>
+<p><span class="script-speaker">なおと：</span>Nanoは95Bのパラメータで、GPU1基で動くとされています。</p>
+<p><span class="script-speaker">あかり：</span>価格は公式に、入力100万トークンで0.105ドルからです。</p>
+<p><span class="script-speaker">なおと：</span>Googleは、音声モデルのLive 1とDuplex 1を発表しました。</p>
+<p><span class="script-speaker">あかり：</span>Duplex 1は、聞くことと話すことを同時にできるモデルです。</p>
+<p><span class="script-speaker">なおと：</span>公式ブログは16日付で、提供はAI Studioなどです。</p>
+<p><span class="script-speaker">あかり：</span>補足として、Metaの画像と動画のモデルも紹介します。</p>
+<p><span class="script-speaker">なおと：</span>Muse Image 2とMuse Video 2、16日の発表です。</p>
+<p><span class="script-speaker">あかり：</span>Cohereの文書解析モデル、Parse 5.1も16日の発表です。</p>
+<p><span class="script-speaker">なおと：</span>1,000ページで1ドルと、公式に価格が下がりました。</p>
+<p><span class="script-speaker">あかり：</span>PerplexityのGuardian 1 Deciderも、公式で確認できました。</p>
+<p><span class="script-speaker">なおと：</span>セキュリティのログを判定するモデルです。</p>
+<p><span class="script-speaker">あかり：</span>数値は各社の公表で、独立検証はまだのものが多いです。</p>
+<p><span class="script-speaker">なおと：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">あかり：</span>以上、第62号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
