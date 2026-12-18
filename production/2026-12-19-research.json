@@ -1,0 +1,87 @@
+{
+ "issue_date": "2026-12-19",
+ "issue_number": 63,
+ "scheduled_target_cutoff": "2026-12-19T08:00:00+09:00",
+ "research_cutoff": "2026-12-19T04:12:00+09:00",
+ "research_cutoff_utc": "2026-12-18T19:12:00Z",
+ "previous_issue_id": "2026-12-18",
+ "previous_issue_cutoff": "2026-12-18T04:18:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "OpenAI",
+   "date": "2026-12-18",
+   "item": "OpenAI announced GPT-Live-1.2 and GPT-Live-1.2 Quip on its official announcement page (read directly this round). The page itself prints no date; secondary timestamps place it on Dec 18, 2026 (TechCrunch timestamp 8:00 AM PST Dec 18; a community mirror at 2026-12-18T16:44:26Z), inside this issue's window, and this dating basis is stated explicitly. GPT-Live-1.2 extends the full-duplex architecture of GPT-Live-1 to live video: the model can listen, speak and see at once, processing camera video or a shared phone screen during voice conversations in ChatGPT (iOS/Android). It is now the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT, and also powers voice in Codex; GPT-Live-1.2 Quip is the default for Free and Go users. 15 new ChatGPT voices bring the total to 41 voices across 11 languages. Developers can use GPT-Live-1.2 in the OpenAI API including full-duplex video, with 10 new API voices (40 total) and a new speech_eagerness parameter controlling response pace. Pricing per OpenAI's official API pricing page (checked in this research round, not printed on the announcement page): model ID gpt-live-1.2 at $0.05/min active audio, $0.07/min audio+video, $0.02/min standby, billed per second, with the reasoning backend billed separately. No parameter count or context length is stated officially. Benchmark claims are OpenAI's own evaluation: GPT-Live-1.2 scored higher than or tied every other evaluated model on 4 of 5 video benchmarks and higher than every other model on 4 of 5 voice benchmarks; no independent verification is presented. A GPT-Live 1.2 system card is linked from the announcement.",
+   "sources": [
+    "https://openai.com/index/introducing-gpt-live-1-2/",
+    "https://developers.openai.com/api/docs/pricing"
+   ],
+   "date_only": false,
+   "note": "Primary source is OpenAI's official announcement page, read directly this round; it carries no printed date, so the Dec 18 dating rests on the secondary timestamps recorded here. Pricing is from the official pricing page as checked in the research round."
+  },
+  {
+   "vendor": "Google DeepMind",
+   "date": "2026-12-18",
+   "item": "Google announced Gemini Helium on its official blog (page dated Dec 18, 2026, date only; read directly this round). Helium is a fast model for high-volume workloads, parallel subagents and complex everyday tasks, positioned as the successor to Gemini Hydrogen. Pricing stated on the blog: $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. At its default thinking setting it matches Hydrogen's top intelligence score while using over 40% fewer output tokens (Google's statement). Vendor-reported results: Artificial Analysis Intelligence Index v5.1 score of 55 at the xhigh thinking level (Hydrogen 50); Zapier AutomationBench v1.5 at 52.0%; internal live coding tests estimate 20-30% lower cost at medium thinking and up to 2x faster coding turns at xhigh, with 40% fewer developer cancellations or reverts. Rollout: Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app, and AI Mode for Google AI Pro and Ultra subscribers; Helium is also the default model for the new Gemini agent, and a minimal thinking level is reintroduced for developers via the API. The API model ID gemini-helium is reported by secondary sources reading Google's API documentation; it is not printed on the blog page and is flagged as unverified on the primary page. License: proprietary hosted API, no weights.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   ],
+   "date_only": true,
+   "note": "Primary source is Google's official blog post dated December 18, 2026, read directly this round."
+  },
+  {
+   "vendor": "Meta",
+   "date": "2026-12-17",
+   "item": "Catch-up (published after the previous issue's previous cutoff but not covered in No.62): Meta published Muse Realtime Voice on its official research blog (Published: 2026-12-17T00:00:00Z = Dec 17 09:00 JST). It is a speech-to-speech model, opened to developers via the Meta Model API and partners LiveKit and Pipecat. Secondary reports citing Meta/Artificial Analysis put API pricing at $0.02/minute and report that, paired with a Muse Ember 1.0 Max backend, it scored 87 on the Artificial Analysis Speech-to-Speech Index at $1.41/hr of input audio ($1.20 voice + $0.21 Ember tokens) - an Artificial Analysis figure as reported by Meta, not independently verified here. The model ID muse-realtime-voice-1.0 is reported secondarily and was not confirmed on the official page read. Presented explicitly as a Dec 17 catch-up, not as a Dec 18-19 announcement.",
+   "sources": [
+    "https://research.meta.ai/blog/muse-realtime-voice"
+   ],
+   "date_only": false,
+   "note": "Official Meta research blog published 2026-12-17T00:00:00Z; pricing, index score and model ID rest on secondary reports citing Meta/Artificial Analysis and are flagged as such."
+  },
+  {
+   "vendor": "Google",
+   "date": "2026-12-17",
+   "item": "Catch-up (not covered in No.62): Google announced EmbeddingGemma for Biomedicine on its official blog (page dated Dec 17, 2026). It is an open multimodal embedding model built on the Gemma 4 architecture, with modular encoders of 270M parameters (text only) and 440M parameters (text+images), a 768-dimensional embedding space and an 8,192-token context. Available on Hugging Face, the Gemini platform and Kaggle under the HAI-DEF Terms of Use. Vendor claim (Google's model card): it outperforms baselines on 32 of 33 primary biomedical benchmarks; no independent verification is presented. Presented explicitly as a Dec 17 catch-up.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+   ],
+   "date_only": true,
+   "note": "Primary source is Google's official blog post dated December 17, 2026, as recorded in this round's research."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "Anthropic",
+   "note": "No new model in window. The Dec 17 announcement (Claude Conjectures) is not a model; the newest model remains Claude Haiku 5.5 (Oct 7) per this round's checks, and a Dec 18 press item re-running it is not a new release."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No new model; developer docs still list Grok 4.7 as newest. A Dec 17 post by Elon Musk is only a teaser for later Grok versions."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new model; latest is DeepSeek-V4.1-Flash-1214 (Dec 14, covered in No.59)."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "Mistral 5 Nano/Flash were covered in No.62 (published 2026-12-17T12:00:06Z); nothing newer in window."
+  },
+  {
+   "vendor": "Microsoft / NVIDIA / Qwen / Amazon",
+   "note": "No new model in window (latest: Microsoft MAI Code 2.1, Dec 11; NVIDIA Nemotron 3.5 Decision, Dec 15, covered in No.60; Qwen listing Dec 8; Amazon Ergo, Dec 1)."
+  },
+  {
+   "vendor": "Moonshot AI",
+   "note": "No new model (latest K3.1 Pro, Oct 24). A scheduled retirement of the Kimi K3 IDs k3/k3-256k on Dec 18 was reported only secondarily; the official docs page was not fetched directly in this round, so it is recorded as unverified and not presented as news."
+  },
+  {
+   "vendor": "Thinking Machines Lab",
+   "note": "Inkling Interaction: the official page read shows no date in its text, so it cannot be placed inside the window from the primary source; secondary sources date it Dec 17, before the cutoff. Not selected."
+  },
+  {
+   "vendor": "Japan",
+   "note": "No new Japanese model release in window across the official sources checked (Sakana AI, LY Corp, Preferred Networks/PLaMo, NII/llm-jp, RIKEN, ELYZA, Stockmark, CyberAgent, SB Intuitions, NTT, Fujitsu, NEC, Sony and others). Latest items are all dated Dec 15 or earlier, or are non-model news."
+  }
+ ]
+}

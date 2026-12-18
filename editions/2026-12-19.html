@@ -1,0 +1,96 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第63号。OpenAIのGPT-Live-1.2（12月18日）、GoogleのGemini Helium、MetaのMuse Realtime Voice、GoogleのEmbeddingGemma for Biomedicineを紹介。>
+<title>AIモデル最新情報ラジオ 第63号｜12月19日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 063 · 2026.12.19</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 063</span><span>確認基準時 2026-12-19 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第63号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 1分11秒</span></div><audio controls preload="metadata" src="../audio/2026-12-19.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-19.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-19-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-19-script.md">台本</a> · <a href="../production/2026-12-19-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：376394d8efa92b5634b65088029b681895210d000b6c35ab3a52d9856432c5ea。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 63</p><h1>見ながら話せる声のモデルと、<br><em>速くて安い頭脳。</em></h1><p class="dek">OpenAIのGPT-Live-1.2、GoogleのGemini Helium、MetaのMuse Realtime Voice、GoogleのEmbeddingGemma for Biomedicineを紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月18日 04:18 JSTです。今回の確認では、OpenAIのGPT-Live-1.2、GoogleのGemini Helium、補足としてMetaのMuse Realtime VoiceとGoogleのEmbeddingGemma for Biomedicineを確認しました。</p>
+
+      <section class="story-section" id="openai-gpt-live">
+        <h2>OpenAI：GPT-Live-1.2／GPT-Live-1.2 Quip（2026年12月18日）</h2>
+        <p>OpenAIは、音声モデル「GPT-Live-1.2」を公式発表ページで発表しました。ページ自体には日付の表示がなく、二次情報のタイムスタンプにより12月18日の発表として扱います。GPT-Live-1の全二重アーキテクチャをライブ映像へ拡張し、聞く・話す・見るを同時に行えます。</p>
+        <p>ChatGPTのPlus／Pro／Business／Enterpriseで標準の音声モデルとなり、iOSとAndroidでライブ映像と画面共有が使えます。Codexの音声も担います。Free／Goでは軽量版のQuipが標準です。声はChatGPTで41種類、APIで40種類使えます。応答の速さを調整する speech_eagerness も追加されました。</p>
+        <p>価格は公式API価格ページの確認で、gpt-live-1.2 が音声1分あたり0.05ドル、音声＋映像0.07ドル、待機0.02ドルです。性能はOpenAI自身の評価で、映像・音声の各5項目中4項目で首位級とされ、独立検証は示されていません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">OpenAI — GPT-Live-1.2（公式発表）</a></li>
+            <li><a href="https://developers.openai.com/api/docs/pricing" target="_blank" rel="noopener">OpenAI — API価格（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="google-helium">
+        <h2>Google DeepMind：Gemini Helium（公式ブログは2026年12月18日付）</h2>
+        <p>Googleは、高速モデル「Gemini Helium」を公式ブログで発表しました。ページは2026年12月18日付です。大量処理や並行サブエージェントに向けた、Gemini Hydrogenの後継です。</p>
+        <p>価格はブログ明記で、入力100万トークンあたり1.50ドル、出力7.50ドル、文脈は100万トークンです。既定の思考設定でHydrogenの最高知能スコアに出力トークン40%以上減で並ぶとされます。Artificial Analysis Intelligence Index v5.1ではxhigh時に55とされます（いずれもGoogleの公表）。</p>
+        <p>提供はGemini API、AI Studio、Antigravity、Gemini for business、Geminiアプリ、AI Modeです。新Geminiエージェントの既定モデルでもあります。APIのモデルID gemini-helium は二次情報によるもので、ブログには記載がありません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener">Google — Gemini Helium（公式ブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="meta-muse-realtime">
+        <h2>Meta：Muse Realtime Voice（2026年12月17日、補足）</h2>
+        <p>第62号で未収録のため、補足として明示します。Metaは公式リサーチブログで音声変換モデル「Muse Realtime Voice」を公開しました。公開は2026年12月17日00:00（UTC）です。Meta Model APIとLiveKit／Pipecat経由で開発者に開放されました。</p>
+        <p>価格は二次情報でAPIが1分あたり0.02ドルとされます。Artificial Analysisの音声指標で87とする数値はMetaが伝えるもので、独立検証は確認していません。モデルID muse-realtime-voice-1.0 も二次情報によるものです。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://research.meta.ai/blog/muse-realtime-voice" target="_blank" rel="noopener">Meta — Muse Realtime Voice（公式リサーチブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="google-embeddinggemma-biomed">
+        <h2>Google：EmbeddingGemma for Biomedicine（公式ブログは2026年12月17日付、補足）</h2>
+        <p>同じく補足です。Googleは生物医学向け埋め込みモデル「EmbeddingGemma for Biomedicine」を公式ブログで発表しました。ページは2026年12月17日付です。Gemma 4アーキテクチャに基づくオープンモデルです。</p>
+        <p>エンコーダは文章のみ270Mパラメータ、文章＋画像440Mパラメータで、埋め込みは768次元、文脈は8,192トークンです。Hugging Face等でHAI-DEF利用規約のもとで提供されます。性能はGoogleのモデルカードの主張で、独立検証は示されていません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" target="_blank" rel="noopener">Google — EmbeddingGemma for Biomedicine（公式ブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>Mistral AIのMistral 5 Nano／Flash、GoogleのGemini Live 1／Live Duplex 1、MetaのMuse Image 2／Muse Video 2、CohereのParse 5.1、PerplexityのGuardian 1 Deciderは第62号で紹介済みです。この号では新しい発表として繰り返していません。MetaとGoogleの2件は、公開日が12月17日であることを明示した補足です。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>OpenAIの公式発表ページと公式API価格ページ、Googleの公式ブログ（Gemini Helium）を直接確認しました。Anthropicの公式ニュース、DeepSeekの公式変更履歴、OpenAIの公式API変更履歴についても確認しています。日本の各社の公式一次資料も確認しました。</p>
+        <p>Anthropicの新しいモデルは確認できず、最新はClaude Haiku 5.5のままです。xAIの最新はGrok 4.7のままです。MoonshotのKimi K3の提供終了予定は二次情報のみのためニュースとして扱っていません。Thinking Machines LabのInkling Interactionは公式ページに日付がなく、窓内と断定できないため選定していません。日本では、窓内の新しいモデル発表は確認できませんでした。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、独立評価として明記したものを除き、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">OpenAI — GPT-Live-1.2</a></li>
+          <li><a href="https://developers.openai.com/api/docs/pricing" target="_blank" rel="noopener">OpenAI — API価格</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener">Google — Gemini Helium</a></li>
+          <li><a href="https://research.meta.ai/blog/muse-realtime-voice" target="_blank" rel="noopener">Meta — Muse Realtime Voice</a></li>
+          <li><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" target="_blank" rel="noopener">Google — EmbeddingGemma for Biomedicine</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek 変更履歴</a></li>
+        </ul><p><a href="../production/2026-12-19-research.md">全カバレッジ調査記録</a> · <a href="2026-12-19-script.md">第63号台本</a> · <a href="2026-12-19-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第63号の台本</h2><p><a href="2026-12-19-script.md">台本テキスト</a> · <a href="2026-12-19-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第63号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月19日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、声と映像のモデルと、速いモデルが中心です。</p>
+<p><span class="script-speaker">なおと：</span>OpenAIが、GPT-Live-1.2を発表しました。</p>
+<p><span class="script-speaker">あかり：</span>全二重の音声に、ライブ映像と画面共有が加わりました。</p>
+<p><span class="script-speaker">なおと：</span>ChatGPTの有料プランなどで、標準の音声モデルになりました。</p>
+<p><span class="script-speaker">あかり：</span>新しいパラメータで、応答の速さも調整できます。</p>
+<p><span class="script-speaker">なおと：</span>価格は公式の価格ページで、音声が1分0.05ドルです。</p>
+<p><span class="script-speaker">あかり：</span>Googleは、Gemini Heliumを発表しました。ブログは18日付です。</p>
+<p><span class="script-speaker">なおと：</span>高速で大量の処理に向く、Hydrogenの後継です。</p>
+<p><span class="script-speaker">あかり：</span>価格は入力100万トークンで1.50ドル、文脈は100万トークンです。</p>
+<p><span class="script-speaker">なおと：</span>既定の思考設定で、前世代の最高水準に並ぶとされています。</p>
+<p><span class="script-speaker">あかり：</span>補足として、Metaの音声モデルも紹介します。</p>
+<p><span class="script-speaker">なおと：</span>Muse Realtime Voice、17日の発表です。</p>
+<p><span class="script-speaker">あかり：</span>Googleの医療向け埋め込みモデルも、17日の発表です。</p>
+<p><span class="script-speaker">なおと：</span>EmbeddingGemma for Biomedicineといいます。</p>
+<p><span class="script-speaker">あかり：</span>数値は各社の公表で、独立検証はまだのものが多いです。</p>
+<p><span class="script-speaker">なおと：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">あかり：</span>以上、第63号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
