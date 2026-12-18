@@ -24,7 +24,7 @@
       "naoto": 10001
     },
     "speed": "standard",
-    "status": "available_locally",
+    "status": "available",
     "style": "normal"
   },
   "checks": {
@@ -55,7 +55,9 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-19.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "gh_pages_commit": "4c9a727",
+    "main_commit": "ca4ed31"
   },
   "research_cutoff": "2026-12-19T04:12:00+09:00",
   "research_cutoff_utc": "2026-12-18T19:12:00Z",
