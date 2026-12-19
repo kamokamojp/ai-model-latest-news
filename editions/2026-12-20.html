@@ -1,0 +1,90 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第64号。MetaのMuse Glimmer 1.5（12月18日）、Microsoft FoundryのMuse 3モデル、AnthropicのAI研究セーフガード拡大を紹介。>
+<title>AIモデル最新情報ラジオ 第64号｜12月20日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 064 · 2026.12.20</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 064</span><span>確認基準時 2026-12-20 04:10 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第64号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 1分6秒</span></div><audio controls preload="metadata" src="../audio/2026-12-20.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-20.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-20-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-20-script.md">台本</a> · <a href="../production/2026-12-20-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：a00f9a3b9b430792ac49f0e062007fb3d20eeacf6cf61d2e7b4133036cac8a79。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 64</p><h1>自分の機械で動く頭脳と、<br><em>AI研究に引かれた一線。</em></h1><p class="dek">MetaのMuse Glimmer 1.5、Microsoft FoundryのMuse 3モデル、AnthropicのAI研究セーフガード拡大を紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月19日 04:12 JSTです。今回の確認では、MetaのMuse Glimmer 1.5、Microsoft FoundryでのMuse 3モデルの提供開始、AnthropicのAI研究セーフガード拡大とClaude Platformの更新を確認しました。</p>
+
+      <section class="story-section" id="meta-glimmer">
+        <h2>Meta：Muse Glimmer 1.5（2026年12月18日）</h2>
+        <p>Meta Superintelligence Labsは、オープンウェイトのモデル「Muse Glimmer 1.5」を公開しました。公式モデルカードの表示は「2026年12月」のみで、12月18日の公開日はArtificial AnalysisとEpoch AIの記録によります。約29.6Bパラメータのマルチモーダルモデルで、文脈は100万トークン超、知識カットオフは2026年2月28日です。</p>
+        <p>ウェイトはBF16と4ビット版2種（INT4／NVFP4）などがすべてApache 2.0で公開され、ローカル推論エンジン muse-inference も公開されました。性能はMeta自身の表でDeepSWE v1.1が74.1（推論設定が1.0と異なる比較）、第三者のArtificial AnalysisはIntelligence Index v5.1で31としています。Meta自身のAPIでは提供されず、利用はローカル実行か第三者ホスティング経由です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B" target="_blank" rel="noopener">Meta — Muse Glimmer 1.5 モデルカード（公式）</a></li>
+            <li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4" target="_blank" rel="noopener">Meta — Muse Glimmer 1.5 NVFP4（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="microsoft-foundry-muse">
+        <h2>Microsoft／Meta：Muse 3モデルがMicrosoft Foundryでパブリックプレビュー（2026年12月18日）</h2>
+        <p>Microsoftは公式Foundryブログで、MetaのMuse Wonder、Muse Spark 1.3、Muse Ember 1.1がMicrosoft Foundryのモデルカタログに追加されたと発表しました。ページのPublished表示は2026年12月18日 8:03:44 PMで、タイムゾーンの表示はありません。デプロイはGlobal Standardです。</p>
+        <p>価格表はDirect Meta Model pricingとして、100万トークンあたりWonderが入力4.00ドル／出力20.00ドル、Spark 1.3が1.25ドル／4.25ドル、Ember 1.1が0.07ドル／0.35ドルです。価格表はPublic Previewと示す一方、本文にはgenerally availableとあり、公式ページ内に表記の不整合があります。この号では表に従いパブリックプレビューとして扱います。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214" target="_blank" rel="noopener">Microsoft — Foundry ブログ（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="anthropic-safeguards">
+        <h2>Anthropic：AI研究に対するセーフガードを拡大（2026年12月18日）</h2>
+        <p>Anthropicは公式発表で、次期OpusモデルからLLMの事前学習（学習データ、トークナイザ、アーキテクチャ、最適化、スケーリング）に関する研究支援をブロックすると発表しました。ブロックは可視化され、アプリでは旧モデルへ自動フォールバックします。Fable 5.2以降は公開モデルの学習方法も変え、この分野での能力向上を緩やかにしているとされます。なお、この発表は公式ページを直接取得できず、全文ミラーとReuters配信で照合しました。</p>
+        <p>自社の次期大規模事前学習は少なくとも6週間延期し、新フロンティアモデルの能力研究利用前に14日間の待機期間を試験中です。内部研究用モデルは対象外で、コーディングやLLM以外の機械学習は対象外と明記されています。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic — ニュースルーム（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="anthropic-platform">
+        <h2>Anthropic：Claude Platform リリースノート（2026年12月18日）</h2>
+        <p>公式リリースノートの2026年12月18日の項目で、MCPコネクタ向けに「MCPツールからの画像」がベータで開始されました。ベータヘッダー mcp-client-2026-11-21 を使うと、ツールが返した画像をClaudeが受け取り、応答の mcp_tool_result ブロックに含まれます。同日にはTLS証明書のP-384鍵への移行も記録されています。モデル発表ではなく、APIと提供条件の更新です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Anthropic — Claude Platform リリースノート（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>OpenAIのGPT-Live-1.2、GoogleのGemini Helium、MetaのMuse Realtime Voice、GoogleのEmbeddingGemma for Biomedicineは第63号で、Mistral AIのMistral 5 Nano／Flashは第62号で紹介済みです。この号では新しい発表として繰り返していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Metaの公式モデルカード（Hugging Face）、Microsoftの公式Foundryブログ、Anthropicの公式Claude Platformリリースノートを直接確認しました。Anthropicのセーフガード発表は公式ページ自体を直接取得できず、全文ミラーとReuters配信で照合しています。OpenAIの公式API変更履歴、DeepSeekの公式変更履歴、日本の各社の公式一次資料も確認しました。</p>
+        <p>OpenAIの新しいモデルは確認できず、12月18日の研究発表はモデル発表ではありません。xAIのロードマップ投稿は今後の予定の表明にとどまります。MoonshotのKimi K3の引退報道とByteDanceのSeedance 2.6の報道は一次資料を直接確認できていないため、ニュースとして扱っていません。日本では、窓内の新しいモデル発表は確認できませんでした。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、独立評価として明記したものを除き、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B" target="_blank" rel="noopener">Meta — Muse Glimmer 1.5 モデルカード</a></li>
+          <li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4" target="_blank" rel="noopener">Meta — Muse Glimmer 1.5 NVFP4</a></li>
+          <li><a href="https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214" target="_blank" rel="noopener">Microsoft — Foundry ブログ</a></li>
+          <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic ニュースルーム</a></li>
+          <li><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Anthropic — Claude Platform リリースノート</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek 変更履歴</a></li>
+        </ul><p><a href="../production/2026-12-20-research.md">全カバレッジ調査記録</a> · <a href="2026-12-20-script.md">第64号台本</a> · <a href="2026-12-20-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第64号の台本</h2><p><a href="2026-12-20-script.md">台本テキスト</a> · <a href="2026-12-20-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第64号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月20日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、Metaのオープンなモデルが中心です。</p>
+<p><span class="script-speaker">なおと：</span>Metaが、Muse Glimmer 1.5を公開しました。18日の発表です。</p>
+<p><span class="script-speaker">あかり：</span>約30Bのモデルで、Apache 2.0で重みが公開されました。</p>
+<p><span class="script-speaker">なおと：</span>量子化版は、家庭用GPU1枚でも動かせる設計です。</p>
+<p><span class="script-speaker">あかり：</span>推論エンジン、muse-inferenceも公開されました。</p>
+<p><span class="script-speaker">なおと：</span>Microsoft Foundryでは、Museの3モデルがプレビュー開始です。</p>
+<p><span class="script-speaker">あかり：</span>Wonder、Spark 1.3、Ember 1.1の3種類です。</p>
+<p><span class="script-speaker">なおと：</span>価格はEmber 1.1が入力100万トークンで0.07ドルからです。</p>
+<p><span class="script-speaker">あかり：</span>Anthropicは、AI研究へのセーフガード拡大を発表しました。</p>
+<p><span class="script-speaker">なおと：</span>次期Opusから、LLMの事前学習研究をブロックします。</p>
+<p><span class="script-speaker">あかり：</span>ブロックは可視化され、旧モデルへ自動で切り替わります。</p>
+<p><span class="script-speaker">なおと：</span>Claude Platformでは、MCPツールの画像がベータ対応です。</p>
+<p><span class="script-speaker">あかり：</span>数値は各社の公表で、独立検証はまだのものが多いです。</p>
+<p><span class="script-speaker">なおと：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">あかり：</span>以上、第64号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
