@@ -1,0 +1,91 @@
+{
+ "issue_date": "2026-12-20",
+ "issue_number": 64,
+ "scheduled_target_cutoff": "2026-12-20T08:00:00+09:00",
+ "research_cutoff": "2026-12-20T04:10:00+09:00",
+ "research_cutoff_utc": "2026-12-19T19:10:00Z",
+ "previous_issue_id": "2026-12-19",
+ "previous_issue_cutoff": "2026-12-19T04:12:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Meta",
+   "date": "2026-12-18",
+   "item": "Meta Superintelligence Labs released Muse Glimmer 1.5 as open weights. The official model card on Hugging Face (meta-models organisation, read directly this round) describes a ~29.6B-parameter dense causal transformer with a ~1.8B-parameter perception (vision) encoder, 52 layers, text/image/video input and text output, a context length of over 1M tokens (up to 4,096 visual tokens per image), and a knowledge cutoff of 2026-02-28. All artifacts are Apache 2.0: full-precision BF16 weights, two 4-bit quantized builds (INT4 and NVFP4, trained by quantization-aware distillation from the BF16 model), DFlash-2 speculative-decoding drafter heads and the vision encoder. Meta also open-sourced the muse-inference local engine. The model card itself gives the release month only (December 2026); the December 18, 2026 release date is recorded by Artificial Analysis and Epoch AI. Version 1.5 keeps the Glimmer 1.0 architecture and is retrained (distilled from Muse Wonder, per the model card coverage). Meta's own benchmark table (vendor-reported, highest reasoning setting xhigh for 1.5 versus high for 1.0, so the settings differ) puts DeepSWE v1.1 at 74.1 versus 4.4 for Glimmer 1.0. Artificial Analysis's own page (third party) scores Glimmer 1.5 at 31 on Intelligence Index v5.1 at xhigh, the highest of the open-weights models between 4B and 40B parameters that it tracks. Meta does not serve Glimmer on its own Model API; use is local or via third-party hosting, so there is no per-token price. The card warns that safeguards in an open-weights model can be weakened or removed by fine-tuning and that evaluation results apply only to the released checkpoint.",
+   "sources": [
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4"
+   ],
+   "date_only": true,
+   "note": "Primary source is Meta's official Hugging Face model card (meta-models), read directly this round; the card states December 2026 only, and the Dec 18 dating rests on Artificial Analysis / Epoch AI records, stated explicitly."
+  },
+  {
+   "vendor": "Microsoft / Meta",
+   "date": "2026-12-18",
+   "item": "Microsoft announced on its official Foundry blog (read directly this round; page shows Published: 12/18/2026, 8:03:44 PM, with no timezone stated) that three Meta Superintelligence Labs models - Muse Wonder (frontier, long-running tasks), Muse Spark 1.3 (everyday coding/agentic work) and Muse Ember 1.1 (smallest, high-volume repeatable work) - are available in the Microsoft Foundry model catalog with Global Standard deployment, alongside Foundry agent tools, evaluation/tracing and Entra ID controls. The pricing table lists Direct Meta Model pricing per 1M tokens: Wonder $4.00 input / $20.00 output, Spark 1.3 $1.25 / $4.25, Ember 1.1 $0.07 / $0.35, each marked Public Preview in the table, while the pricing section text says 'generally available in Microsoft Foundry starting today' - an inconsistency inside the official page; this issue follows the table and treats the availability as public preview. Benchmark figures quoted by Microsoft are third-party evaluations it cites (DataCurve, Abundant AI, Artificial Analysis; October 2026, max reasoning): Muse Wonder scores 78.8 on DeepSWE 1.1 versus 74.2 for Claude Opus 5.5 and 74.1 for GPT 6 Astra. Muse Ember 1.1 is stated to have a 1M-token context and up to 512K output tokens.",
+   "sources": [
+    "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214"
+   ],
+   "date_only": false,
+   "note": "Primary source is Microsoft's official Foundry blog post, read directly this round; its Published timestamp carries no timezone, and the GA/public-preview wording inconsistency is recorded."
+  },
+  {
+   "vendor": "Anthropic",
+   "date": "2026-12-18",
+   "item": "Anthropic published 'Expanding our safeguards on AI research' (by Sam McCandlish, Co-Founder and Responsible Scaling Officer; Published Dec 18, 2026 on the official post). Starting with its next Opus model, Anthropic will block research on LLM pretraining - pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes. The blocks will be visible; blocked work falls back to an earlier Claude model automatically in Anthropic's apps, and API developers can opt in to the fallback. Most reinforcement-learning and kernel work will not be blocked on the next Opus, though more blocks may follow. Since Claude Fable 5.2, Anthropic has also changed how it trains publicly released models to slow how quickly each new model improves at LLM research and development, aiming to keep released models from advancing substantially beyond Claude Opus 5.5 in this area. Anthropic delayed its own next major pretraining run by at least six weeks and is testing a 14-day waiting period before using new frontier models on capabilities research. Its internal research models are exempt. Coding and machine-learning work on non-LLM models (financial models, recommendation systems, fraud prevention) is explicitly not targeted, and Anthropic acknowledges the blocks may flag some legitimate work.",
+   "sources": [
+    "https://www.anthropic.com/news"
+   ],
+   "date_only": true,
+   "note": "The official anthropic.com post was not returned directly by search this round; its full text and Dec 18, 2026 publication line were verified through a complete mirror of the official post and corroborated by Reuters wire reports (Dec 18/19). This limitation is recorded here and in the article."
+  },
+  {
+   "vendor": "Anthropic",
+   "date": "2026-12-18",
+   "item": "Anthropic's official Claude Platform release notes carry a December 18, 2026 entry (page read via the official docs this round): images from MCP tools launched in beta for the MCP connector - with the mcp-client-2026-11-21 beta header, Claude receives images returned by a tool and the response includes them in the mcp_tool_result block. The same day's notes also record that TLS certificates for the Claude API, Console and claude.ai are changing to P-384 keys, and that git-synced updates to organization-owned plugins can wait for their content scan while members keep the version they have. These are API/serving changes, not a model release.",
+   "sources": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "date_only": true,
+   "note": "Primary source is Anthropic's official Claude Platform release notes (platform.claude.com), December 18, 2026 entry."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "OpenAI",
+   "note": "No new model in window (GPT-Live-1.2 was covered in No.63). The Dec 18 research post 'Staying in the loop' is an internal-oversight study, not a model release; 'ChatGPT for Marketing' and the Skydive Windows expansion are app/feature announcements, not models."
+  },
+  {
+   "vendor": "Google",
+   "note": "Gemini Helium was covered in No.63. The Dec 18 Antigravity robotics plugins are developer tooling, not a model release."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No official model release in window. Elon Musk's Dec 17 (US) roadmap post only names future Grok versions as plans; no model ID, pricing or availability was announced."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new model; latest is DeepSeek-V4.1-Flash-1214 (Dec 14, covered in No.59). A rumoured Q1 V5 rests on placeholder strings and secondary summaries only."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "Mistral 5 Nano/Flash were covered in No.62 (published Dec 17); nothing newer in window."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "North Code is an enterprise coding-agent platform announcement, not a model release; not selected."
+  },
+  {
+   "vendor": "Moonshot AI",
+   "note": "A reported retirement of the Kimi K3 model from the app/Kimi Code rests on secondary reporting only; the official announcement/changelog was not confirmed directly, so it is recorded as unverified and not presented as news."
+  },
+  {
+   "vendor": "ByteDance",
+   "note": "A reported Seedance 2.6 supply to LibTV could not be confirmed on an official ByteDance page; not selected."
+  },
+  {
+   "vendor": "Japan",
+   "note": "No new Japanese model release in window across the official sources checked (Sakana AI, LY Corp, Preferred Networks/PLaMo, NII/llm-jp, RIKEN, ELYZA, Stockmark, CyberAgent, SB Intuitions, NTT, Fujitsu, NEC, Sony and others). Dec 19, 2026 was a Saturday in Japan and no primary-source Japan announcement dated Dec 19 was found in the parallel same-day check either."
+  }
+ ]
+}

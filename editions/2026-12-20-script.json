@@ -1,0 +1,175 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-20-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-20-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-20.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-20.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "6a994f4d1a14dbc771ba5da5d666a2bb01ad27a6814debd09625c498d70fa353",
+    "backup_sha256": "6a994f4d1a14dbc771ba5da5d666a2bb01ad27a6814debd09625c498d70fa353",
+    "duration_seconds": 66.39,
+    "file_size_bytes": 797805,
+    "generated_at_jst": "2026-12-20T04:12+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-20",
+  "issue_id": "2026-12-20",
+  "issue_number": 64,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-19T04:12:00+09:00",
+  "previous_issue_id": "2026-12-19",
+  "research_cutoff": "2026-12-20T04:10:00+09:00",
+  "research_cutoff_utc": "2026-12-19T19:10:00Z",
+  "research_file": "../production/2026-12-20-research.json",
+  "scheduled_target_cutoff": "2026-12-20T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 17,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第64号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月20日の確認号です。",
+      "characters": 18
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は、Metaのオープンなモデルが中心です。",
+      "characters": 23
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Metaが、Muse Glimmer 1.5を公開しました。18日の発表です。",
+      "characters": 39
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "約30Bのモデルで、Apache 2.0で重みが公開されました。",
+      "characters": 32
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "量子化版は、家庭用GPU1枚でも動かせる設計です。",
+      "characters": 25
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "推論エンジン、muse-inferenceも公開されました。",
+      "characters": 30
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Microsoft Foundryでは、Museの3モデルがプレビュー開始です。",
+      "characters": 40
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "Wonder、Spark 1.3、Ember 1.1の3種類です。",
+      "characters": 33
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "価格はEmber 1.1が入力100万トークンで0.07ドルからです。",
+      "characters": 35
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "Anthropicは、AI研究へのセーフガード拡大を発表しました。",
+      "characters": 33
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "次期Opusから、LLMの事前学習研究をブロックします。",
+      "characters": 28
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ブロックは可視化され、旧モデルへ自動で切り替わります。",
+      "characters": 27
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Claude Platformでは、MCPツールの画像がベータ対応です。",
+      "characters": 36
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "数値は各社の公表で、独立検証はまだのものが多いです。",
+      "characters": 26
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "詳しくは、記事と発表元のページをご覧ください。",
+      "characters": 23
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "以上、第64号でした。",
+      "characters": 11
+    }
+  ]
+}
