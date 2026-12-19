@@ -24,7 +24,7 @@
       "naoto": 10001
     },
     "speed": "standard",
-    "status": "available_locally",
+    "status": "available_published",
     "style": "normal"
   },
   "checks": {
@@ -34,7 +34,8 @@
     "research_scope": "bounded official pages; no global absence claim",
     "same_day_index_check": "passed; no existing 2026-12-20 record in Pages index before authoring",
     "short_sample": "passed; VOICEVOX Nemo 0.24.0 styles 10005 and 10001; full decode",
-    "utterance_limit": "passed, all 17 utterances <=90 chars (max 40)"
+    "utterance_limit": "passed, all 17 utterances <=90 chars (max 40)",
+    "publication_readback": "passed; edition page 200 (No.64 / Muse Glimmer 1.5), top page links No.64 and retains No.63, primary and backup MP3 200 with SHA-256 6a994f4d1a14dbc771ba5da5d666a2bb01ad27a6814debd09625c498d70fa353 matching local, full ffmpeg decode of the public primary copy passed, past issue 2026-12-19 page 200 retained, index.json latest=2026-12-20 with 64 issues"
   },
   "idempotency": {
     "input_hash": "4cb67befca44bbf7edd3f0f3059335d107713689201909591222cde41c081eb8",
@@ -55,7 +56,9 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-20.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "gh_pages_commit": "c783901",
+    "main_commit": "8877ec9"
   },
   "research_cutoff": "2026-12-20T04:10:00+09:00",
   "research_cutoff_utc": "2026-12-19T19:10:00Z",
