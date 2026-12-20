@@ -1,0 +1,69 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第65号。アリババAccio-Labの動画リサーチモデルAdaVDR-9B（12月20日）と、日本発の検索モデルastilbe-ja-310mを紹介。>
+<title>AIモデル最新情報ラジオ 第65号｜12月21日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 065 · 2026.12.21</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 065</span><span>確認基準時 2026-12-21 04:13 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第65号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 1分9秒</span></div><audio controls preload="metadata" src="../audio/2026-12-21.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-21.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-21-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-21-script.md">台本</a> · <a href="../production/2026-12-21-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：d1f2e1c08f3d1dc428066f31bf15f501e1bf43fcafa442ee3509756df49a3b6f。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 65</p><h1>動画の中を調べる手と、<br><em>小さな検索の工夫。</em></h1><p class="dek">アリババAccio-LabのAdaVDR-9Bと、日本発の検索モデルastilbe-ja-310mを紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月20日 04:10 JSTです。今回の確認では、AlibabaのAccio-LabによるAdaVDR-9Bと、日本の個人開発者による検索モデルastilbe-ja-310mを確認しました。大手各社の新しいモデル発表は、この期間には確認できませんでした。</p>
+
+      <section class="story-section" id="alibaba-adavdr">
+        <h2>Alibaba Accio-Lab：AdaVDR-9B（2026年12月20日）</h2>
+        <p>Alibabaの研究組織Accio-Labは、動画ディープリサーチ用のエージェントモデル「AdaVDR-9B」を、オープンウェイトの2つのチェックポイントとしてHugging Faceで公開しました。公式モデルカードのPublishedメタデータは2026年12月20日14時51分（UTC）、日本時間では12月20日23時51分です。土台はQwen3.5-9Bです。</p>
+        <p>SFT版はrank-8のLoRAで微調整したもの、RL版は独自手法NASA-GRPOで強化学習したものです。ツールは動画内の時間・フレーム・領域の特定と、画像検索・ウェブ検索・ページ閲覧ですが、ツール実行ハーネスは利用側が用意する必要があります。性能は公開元の測定（採点にはGPT-5.4を使用、独立検証なし）で、VideoDRはベース37.0%からRL版66.0%とされます。ホスト型APIや単価はなく、ライセンス表記は取得したカード本文では確認できませんでした。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/Accio-Lab/AdaVDR-RL-9B" target="_blank" rel="noopener">Accio-Lab — AdaVDR-RL-9B モデルカード（公式）</a></li>
+            <li><a href="https://huggingface.co/Accio-Lab/AdaVDR-SFT-9B" target="_blank" rel="noopener">Accio-Lab — AdaVDR-SFT-9B モデルカード（公式）</a></li>
+            <li><a href="https://github.com/Accio-Lab/AdaVDR" target="_blank" rel="noopener">Accio-Lab — AdaVDR GitHub（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="astilbe">
+        <h2>日本（個人開発）：astilbe-ja-310m（2026年12月20日）</h2>
+        <p>日本の個人開発者tkhshtsh0917氏は、日本語のマルチベクトル検索モデル「astilbe-ja-310m」をHugging Faceで公開しました。タイムスタンプは2026年12月20日9時31分31秒（UTC）、日本時間では18時31分です。主要ラボや企業の公式発表ではなく、個人の公開です。文書を1本のベクトルに潰さず、トークンごとに128次元ベクトルを残すColBERT型の設計で、土台はcl-nagoya/ruri-v3-pt-310mです。ライセンスはカード表記でApache-2.0です。</p>
+        <p>評価は開発元自身の測定で、JMTEB-lite検索の平均nDCG@10は0.736、長文（8,192トークン）では0.889とされます。代償としてインデックスが大きくなることもカードに明記されています。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/tkhshtsh0917/astilbe-ja-310m" target="_blank" rel="noopener">tkhshtsh0917 — astilbe-ja-310m モデルカード（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>MetaのMuse Glimmer 1.5、Microsoft FoundryのMuse 3モデル、AnthropicのAI研究セーフガード拡大とClaude Platformの更新は第64号で、OpenAIのGPT-Live-1.2、GoogleのGemini Heliumは第63号で、Mistral AIのMistral 5 Nano／Flashは第62号で紹介済みです。この号では新しい発表として繰り返していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Accio-Labの公式モデルカード（Hugging Face）と公式GitHub、astilbe-ja-310mの公式モデルカードを直接確認しました。OpenAIの公式API変更履歴、Anthropicの公式リリースノートとニュースルーム、DeepSeekの公式変更履歴、Googleの公式モデルカード一覧、日本の各社の公式一次資料も確認しました。</p>
+        <p>Google CloudとAi2の「next Olmo」は、公式ページの日付表示が2026年12月19日のみで時刻・タイムゾーンがなく、前号の調査基準時より後であることを公式情報だけでは確定できなかったため、新しい発表として扱っていません。MoonshotのKimi K3.2は公式発表を確認できておらず、リーク報道のみのため扱っていません。日本では、主要ラボ・企業からの窓内の新規モデル発表は確認できませんでした。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://huggingface.co/Accio-Lab/AdaVDR-RL-9B" target="_blank" rel="noopener">Accio-Lab — AdaVDR-RL-9B モデルカード</a></li>
+          <li><a href="https://huggingface.co/Accio-Lab/AdaVDR-SFT-9B" target="_blank" rel="noopener">Accio-Lab — AdaVDR-SFT-9B モデルカード</a></li>
+          <li><a href="https://github.com/Accio-Lab/AdaVDR" target="_blank" rel="noopener">Accio-Lab — AdaVDR GitHub</a></li>
+          <li><a href="https://huggingface.co/tkhshtsh0917/astilbe-ja-310m" target="_blank" rel="noopener">tkhshtsh0917 — astilbe-ja-310m モデルカード</a></li>
+          <li><a href="https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus" target="_blank" rel="noopener">Google Cloud — next Olmo ブログ（境界ケース）</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+          <li><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Anthropic — Claude Platform リリースノート</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek 変更履歴</a></li>
+        </ul><p><a href="../production/2026-12-21-research.md">全カバレッジ調査記録</a> · <a href="2026-12-21-script.md">第65号台本</a> · <a href="2026-12-21-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第65号の台本</h2><p><a href="2026-12-21-script.md">台本テキスト</a> · <a href="2026-12-21-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第65号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月21日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、動画を調べるエージェントモデルが中心です。</p>
+<p><span class="script-speaker">なおと：</span>アリババのAccio-Labが、AdaVDR-9Bを公開しました。20日深夜の公開です。</p>
+<p><span class="script-speaker">あかり：</span>動画の場面を探し、ウェブ検索も使う、9Bのモデルです。</p>
+<p><span class="script-speaker">なおと：</span>学習済み版と、強化学習版の2種類が公開されました。</p>
+<p><span class="script-speaker">あかり：</span>土台はQwen3.5-9Bで、重みはダウンロードできます。</p>
+<p><span class="script-speaker">なおと：</span>性能は公開元の測定で、VideoDRが66.0パーセントです。</p>
+<p><span class="script-speaker">あかり：</span>独立した検証はまだありません。数値は割り引いて見てください。</p>
+<p><span class="script-speaker">なおと：</span>日本からは、個人開発の検索モデルが公開されました。</p>
+<p><span class="script-speaker">あかり：</span>astilbe-ja-310m。日本語の文書検索向けのモデルです。</p>
+<p><span class="script-speaker">なおと：</span>トークンごとにベクトルを残す、ColBERT型の設計です。</p>
+<p><span class="script-speaker">あかり：</span>ライセンスはApache 2.0で、評価は開発元の測定です。</p>
+<p><span class="script-speaker">なおと：</span>大手各社の新しいモデル発表は、この期間は確認できませんでした。</p>
+<p><span class="script-speaker">あかり：</span>GoogleとAi2の次期Olmoは、公開日を確定できず見送りました。</p>
+<p><span class="script-speaker">なおと：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">あかり：</span>以上、第65号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>

@@ -1,0 +1,92 @@
+{
+ "issue_date": "2026-12-21",
+ "issue_number": 65,
+ "scheduled_target_cutoff": "2026-12-21T08:00:00+09:00",
+ "research_cutoff": "2026-12-21T04:13:00+09:00",
+ "research_cutoff_utc": "2026-12-20T19:13:00Z",
+ "previous_issue_id": "2026-12-20",
+ "previous_issue_cutoff": "2026-12-20T04:10:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "Alibaba Accio-Lab",
+   "date": "2026-12-20",
+   "item": "Accio-Lab (Alibaba's research lab) published AdaVDR-9B, a 9B video deep-research agent model, as two open-weight checkpoints on Hugging Face. The official model cards' Published metadata reads 2026-12-20T14:51:15Z for AdaVDR-SFT-9B and 2026-12-20T14:51:18Z for AdaVDR-RL-9B (= 23:51 JST on Dec 20), inside this issue's window; both cards were read directly this round. The model is initialised from Qwen3.5-9B. The SFT checkpoint fine-tunes it with rank-8 LoRA for 5 epochs, adapters merged, BF16 (4 Safetensors shards). The RL checkpoint applies the lab's NASA-GRPO reinforcement learning (necessity-aware segment-guided credit assignment) to the SFT model; full BF16 model at step 39 in 66 shards. The agent adaptively combines video inspection tools (temporal_grounding, timestamp_grounding, spatio_grounding) with image_search, web_search and visit_page; the repository ships weights, tokenizer, processor and chat template, but the tool-execution harness must be supplied by the user, as the card states. Vendor-reported accuracy with tools (no third-party verification; the vendor used GPT-5.4 as the semantic judge, per its GitHub README): VideoDR (100 questions) 37.0% for base Qwen3.5-9B, 52.0% after SFT, 66.0% after RL; VDR-EE (250 questions) 40.0% / 48.0% / 55.2%. Download-only research release: no hosted API name and no per-token pricing. The fetched model-card text carried no visible licence statement, so no licence is asserted for AdaVDR (the base model's licence is not assumed to carry over). Training data and training code are listed as 'coming soon' on the project GitHub.",
+   "sources": [
+    "https://huggingface.co/Accio-Lab/AdaVDR-RL-9B",
+    "https://huggingface.co/Accio-Lab/AdaVDR-SFT-9B",
+    "https://github.com/Accio-Lab/AdaVDR"
+   ],
+   "date_only": false,
+   "note": "Primary sources are Accio-Lab's official Hugging Face model cards and GitHub repository, read directly this round; Published timestamps are the cards' own metadata (UTC). Licence not visible in the fetched card text; recorded as unconfirmed rather than assumed."
+  },
+  {
+   "vendor": "tkhshtsh0917 (individual developer, Japan)",
+   "date": "2026-12-20",
+   "item": "An individual developer in Japan published astilbe-ja-310m, a Japanese multi-vector (ColBERT-style late-interaction) retrieval model, on Hugging Face. The official model card / repository timestamp reads 2026-12-20T09:31:31Z (= 18:31:31 JST on Dec 20), inside this issue's window; the card was read directly in the parallel Japan check. It keeps a 128-dimensional vector per token instead of collapsing a document into one vector. It is built on cl-nagoya/ruri-v3-pt-310m (ModernBERT, 315M parameters) with an added 768-to-128 linear projection, and loads in Sentence Transformers' MultiVectorEncoder without trust_remote_code. The card states Apache-2.0 (with a caveat in the card text about training-data provenance). All figures are the developer's own measurements with no independent verification: on JMTEB-lite retrieval (11 tasks, 512 tokens) mean nDCG@10 is 0.736, versus 0.718 for a same-recipe dense variant and 0.738 for ruri-v3-310m; on long documents (5 sets read at 8,192 tokens) the mean is 0.889 versus 0.829 for the dense variant, even though training used only 512 tokens. The card also states the trade-off plainly: the index grows larger than a dense index. Training code is published as astilbe v0.1.0, with the card noting the scripts were cross-checked against what was run but not re-executed on GPU. This is an individual release, not a Japanese lab or company announcement.",
+   "sources": [
+    "https://huggingface.co/tkhshtsh0917/astilbe-ja-310m"
+   ],
+   "date_only": false,
+   "note": "Primary source is the official Hugging Face model card, read directly in the parallel Japan check; timestamp is the card/repository metadata (UTC). Included as a small in-window Japanese release, explicitly labelled an individual developer's release."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "Google Cloud / Ai2",
+   "note": "The 'next Olmo' research preview (72.6B total / 4.1B active hybrid MoE, non-commercial application-only preview, full open release planned for early 2027) shows only 'Published: 2026-12-19' with no time or timezone on the official page, and other reporting says Dec 18; it cannot be proven to fall after the previous cutoff (2026-12-19T19:10Z) from official information alone, so it is recorded as a borderline pre-window preview and not presented as new."
+  },
+  {
+   "vendor": "OpenAI",
+   "note": "No new model in window; the API changelog's latest entry remains GPT-Live-1.2 (Dec 18, covered in No.63). No Dec 19/20 entries."
+  },
+  {
+   "vendor": "Anthropic",
+   "note": "No new model in window; Claude Platform release notes' latest entry is Dec 18 (covered in No.64) and the newsroom's latest is Dec 17 or earlier."
+  },
+  {
+   "vendor": "Google",
+   "note": "Gemini Helium was covered in No.63 (Dec 18); no newer model on the official model-cards listing in window."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No official model release in window (latest model card is Grok 4.7, 2026-09-21; a Dec 17 media.x.ai update is a compliance document, not an announcement)."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new model; latest is DeepSeek-V4.1-Flash-1214 (Dec 14, covered in No.59)."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "Mistral 5 Nano/Flash were covered in No.62 (published Dec 17); nothing newer in window."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "Latest models are Parse 5.1 (Dec 16) and Transcribe 2.0 (Dec 7); North Code (Dec 17) is an enterprise platform, not a model."
+  },
+  {
+   "vendor": "Meta",
+   "note": "Muse Glimmer 1.5 was covered in No.64 (Dec 18); no new model in window (its addition to Vercel AI Gateway is distribution, not a new model)."
+  },
+  {
+   "vendor": "Microsoft",
+   "note": "Latest own models are the MAI-Image-2.7 line (Nov 17); the Dec 18 Foundry post distributes other vendors' models (covered in No.64)."
+  },
+  {
+   "vendor": "NVIDIA",
+   "note": "Latest is Nemotron-Labs Cascade-3 (Dec 18); nothing in window."
+  },
+  {
+   "vendor": "Moonshot AI",
+   "note": "Kimi K3.2 / K3.2 Flash are NOT released: as of Dec 20 there is no official announcement, model card, API ID or pricing anywhere official; Dec 17-19 leak coverage only. Recorded as unverified, not news. The Kimi K3 app/Kimi Code retirement (Dec 18) is a retirement, not a release."
+  },
+  {
+   "vendor": "ByteDance",
+   "note": "Latest is Seedance 2.6 (announced Dec 16, opened Dec 18); tracker pages dated Dec 20 are listing dates, not release dates."
+  },
+  {
+   "vendor": "Japan",
+   "note": "No new model announcement from the named Japanese labs/companies checked (Sakana AI, Preferred Networks/PLaMo, rinna, Stability AI Japan, CyberAgent, LINE Yahoo, NTT, Fujitsu, NEC, Rakuten, university labs, Noetra/FRONTia) in window. Noetra FRONTia (Noetra-110B / Noetra-226B-A20B) was officially announced Dec 18 (PR TIMES 23:40 JST; METI same day); Dec 20 Nikkei Asia and roundup coverage is secondary only. HelloCloud's 'Muse-Glimmer-1.5-30B' PR TIMES item is dated Dec 20 but its own text says service started Dec 19, and the model is Meta's, not a Japanese-developed model. The only in-window Japanese release found is the individual astilbe-ja-310m, selected above."
+  }
+ ]
+}
