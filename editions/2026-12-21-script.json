@@ -1,0 +1,175 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-21-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-21-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-21.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-21.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "722ffb191e782b83935c75f357fbb56668282e59a0fae13ed5ea2c861f9cc654",
+    "backup_sha256": "722ffb191e782b83935c75f357fbb56668282e59a0fae13ed5ea2c861f9cc654",
+    "duration_seconds": 69.24,
+    "file_size_bytes": 831501,
+    "generated_at_jst": "2026-12-21T04:15+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-21",
+  "issue_id": "2026-12-21",
+  "issue_number": 65,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-20T04:10:00+09:00",
+  "previous_issue_id": "2026-12-20",
+  "research_cutoff": "2026-12-21T04:13:00+09:00",
+  "research_cutoff_utc": "2026-12-20T19:13:00Z",
+  "research_file": "../production/2026-12-21-research.json",
+  "scheduled_target_cutoff": "2026-12-21T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 17,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第65号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月21日の確認号です。",
+      "characters": 18
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は、動画を調べるエージェントモデルが中心です。",
+      "characters": 25
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "アリババのAccio-Labが、AdaVDR-9Bを公開しました。20日深夜の公開です。",
+      "characters": 44
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "動画の場面を探し、ウェブ検索も使う、9Bのモデルです。",
+      "characters": 27
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "学習済み版と、強化学習版の2種類が公開されました。",
+      "characters": 25
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "土台はQwen3.5-9Bで、重みはダウンロードできます。",
+      "characters": 29
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "性能は公開元の測定で、VideoDRが66.0パーセントです。",
+      "characters": 31
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "独立した検証はまだありません。数値は割り引いて見てください。",
+      "characters": 30
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "日本からは、個人開発の検索モデルが公開されました。",
+      "characters": 25
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "astilbe-ja-310m。日本語の文書検索向けのモデルです。",
+      "characters": 33
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "トークンごとにベクトルを残す、ColBERT型の設計です。",
+      "characters": 29
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ライセンスはApache 2.0で、評価は開発元の測定です。",
+      "characters": 30
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "大手各社の新しいモデル発表は、この期間は確認できませんでした。",
+      "characters": 31
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "GoogleとAi2の次期Olmoは、公開日を確定できず見送りました。",
+      "characters": 35
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "詳しくは、記事と発表元のページをご覧ください。",
+      "characters": 23
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "以上、第65号でした。",
+      "characters": 11
+    }
+  ]
+}
