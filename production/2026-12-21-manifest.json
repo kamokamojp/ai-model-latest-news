@@ -24,7 +24,7 @@
       "naoto": 10001
     },
     "speed": "standard",
-    "status": "available_locally",
+    "status": "available",
     "style": "normal"
   },
   "checks": {
@@ -55,7 +55,10 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-21.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "pages_commit": "5b514b9",
+    "main_commit": "c4c57e4",
+    "readback": "edition page 200 (No.65 / AdaVDR-9B confirmed), top 200 (No.65 linked, No.64 retained), primary+backup MP3 200 with SHA-256 matching local, full decode of public primary passed, past issue 2026-12-20 page 200 retained"
   },
   "research_cutoff": "2026-12-21T04:13:00+09:00",
   "research_cutoff_utc": "2026-12-20T19:13:00Z",
