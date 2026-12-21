@@ -1,0 +1,93 @@
+{
+ "issue_date": "2026-12-22",
+ "issue_number": 66,
+ "scheduled_target_cutoff": "2026-12-22T08:00:00+09:00",
+ "research_cutoff": "2026-12-22T04:14:00+09:00",
+ "research_cutoff_utc": "2026-12-21T19:14:00Z",
+ "previous_issue_id": "2026-12-21",
+ "previous_issue_cutoff": "2026-12-21T04:13:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "selected": [
+  {
+   "vendor": "OpenAI",
+   "date": "2026-12-21",
+   "item": "OpenAI announced Voyager, an early-access programme that gives a small group of companies and research organisations access to emerging, unreleased capabilities, co-developed per partner and deployed iteratively, and named GPT-Ada (after Ada Lovelace) as the first model made available through it. OpenAI's official pages show only the date 'Dec 21, 2026' with no time or timezone; the official news index already listed the item at a 2026-12-21 19:06 UTC crawl, so the announcement date falls inside this issue's window on a date basis, with the time/TZ ambiguity recorded rather than filled in. GPT-Ada is NOT generally available and is not a download: partners are granted access for specific agreed use cases, and OpenAI says customers will be able to use it in Codex, through the OpenAI API, and through partner platforms. No pricing, no general-availability date, no parameter count, no base model and no licence are stated on the official pages. Vendor-reported results (OpenAI's own and partner tests, no independent verification): designing a 64-bit RISC-V CPU core from scratch, at maximum reasoning effort 90% of GPT-Ada's designs met all three criteria and passing designs averaged an estimated 5.0x the reference core's throughput, vs 2.1x for GPT-6.3 Astra and 1.6x for GPT-6.2 Astra; on SemiAnalysis' GDPx chip-design benchmark GPT-Ada scored 37.1 in persistent mode vs Claude Fable 5.2's 15.6 in max reasoning mode (modes differ, as OpenAI itself notes); a GPT-Ada agent team raised GPT-6.3 Astra's throughput in Codex by more than 30% at comparable latency, and SemiAnalysis-validated estimates suggest GPT-Ada-written kernel software could cut a $100M hardware bill to as little as $28M for the same traffic (platform-dependent); the model also built a JavaScript engine (jillclimb) in two days with a fleet of ~70 agents, and a companion post describes physicists using GPT-Ada on two theory preprints. Under OpenAI's Preparedness Framework, GPT-Ada meets Critical for cybersecurity and High for biological & chemical capability and AI self-improvement, the same thresholds OpenAI states for GPT-6.3 Astra; OpenAI says the model went through its full safety/security/alignment testing including independent evaluators.",
+   "sources": [
+    "https://openai.com/index/voyager/",
+    "https://openai.com/index/gpt-ada-physics/",
+    "https://deploymentsafety.openai.com/gpt-ada"
+   ],
+   "date_only": true,
+   "note": "Primary sources are OpenAI's official Voyager page, the GPT-Ada physics post and the system-card addendum, read directly this round. The official pages give a date only (Dec 21, 2026); no time or timezone is asserted. All performance figures are the vendor's own or its partners' measurements."
+  },
+  {
+   "vendor": "BAAI",
+   "date": "2026-12-21",
+   "item": "BAAI published two quantised checkpoints of its existing Innata-0-WAM-RoboCasa365 world-action model on Hugging Face: Innata-0-WAM-RoboCasa365-FP8-SmoothQuant (HF API createdAt 2026-12-21T10:32:34Z = 19:32 JST) and Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ (createdAt 2026-12-21T10:32:49Z), both inside this issue's window and read from the official model cards / HF API this round. These are quantisations (the card's base_model_relation is 'quantized') of the pre-existing Innata-0-WAM-RoboCasa365 (created 2026-11-26), a three-tower world-action model for the RoboCasa365 manipulation benchmark (3 cameras + state in, control actions at 20 Hz out); they are new checkpoints, not a new model. Licence is Apache-2.0 per the card. Vendor-reported: the FP8 checkpoint scores 57.00% (1,425/2,500) on the frozen RoboCasa365 Target50 closed-loop benchmark, vs 57.32% for the BF16 original. Parameter size is not stated on the fetched card. Download-only; no hosted API or pricing.",
+   "sources": [
+    "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant",
+    "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ"
+   ],
+   "date_only": false,
+   "note": "Primary sources are BAAI's official Hugging Face model cards and the HF API createdAt metadata, verified directly this round. Included as a small in-window checkpoint release, explicitly labelled a quantisation of an existing November model, not a new model launch."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "Anthropic",
+   "note": "No new model in window. The newsroom's newest items are Dec 17 or earlier (newest model announcement remains Claude Fable 5.2 / Mythos 5.2, Nov 9); the platform release notes' Dec 21 entry covers only a Claude Enterprise Admin API scope for Claude Academy enrolments, not a model. Third-party reports on Dec 21 claimed Claude Opus 5.6 / Sonnet 5.6, but no official announcement, model ID, pricing or system card exists on Anthropic's own pages as of this check; recorded as unverified, not news."
+  },
+  {
+   "vendor": "Google",
+   "note": "No new model in window; latest is Gemini Helium (Dec 19, covered in No.63). A Dec 21 post about Gemini 4 helping scientists is a case study of an existing model, not a release."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No official model release in window (latest product post remains Grok 4.7, Sep 21). Grok 4.8 appears only as a stated plan for 'the week of Dec 21' in third-party reporting of a Dec 17 post; official docs still list Grok 4.7 as flagship. Recorded as unverified, not news."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new model; latest is DeepSeek-V4.1-Flash-1214 (Dec 14, covered in No.59). Dec 21 coverage is retrospective, not a release."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "Mistral 5 Nano/Flash were announced Dec 17 (covered in No.62); nothing newer in window."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "Latest models remain Parse 5.1 (Dec 16) and Transcribe 2.0 (Dec 7); North Code is an enterprise platform, not a model. Nothing in window."
+  },
+  {
+   "vendor": "Meta",
+   "note": "Muse Glimmer 1.5 was covered in No.64 (Dec 18); no new model in window. An Unsloth 4-bit conversion of Glimmer 1.5 created Dec 21 is a third-party conversion, not a vendor release."
+  },
+  {
+   "vendor": "Microsoft",
+   "note": "No new own model verified on official pages in window (HF microsoft latest creation is Dec 11)."
+  },
+  {
+   "vendor": "NVIDIA",
+   "note": "Latest is Nemotron-Labs Cascade-3 (Dec 18, covered in No.63/64 window); developer blog items in window are not model releases."
+  },
+  {
+   "vendor": "Moonshot AI",
+   "note": "No new model in window (HF latest is Kimi-K3.1-Pro, Nov 2). The Kimi K3 app/Kimi Code retirement (Dec 18) is a retirement, not a release."
+  },
+  {
+   "vendor": "ByteDance",
+   "note": "Latest is Seedance 2.6 (announced Dec 16, opened Dec 18); nothing in window."
+  },
+  {
+   "vendor": "Alibaba / Qwen",
+   "note": "No new model in window (HF Qwen latest creation is Dec 3). AdaVDR-9B was covered in No.65. The Qwen blog itself could not be fetched this round; the HF API (official) is the evidence relied on."
+  },
+  {
+   "vendor": "Japan",
+   "note": "No new model creation in window from the Japanese orgs checked via the HF API (rinna, llm-jp, cyberagent, tokyotech-llm, sbintuitions, ELYZA, Stockmark, Sony and others); latest creations are all before the window."
+  },
+  {
+   "vendor": "Hugging Face (general)",
+   "note": "A systematic HF API check of ~90 known lab/org accounts found no new base/notable first-party model created in the window; the feed was dominated by community fine-tunes, LoRAs and quant conversions. The only known-lab in-window creations were the BAAI quantised checkpoints (selected) and the third-party Unsloth Glimmer conversion (not selected)."
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-22-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-22-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-22.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-22.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "9882f3d3b5b28660c224af592cf92f797ca53adf923a2d0fa7a2d7702af17fa9",
+    "backup_sha256": "9882f3d3b5b28660c224af592cf92f797ca53adf923a2d0fa7a2d7702af17fa9",
+    "duration_seconds": 70.99,
+    "file_size_bytes": 852525,
+    "generated_at_jst": "2026-12-22T04:15+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-22",
+  "issue_id": "2026-12-22",
+  "issue_number": 66,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-21T04:13:00+09:00",
+  "previous_issue_id": "2026-12-21",
+  "research_cutoff": "2026-12-22T04:14:00+09:00",
+  "research_cutoff_utc": "2026-12-21T19:14:00Z",
+  "research_file": "../production/2026-12-22-research.json",
+  "scheduled_target_cutoff": "2026-12-22T08:00:00+09:00",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 18,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第66号です。",
+      "characters": 26
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "2026年12月22日の確認号です。",
+      "characters": 18
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今回は、OpenAIの新しいプログラムとモデルが中心です。",
+      "characters": 29
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "OpenAIが、早期アクセスプログラム「Voyager」を発表しました。",
+      "characters": 36
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "21日付の発表です。最初のモデルは、GPT-Adaです。",
+      "characters": 28
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "選ばれた企業や研究機関向けの提供で、一般公開ではありません。",
+      "characters": 30
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "価格やパラメータ数は、公表されていません。",
+      "characters": 21
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "チップ設計では、64ビットのRISC-Vコアを一から設計しました。",
+      "characters": 33
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "合格した設計の推定スループットは、参考コアの5.0倍とされます。",
+      "characters": 32
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "GPUカーネルの最適化や、ロボット制御の結果も示されました。",
+      "characters": 30
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "数値はすべて、OpenAI自身や提携先の測定です。",
+      "characters": 25
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "安全性の区分では、サイバーセキュリティがCriticalです。",
+      "characters": 31
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "小さな話題として、BAAIの量子化版も公開されました。",
+      "characters": 27
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "既存のロボット向けモデルの量子化で、新モデルではありません。",
+      "characters": 30
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "他の大手各社の新しいモデル発表は、確認できませんでした。",
+      "characters": 28
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Anthropicの5.6世代の噂は、公式発表がなく扱っていません。",
+      "characters": 34
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "詳しくは、記事と発表元のページをご覧ください。",
+      "characters": 23
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "以上、第66号でした。",
+      "characters": 11
+    }
+  ]
+}
