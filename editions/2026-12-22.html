@@ -1,0 +1,71 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第66号。OpenAIの早期アクセスプログラムVoyagerと最初のモデルGPT-Ada（12月21日付）、BAAIの量子化チェックポイントを紹介。">
+<title>AIモデル最新情報ラジオ 第66号｜12月22日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 066 · 2026.12.22</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 066</span><span>確認基準時 2026-12-22 04:14 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第66号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 1分11秒</span></div><audio controls preload="metadata" src="../audio/2026-12-22.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-22.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-22-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-22-script.md">台本</a> · <a href="../production/2026-12-22-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：2d2a4f007525e197699c90bfa4e502b6a78244d9d77d3f3361552805d6ab27c9。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 66</p><h1>選ばれた手にだけ、<br><em>未公開の力を。</em></h1><p class="dek">OpenAIの早期アクセスプログラムVoyagerと、最初のモデルGPT-Adaを紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月21日 04:13 JSTです。今回の確認では、OpenAIの早期アクセスプログラム「Voyager」と最初のモデルGPT-Ada、BAAIによる既存モデルの量子化チェックポイントを確認しました。大手各社の新しいモデル発表は、この期間には他に確認できませんでした。</p>
+
+      <section class="story-section" id="openai-voyager">
+        <h2>OpenAI：Voyager と GPT-Ada（2026年12月21日付）</h2>
+        <p>OpenAIは、未公開の新しい能力を少数の企業・研究機関に早期提供するプログラム「Voyager」を発表し、最初のモデルとして「GPT-Ada」を挙げました。公式ページの日付表示は2026年12月21日付のみで、時刻・タイムゾーンは示されていません。一般公開でもダウンロードでもなく、選ばれたパートナーに用途を限ってアクセスを渡す形で、価格・一般提供時期・パラメータ数・ライセンスは公表されていません。</p>
+        <p>性能はOpenAI自身や提携先の測定です。64ビットRISC-Vコアの設計では、合格した設計の平均スループットが参照コアの推定5.0倍とされ、SemiAnalysisのGDPxではGPT-Adaが37.1（持続モード）、Claude Fable 5.2が15.6（最大推論モード）でした。GPUカーネルの最適化やロボット制御の結果も示されています。安全性では、Preparedness FrameworkでサイバーセキュリティがCriticalの区分とされます。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://openai.com/index/voyager/" target="_blank" rel="noopener">OpenAI — Introducing OpenAI Voyager（公式）</a></li>
+            <li><a href="https://openai.com/index/gpt-ada-physics/" target="_blank" rel="noopener">OpenAI — GPT-Ada と物理学（公式）</a></li>
+            <li><a href="https://deploymentsafety.openai.com/gpt-ada" target="_blank" rel="noopener">OpenAI — GPT-Ada システムカード補遺（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="baai-innata">
+        <h2>BAAI：Innata-0 の量子化チェックポイント（2026年12月21日）</h2>
+        <p>BAAIは、既存のワールドアクションモデル「Innata-0-WAM-RoboCasa365」の量子化チェックポイント2件（FP8版とW4A8版）をHugging Faceで公開しました。作成時刻は2026年12月21日10時32分（UTC）、日本時間では19時32分です。新規モデルではなく、2026年11月の既存モデルの量子化版です。ライセンスはカード表記でApache-2.0です。</p>
+        <p>性能は公開元の測定で、FP8版はRoboCasa365 Target50のクローズドループ評価で57.00%、BF16の原版は57.32%とされます。提供はダウンロードのみです。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant" target="_blank" rel="noopener">BAAI — Innata-0-WAM-RoboCasa365-FP8-SmoothQuant（公式）</a></li>
+            <li><a href="https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ" target="_blank" rel="noopener">BAAI — Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>Alibaba Accio-LabのAdaVDR-9Bとastilbe-ja-310mは第65号で、OpenAIのGPT-Live-1.2、GoogleのGemini Heliumは第63号で、MetaのMuse Glimmer 1.5は第64号で、Mistral AIのMistral 5 Nano／Flashは第62号で紹介済みです。この号では新しい発表として繰り返していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>OpenAIの公式Voyagerページ、GPT-Adaの物理学記事とシステムカード補遺、BAAIの公式モデルカードとHF APIを直接確認しました。OpenAIの公式API変更履歴、Anthropicの公式ニュースルームとリリースノート、DeepSeekの公式変更履歴、各社の公式ページ、主要ラボ・組織 約90アカウントのHF APIも確認しました。</p>
+        <p>Anthropicの「Claude Opus 5.6／Sonnet 5.6」は公式発表を確認できておらず、未確認として扱っていません。xAIのGrok 4.8も計画の報道のみで、公式の旗艦はGrok 4.7のままです。Glimmer 1.5のUnslothによる4ビット変換は第三者の変換です。日本については、HF APIで確認した組織の範囲で、窓内の新規モデル作成は確認できませんでした。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://openai.com/index/voyager/" target="_blank" rel="noopener">OpenAI — Introducing OpenAI Voyager</a></li>
+          <li><a href="https://openai.com/index/gpt-ada-physics/" target="_blank" rel="noopener">OpenAI — GPT-Ada と物理学</a></li>
+          <li><a href="https://deploymentsafety.openai.com/gpt-ada" target="_blank" rel="noopener">OpenAI — GPT-Ada システムカード補遺</a></li>
+          <li><a href="https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant" target="_blank" rel="noopener">BAAI — Innata-0 FP8 量子化モデルカード</a></li>
+          <li><a href="https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ" target="_blank" rel="noopener">BAAI — Innata-0 W4A8 量子化モデルカード</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+          <li><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Anthropic — Claude Platform リリースノート</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek 変更履歴</a></li>
+        </ul><p><a href="../production/2026-12-22-research.md">全カバレッジ調査記録</a> · <a href="2026-12-22-script.md">第66号台本</a> · <a href="2026-12-22-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第66号の台本</h2><p><a href="2026-12-22-script.md">台本テキスト</a> · <a href="2026-12-22-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、第66号です。</p>
+<p><span class="script-speaker">なおと：</span>2026年12月22日の確認号です。</p>
+<p><span class="script-speaker">あかり：</span>今回は、OpenAIの新しいプログラムとモデルが中心です。</p>
+<p><span class="script-speaker">なおと：</span>OpenAIが、早期アクセスプログラム「Voyager」を発表しました。</p>
+<p><span class="script-speaker">あかり：</span>21日付の発表です。最初のモデルは、GPT-Adaです。</p>
+<p><span class="script-speaker">なおと：</span>選ばれた企業や研究機関向けの提供で、一般公開ではありません。</p>
+<p><span class="script-speaker">あかり：</span>価格やパラメータ数は、公表されていません。</p>
+<p><span class="script-speaker">なおと：</span>チップ設計では、64ビットのRISC-Vコアを一から設計しました。</p>
+<p><span class="script-speaker">あかり：</span>合格した設計の推定スループットは、参考コアの5.0倍とされます。</p>
+<p><span class="script-speaker">なおと：</span>GPUカーネルの最適化や、ロボット制御の結果も示されました。</p>
+<p><span class="script-speaker">あかり：</span>数値はすべて、OpenAI自身や提携先の測定です。</p>
+<p><span class="script-speaker">なおと：</span>安全性の区分では、サイバーセキュリティがCriticalです。</p>
+<p><span class="script-speaker">あかり：</span>小さな話題として、BAAIの量子化版も公開されました。</p>
+<p><span class="script-speaker">なおと：</span>既存のロボット向けモデルの量子化で、新モデルではありません。</p>
+<p><span class="script-speaker">あかり：</span>他の大手各社の新しいモデル発表は、確認できませんでした。</p>
+<p><span class="script-speaker">なおと：</span>Anthropicの5.6世代の噂は、公式発表がなく扱っていません。</p>
+<p><span class="script-speaker">あかり：</span>詳しくは、記事と発表元のページをご覧ください。</p>
+<p><span class="script-speaker">なおと：</span>以上、第66号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
