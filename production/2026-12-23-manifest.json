@@ -24,7 +24,7 @@
       "naoto": 10001
     },
     "speed": "standard",
-    "status": "available_locally",
+    "status": "available",
     "style": "normal"
   },
   "checks": {
@@ -55,7 +55,10 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-23.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "pages_commit": "9c764a6",
+    "main_commit": "74c80e6",
+    "read_back": "edition page 200 (No.67 / Kimi K3.2 Flash confirmed), top 200 (No.67 linked), primary+backup MP3 200 with SHA-256 matching local, full decode of public primary passed, past issue 2026-12-22 page 200 retained"
   },
   "research_cutoff": "2026-12-23T04:18:00+09:00",
   "research_cutoff_utc": "2026-12-22T19:18:00Z",
