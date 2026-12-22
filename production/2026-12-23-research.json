@@ -1,0 +1,102 @@
+{
+ "issue_date": "2026-12-23",
+ "issue_number": 67,
+ "scheduled_target_cutoff": "2026-12-23T08:00:00+09:00",
+ "research_cutoff": "2026-12-23T04:18:00+09:00",
+ "research_cutoff_utc": "2026-12-22T19:18:00Z",
+ "previous_issue_id": "2026-12-22",
+ "previous_issue_cutoff": "2026-12-22T04:14:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "script_production": "OpenCode CLI (DeepSeek V4.1 Flash, --auto, claude-jobs) on AI-device, from confirmed materials prepared by the executing agent; checked in a separate fresh OpenCode session against the materials before synthesis (Kamo decision 2026-12-23, effective from the 2026-12-24 delivery; applied from this issue).",
+ "selected": [
+  {
+   "vendor": "Moonshot AI",
+   "date": "2026-12-22",
+   "item": "Moonshot AI announced Kimi K3.2 Flash, its first 'Flash' model, on its official blog (page shows only 'Published: 2026-12-22', date only, no time/TZ; read directly this round). It is a smaller model focused on speed and cost efficiency: 1M-token context window, native image and video input, and vendor-claimed strong performance across coding, reasoning and agentic tasks (the official page's benchmark chart gives no figures in text; all performance claims are the vendor's, no independent verification). Moonshot itself notes that within the Kimi family K3.1 Pro remains stronger on more demanding tasks and that a performance gap versus other frontier models remains. Available the same day in Kimi Work, Kimi Code, Kimi.ai and the Kimi app (rollout may take up to 12 hours); API access and open weights are NOT yet live and are promised 'in the coming weeks'. Announced API pricing (for the future API): $0.30 per 1M input tokens, $1.20 per 1M output tokens, cached input $0.006 per 1M (described as 98% less than uncached input), cache writes $0.30 (5-minute) / $0.60 (1-hour) per 1M. The vendor says the model was optimised for Huawei Ascend 950DT and T-Head Zhenwu M890. Vendor-disclosed limitations: over-explaining, overthinking at Max reasoning effort, occasional scope overreach. Parameter count is not disclosed on the official page.",
+   "sources": [
+    "https://www.kimi.ai/blog/kimi-k3-2-flash"
+   ],
+   "date_only": true,
+   "note": "Primary source is Moonshot AI's official Kimi blog, read directly this round by both the research subagent and the executing agent. Date is date-only on the page; no time or timezone is asserted."
+  },
+  {
+   "vendor": "Anthropic",
+   "date": "2026-12-21",
+   "item": "CORRECTION to No.66: Claude Opus 5.6 and Sonnet 5.6. No.66 (2026-12-22) recorded third-party reports of these models as unverified because no official announcement could be found at that time. The official Anthropic launch page has now been read directly this round, so the models are official; however Anthropic's official announcements index dates the launch Dec 21, 2026 (date only), so this is a Dec 21 announcement carried as a correction, NOT a Dec 22 release, and it is not presented as new in-window news. Facts from the official page: model IDs claude-opus-5-6 and claude-sonnet-5-6; available on all platforms including AWS, Google Cloud and Microsoft Foundry; pricing unchanged from predecessors (Opus 5.6 $4/$20 per 1M input/output, Sonnet 5.6 $2/$10; Opus fast mode $8/$40, on Google Cloud first); Sonnet 5.6 is the new default on the Free plan; new Claude 3D Builds artifact type; strong safeguards in biology, cybersecurity, LLM pretraining research and cryptography redirect some requests to earlier models, and Anthropic says it delayed Opus 5.6's general release to strengthen them and that un-safeguarded Opus 5.6 meets its CB-2 threshold. Vendor-reported benchmarks include FrontierCode 2.0 Main 57.6% (Opus) / 52.1% (Sonnet) and Terminal-Bench 4.1 73.0% / 67.9%; AA Intelligence Index v5.1 65 / 59 as printed in Anthropic's table. Holiday offer: up to 2x usage limits on eligible plans from December 21 to January 3.",
+   "sources": [
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   ],
+   "date_only": true,
+   "note": "Primary source is Anthropic's official launch page, read directly this round by both the research subagent and the executing agent. Included as an explicit correction of No.66's unverified note, with the official Dec 21 date stated; not re-dated to Dec 22."
+  },
+  {
+   "vendor": "NVIDIA",
+   "date": "2026-12-22",
+   "item": "NVIDIA added a GGUF (llama.cpp) format repository of its existing Nemotron-Labs Dory2.0-4B model on Hugging Face: nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF, HF API createdAt 2026-12-22T16:14:25Z (= 2026-12-23 01:14 JST), inside this issue's window and verified via the HF API this round. This is a format addition, NOT a new model: the BF16 and NVFP4 repositories of Dory2.0-4B were created on 2026-12-20, while the model card states a release date of December 22, 2026. The underlying model is a 4B-parameter looped hybrid gated-delta-product language model (loop count adjustable at inference), context up to 256K tokens, English; licence tag on the GGUF repo is 'other' (the BF16 card names the OpenMDW-1.1 licence; the GGUF card itself could not be fetched this round due to an HTTP 429, so the licence name is not asserted for the GGUF repo). All accuracy figures on the card are NVIDIA's own measurements under its harness. Download-only; no hosted API or pricing.",
+   "sources": [
+    "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+   ],
+   "date_only": false,
+   "note": "Evidence is the official HF API author listing for nvidia and the BF16 sibling model card, read this round. The GGUF model card page itself returned HTTP 429 and was not read; nothing from that card beyond the API record is asserted."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "OpenAI",
+   "note": "No new model in window. The official API changelog's newest December entry is Dec 21 (gpt-6.2-cyber for approved organisations). Voyager / GPT-Ada is Dec 21 and was covered in No.66."
+  },
+  {
+   "vendor": "Google",
+   "note": "No new model in window; latest is Gemini Helium (Dec 19, covered in No.63). The DeepMind security-oversight post is dated December 21 on the DeepMind page itself and is an assessment, not a model release."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No official Dec 22 announcement found; latest model documents remain Grok 1.6T (Dec 11). Grok 4.8 remains a reported plan only."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new model; official changelog's latest entry is 2026-12-14 (DeepSeek-V4.1-Flash-1214, covered in No.59)."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "Mistral Discovery, a scientific-discovery research team launched with partners including CNRS, INRIA, CERN and ASML, was announced 2026-12-22T12:00:42Z on the official blog, but it is a team/partnership announcement, not a model. Newest models remain Mistral 5 Nano/Flash (Dec 17, No.62) and Voxtral 3.1 public preview (Dec 21)."
+  },
+  {
+   "vendor": "Anthropic (other)",
+   "note": "An official Dec 22 post updates the OSS Scanner tool (Published 2026-12-22T00:00:00Z); it is a tool update, not a model, and is not a headline item."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "Latest official items remain Parse 5.1 (Dec 16) and North Code (Dec 17); nothing dated Dec 22."
+  },
+  {
+   "vendor": "Meta",
+   "note": "No in-window model announcement found on official pages (HF meta-models latest creation is Dec 10). Muse Glimmer 1.5 was covered in No.64."
+  },
+  {
+   "vendor": "Microsoft",
+   "note": "No new own model announced Dec 22 on official pages (HF microsoft latest creation is Dec 11)."
+  },
+  {
+   "vendor": "NVIDIA (other)",
+   "note": "No Dec 22 model announcement on official pages; the Dory2.0-4B GGUF format addition (selected) is the only in-window NVIDIA item found."
+  },
+  {
+   "vendor": "Alibaba / Qwen",
+   "note": "No new model in window (qwen.ai research index latest is Qwen-SVG, Dec 9; HF Qwen latest creation is Dec 3)."
+  },
+  {
+   "vendor": "ByteDance",
+   "note": "No official in-window announcement opened. A third-party claim that a Seedance 2.6 Flash API opened on Dec 22 could not be confirmed on an official BytePlus/Volcano Engine page in this round; recorded as unverified, not news."
+  },
+  {
+   "vendor": "Japan",
+   "note": "No new model release on 2026-12-22 from the Japanese labs checked (rinna, Preferred Networks/pfnet, Sakana AI, Stockmark, CyberAgent, LINE, SB Intuitions, llm-jp, ELYZA, Turing) on official pages or the HF API; latest creations are all before the window."
+  },
+  {
+   "vendor": "Hugging Face (general)",
+   "note": "Author-filtered HF API checks of the major labs found exactly one in-window first-party creation: the NVIDIA Dory2.0-4B GGUF repo (selected). The global newest feed was dominated by community fine-tunes, LoRAs and quant conversions."
+  }
+ ]
+}
