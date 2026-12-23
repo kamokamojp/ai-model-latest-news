@@ -1,0 +1,135 @@
+{
+ "issue_date": "2026-12-24",
+ "issue_number": 68,
+ "scheduled_target_cutoff": "2026-12-24T08:00:00+09:00",
+ "research_cutoff": "2026-12-24T04:18:00+09:00",
+ "research_cutoff_utc": "2026-12-23T19:18:00Z",
+ "previous_issue_id": "2026-12-23",
+ "previous_issue_cutoff": "2026-12-23T04:18:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "script_production": "OpenCode CLI (DeepSeek V4.1 Flash, --auto, claude-jobs) on AI-device, from confirmed materials prepared by the executing agent; checked in a separate fresh OpenCode session against the materials before synthesis (Kamo decision 2026-12-23, effective from the 2026-12-24 delivery).",
+ "selected": [
+  {
+   "vendor": "Google",
+   "date": "2026-12-23",
+   "item": "Gemini Helium for cyber availability start (NOT a new model). Google updated its Dec 18, 2026 Helium launch post on Dec 23, 2026 (editor's note on the official blog, read directly this round): starting December 23, approved Fairwind Program accounts can access Helium for cyber in Gemini for business via the API, configured for authorised defensive work, complementing Gemini Neon for cyber and Gemini Titanium (via Fairwind Beacon); CodeMender and Wiz Red Agent access 'coming soon'. Helium itself was launched Dec 18 and covered in No.63. The base model's price in the original post is $1.50 per 1M input tokens / $7.50 per 1M output tokens with a 1M-token context window; no separate cyber price or API model ID is stated. Vendor-reported figures: 70.5% Pass@1 on Collinear's CWE-bench v2 for vulnerability patch generation (Hydrogen 68.1%, Carbon 67.3%, nearly matching Neon 70.7% at half the cost, per Google) and 47.2% average vulnerability recall on WebExploitBench v1.2 (Hydrogen 35.6%). All figures are Google's own.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   ],
+   "date_only": false,
+   "note": "Primary source is Google's official blog post, read directly this round by both the research subagent and the executing agent. The Dec 23 update is dated only by the editor's note and the 'Starting December 23' sentence; no time/timezone is shown."
+  },
+  {
+   "vendor": "OpenAI",
+   "date": "2026-12-23",
+   "item": "Follow-up preview 'Animating worlds' (NOT a new model announcement). OpenAI's official news index dates this research article Dec 23, 2026; the article body itself shows no date or time (read directly this round). It is a deeper preview of GPT-Ada (one of the first Voyager models; Voyager/GPT-Ada were covered in No.66) writing code and using professional 3D tools to create fully editable animations, with characters, environments, lighting and camera moves editable element by element. Access remains Voyager-only for select companies and research organisations; no general availability, pricing, API model ID or timing is stated. Showcase figures are OpenAI's own claims: simulating underwater currents across 9 million grid cells, surface tension at 0.14 mm resolution, and more than 12 million simulated light paths for lightning.",
+   "sources": [
+    "https://openai.com/index/animating-worlds/"
+   ],
+   "date_only": true,
+   "note": "Dated via OpenAI's official news index (Research, Dec 23, 2026) as recorded by the research subagent; the article body carries no timestamp, so its position relative to the window start (04:18 JST) cannot be established from official information alone."
+  },
+  {
+   "vendor": "Meta",
+   "date": "2026-12-23",
+   "item": "Meta FAIR released the weights of CoWTracker2, a research model for sparse point tracking in video, on Hugging Face (facebook/cowtracker2). HF API createdAt 2026-12-23T03:39:15Z (= 12:39 JST) and the model page shows Published 2026-12-23T09:49:03Z (= 18:49 JST); both inside this issue's window. The model tracks arbitrary query points forwards and backwards at sub-pixel accuracy and predicts, per point and frame, 2D position, visibility and confidence, plus whether the point moved in the 3D world. The weight file cowtracker2.safetensors is about 3.9 GB (float32). Licence is the FAIR Noncommercial Research License (noncommercial research only); download only, no API or pricing. It requires a CUDA GPU, using about 20 GB of GPU memory for a 100-frame video. Reported result tables are the paper's/vendor's figures, not independent verification.",
+   "sources": [
+    "https://huggingface.co/facebook/cowtracker2"
+   ],
+   "date_only": false,
+   "note": "Verified via the official HF API record and the research subagent's direct read of the official model card this round."
+  },
+  {
+   "vendor": "Mistral AI",
+   "date": "2026-12-21",
+   "item": "OLDER-DATE useful item, not covered before in this series: Voxtral 3.1 audio model family in Public Preview, per Mistral's official release note dated December 21, 2026 (read directly this round). Four hosted models on the Mistral API and AI Studio, prices unchanged from Voxtral 3: voxtral-mini-transcribe-3-1 (offline transcription and diarization, 54 languages, $0.0035/min), voxtral-small-transcribe-3-1 (flagship offline transcription, 54 languages, $0.004/min), voxtral-mini-transcribe-realtime-3-1 (sub-500ms realtime streaming, 46 languages and dialects, $0.008/min), voxtral-mini-tts-3-1 (expressive TTS, 39 languages and 50+ dialects, 43 preset voices, $13 per 1M characters). New: Cantonese support, multi-language candidate forcing, offline speaker_references, audio files up to 2 GB on the API, pause tags and expressiveness control for TTS, 30-second voice-cloning reference limit. No downloadable weights announced.",
+   "sources": [
+    "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+   ],
+   "date_only": true,
+   "note": "Dated Dec 21, 2026 on Mistral's official release-notes page; presented in this issue explicitly with that date, not as a Dec 24 announcement."
+  },
+  {
+   "vendor": "Reflection AI",
+   "date": "2026-12-21",
+   "item": "OLDER-DATE useful item, not covered before in this series: Reflection AI opened applications for trusted access to the Beam 2.0 Base model (official blog; the blog index dates the post December 21, 2026; page read directly this round). Beam 2.0 Base is a pretrained base model with 839B total parameters and 39B active per token; pretraining is complete and the model is in post-training. The weights are NOT yet available: approved organisations with in-house AI research teams will receive them under a proprietary license early next year, after safety reviews under Reflection's Open Safety Framework, and customers own the weights of models they post-train. Vendor claims: twice the pretraining compute efficiency of Beam 1.0 Base, and multi-token prediction speeding up RL rollouts and inference by 30 to 50%. No independent verification.",
+   "sources": [
+    "https://reflection.ai/blog/beam2-base-access"
+   ],
+   "date_only": true,
+   "note": "The Dec 21 date comes from Reflection's official blog index; the post page itself shows no date. Presented explicitly with that date."
+  },
+  {
+   "vendor": "Anthropic",
+   "date": "2026-12-22",
+   "item": "OLDER-DATE useful item, not covered before in this series: Resumable Messages beta, in Anthropic's official Claude Platform release notes dated December 22, 2026 (read directly this round). With the resumption-2026-10-08 beta header, a response that stops at max_tokens, at the server timeout, or with pause_turn can return a resumption token; the client sends the complete blocks back with the token and Claude continues from where it stopped. The same day's notes also record that Claude Enterprise cost and usage reports can now contain null in model, product and context_window (data from November 1, 2026 UTC) and that some costs now appear during the month. This is an API feature, not a new model.",
+   "sources": [
+    "https://platform.claude.com/docs/en/release-notes/overview"
+   ],
+   "date_only": true,
+   "note": "Dated December 22, 2026 on the official release-notes page; presented explicitly with that date."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "OpenAI",
+   "note": "No new model in window. The official API changelog's newest December entry remains Dec 21 (gpt-6.2-cyber). ChatGPT for Financial Services is Dec 22 (index), before the window, and is a product update, not a new model."
+  },
+  {
+   "vendor": "Anthropic (other)",
+   "note": "No new model in window; latest models remain Claude Opus 5.6 / Sonnet 5.6 (Dec 21, corrected in No.67)."
+  },
+  {
+   "vendor": "Google (other)",
+   "note": "No new model in window beyond the Helium for cyber availability update (selected). The Dec 22 Gemini post-training Q&A is a retrospective, not a release."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No official in-window release; Grok 4.7's official card is Sep 21 and Grok 4.8 remains a roadmap mention only, with no official model ID or pricing."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new model; official changelog's latest entry is 2026-12-14 (DeepSeek-V4.1-Flash-1214, covered in No.59)."
+  },
+  {
+   "vendor": "Mistral AI (other)",
+   "note": "No in-window entry in the official release notes; the newest is Voxtral 3.1 (Dec 21, selected as an older-date item). Mistral Discovery (Dec 22) is a research-team announcement, not a model."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "Latest official items remain Parse 5.1 and Transcribe 2 (Dec 16 / Dec 7); nothing in the window."
+  },
+  {
+   "vendor": "Meta (other)",
+   "note": "No other in-window model announcement on official pages; Muse Glimmer 1.5 was covered in No.64."
+  },
+  {
+   "vendor": "Microsoft",
+   "note": "No new own model in window. The Dec 22 Copilot rollout of Claude 5.6 is a deployment of Anthropic's models, not a Microsoft model release."
+  },
+  {
+   "vendor": "NVIDIA",
+   "note": "No in-window item; the Dory2.0-4B GGUF repo (Dec 22 16:14 UTC = Dec 23 01:14 JST) precedes the window start and was covered in No.67."
+  },
+  {
+   "vendor": "Alibaba / Qwen",
+   "note": "No new model in window (Qwen3.5 series open-sourcing is Dec 22, before the window)."
+  },
+  {
+   "vendor": "Z.ai",
+   "note": "GLM-5.4 open weights appeared on Hugging Face around Dec 23 UTC per third-party trackers, but the official model page itself shows no publication timestamp, so the timing could not be verified from a primary source; not headlined. The model itself was announced Nov 23 with API availability from Dec 2."
+  },
+  {
+   "vendor": "ByteDance",
+   "note": "Seedance 2.6 claims rest on third-party articles only; no official ByteDance page could be confirmed, so it is treated as unverified and not covered."
+  },
+  {
+   "vendor": "Japan",
+   "note": "No new model release in the window was confirmed from the Japanese organisations checked via official pages and the HF API in this series' scope."
+  },
+  {
+   "vendor": "Hugging Face (general)",
+   "note": "Author-filtered HF API checks found one in-window first-party release among the major labs checked: facebook/cowtracker2 (selected)."
+  }
+ ]
+}

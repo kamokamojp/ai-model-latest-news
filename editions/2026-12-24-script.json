@@ -1,0 +1,225 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-24-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-24-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-24.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-24.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "921439c268b3fbbbe5ff1d3cae85d87b56ebc6eb70b5707b77b8c51522e97270",
+    "backup_sha256": "921439c268b3fbbbe5ff1d3cae85d87b56ebc6eb70b5707b77b8c51522e97270",
+    "duration_seconds": 235.4,
+    "file_size_bytes": 2825613,
+    "generated_at_jst": "2026-12-24T04:22+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-24",
+  "issue_id": "2026-12-24",
+  "issue_number": 68,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-23T04:18:00+09:00",
+  "previous_issue_id": "2026-12-23",
+  "research_cutoff": "2026-12-24T04:18:00+09:00",
+  "research_cutoff_utc": "2026-12-23T19:18:00Z",
+  "research_file": "../production/2026-12-24-research.json",
+  "scheduled_target_cutoff": "2026-12-24T08:00:00+09:00",
+  "script_production": "OpenCode CLI (DeepSeek V4.1 Flash) from confirmed materials; separate-session collation check passed before synthesis",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 24,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、第68号です。2026年12月24日、今日も確定した情報だけをお届けします。",
+      "characters": 57
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "なおとです。今日の確定項目は、新モデルの初発表ではなく、提供範囲の拡大や続報、重みの公開が中心でした。",
+      "characters": 51
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "まずグーグルです。12月23日、公式ブログを更新し、Gemini Helium for cyberを発表しました。Helium本体は第63号で紹介済みです。",
+      "characters": 78
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "12月23日から、承認済みのFairwind Programアカウントが、Gemini for businessのAPI経由で使えます。認可された防御用途向けです。",
+      "characters": 82
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "Gemini Neon for cyberやGemini Titaniumを補うもので、CodeMenderとWiz Red Agentへの対応は近日とされています。",
+      "characters": 83
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "グーグルの発表では、CWE-bench v2で70.5パーセント、WebExploitBench v1.2で平均再現率47.2パーセントです。独立検証はありません。",
+      "characters": 82
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "次はオープンAIです。12月23日付の研究記事Animating worldsは新モデルの発表ではなく、VoyagerのモデルGPT-Adaのプレビューです。",
+      "characters": 79
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "提供はVoyager経由の選定された企業や研究機関に限られ、一般提供や価格の記載はありません。キャラクターや環境、照明、カメラの動きを要素ごとに編集できます。",
+      "characters": 79
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "数値はすべて同社のショーケースでの主張です。水中の流れを900万グリッドセルで計算、雨滴の表面張力を0.14ミリメートルの解像度で再現しています。",
+      "characters": 73
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "次はメタです。12月23日、FAIRが動画内の点の動きを追跡する研究モデルCoWTracker2の重みをHugging Faceで公開しました。",
+      "characters": 72
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "動画内の任意の点を前後どちらの方向にも画素未満の精度で追跡し、各点の2次元位置や見えているか、信頼度に加え、3次元世界で動いたかどうかも予測します。",
+      "characters": 74
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "重みファイルは約3.9GBで、ライセンスは非商用の研究向けです。価格やAPIはなくダウンロードのみで、実行にはCUDA対応GPUが必要だとされています。",
+      "characters": 76
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "次はミストラルAIです。12月21日付のリリースノートで、音声モデル群Voxtral 3.1の4モデルがパブリックプレビューとして公開されました。",
+      "characters": 73
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Mistral APIとAI Studioで使え、文字起こしはminiが1分0.0035ドル、smallが0.004ドルです。",
+      "characters": 63
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "realtimeは1分0.008ドルです。500ミリ秒未満のリアルタイム文字起こしに対応し、46の言語や方言を扱います。価格はVoxtral 3から据え置きです。",
+      "characters": 81
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "音声合成のttsは100万文字13ドルです。広東語対応や最大2GBの音声ファイル、一時停止タグなどが加わり、重みのダウンロード提供は発表されていません。",
+      "characters": 76
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "次はリフレクションAIです。12月21日付のブログで、基盤モデルBeam 2.0 Baseへの信頼済みアクセスプログラムの受付開始が発表されました。",
+      "characters": 74
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "総パラメータ8390億、トークンごとに390億が活性化する事前学習済みモデルで、事前学習は完了し、今は事後学習の段階です。重みはまだ提供されていません。",
+      "characters": 76
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みは来年初め、承認された組織へ独自ライセンスで提供予定です。同社の発表では、事前学習の計算効率がBeam 1.0 Baseの約2倍だとしています。",
+      "characters": 74
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "次はアンソロピックです。12月22日付の公式リリースノートで、APIの新機能Resumable Messagesがベータ公開されました。",
+      "characters": 68
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "応答が最大トークン数やサーバーのタイムアウト、一時停止で止まったとき、再開用トークンが返ります。そのトークンと完全なブロックを送り返すと、続きから生成できます。",
+      "characters": 80
+    },
+    {
+      "order": 22,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "なお、このほかに大きな新モデル発表は確認できませんでした。オープンAI、DeepSeek、Cohereの公式履歴に新発表はなく、未確認の情報は扱っていません。",
+      "characters": 79
+    },
+    {
+      "order": 23,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今日は新モデルこそありませんでしたが、提供の広がりや重み公開など、動きの方向が見えた回でした。",
+      "characters": 47
+    },
+    {
+      "order": 24,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "AIモデル最新情報ラジオ、第68号でした。次回も確定した情報だけをお届けします。それでは、また。",
+      "characters": 48
+    }
+  ]
+}
