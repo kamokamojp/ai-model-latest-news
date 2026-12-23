@@ -24,7 +24,7 @@
       "naoto": 10001
     },
     "speed": "standard",
-    "status": "available_locally",
+    "status": "available",
     "style": "normal"
   },
   "checks": {
@@ -55,7 +55,10 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-24.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "pages_commit": "42d229f",
+    "main_commit": "c802425",
+    "read_back": "edition page 200 (No.68 / Helium for cyber, CoWTracker2, Voxtral 3.1, Beam 2.0, Resumable Messages confirmed), top 200 (No.68 linked), primary+backup MP3 200 with SHA-256 matching local and full decode of the public primary copy passed, past issue 2026-12-23 page 200 retained, index.json latest=2026-12-24 with 68 issues"
   },
   "research_cutoff": "2026-12-24T04:18:00+09:00",
   "research_cutoff_utc": "2026-12-23T19:18:00Z",
