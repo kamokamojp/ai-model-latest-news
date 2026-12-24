@@ -1,0 +1,82 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第69号。OpenAIのChatGPTとCodexのサウンド生成（12月24日）、MetaとCMUのMemorの重み公開確認（12月24日）、TencentのHy4.1 flash（12月22日付）を紹介。">
+<title>AIモデル最新情報ラジオ 第69号｜12月25日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 069 · 2026.12.25</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 069</span><span>確認基準時 2026-12-25 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第69号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 3分18秒</span></div><audio controls preload="metadata" src="../audio/2026-12-25.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-25.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-25-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-25-script.md">台本</a> · <a href="../production/2026-12-25-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：1787d29857f5f87321416c65edff7621d95db7d05f13709f753f51f033a4b38a。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 69</p><h1>音を作る機能と、<br><em>空間の記憶。</em></h1><p class="dek">ChatGPTとCodexのサウンド生成、Memorの重み公開、Hy4.1 flashを紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月24日 04:18 JSTです。今回の窓内で確認できたのは、OpenAIのサウンド生成機能の提供開始と、Metaとカーネギーメロン大学のMemorの重み公開の確認でした。あわせて、発表日が少し古いものの本シリーズでまだ紹介していないTencentのHy4.1 flashを、日付を明記して取り上げます。</p>
+
+      <section class="story-section" id="openai-sound">
+        <h2>OpenAI：ChatGPTとCodexでサウンド生成が可能に（2026年12月24日）</h2>
+        <p>OpenAIは、開発者向けの公式告知（2026年12月24日03時31分、UTC）で、ChatGPTとCodexでサウンド生成が使えるようになったと発表しました。リリースノートとSound System Cardは12月23日付です。音の生成専用に学習されたモデルで、テキストの指示から効果音、環境音、インストゥルメンタル音楽、音声を高忠実度ステレオで生成し、重ね合わせることができます。提供はウェブとデスクトップの有料ChatGPTプランすべてで、APIでは利用できません。生成クリップにはSynthIDの電子透かしが入ります。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015" target="_blank" rel="noopener">OpenAI — Sound generation in ChatGPT and Codex（公式開発者告知）</a></li>
+            <li><a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex" target="_blank" rel="noopener">OpenAI — Generating sound in ChatGPT and Codex（公式ヘルプ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="meta-memor">
+        <h2>Meta／CMU：Memor の重み公開を確認（2026年12月24日）</h2>
+        <p>Metaとカーネギーメロン大学の空間知能モデル「Memor」の公式リポジトリは、2026年12月24日06時47分（UTC）に更新され、重みの公開が確認できました。60億パラメータのモデルで、複数の画像から一つのシーンメモリを作り、3次元復元や4次元追跡などに使います。本体の重みは約31GBで、ライセンスは非商用研究のみのFAIR Noncommercial Research License、申請と承認が必要なゲート付き配布です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/facebook/memor" target="_blank" rel="noopener">Meta／CMU — Memor（公式、Hugging Face）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="tencent-hy41">
+        <h2>Tencent：Hy4.1 flash（2026年12月22日付）</h2>
+        <p>Tencentは、公式モデルカード（2026年12月22日付）で「Hy4.1 flash」と量子化版をオープウェイトとして公開しました。総パラメータ2200億、活性化は約120億、コンテキストは最大100万トークンです。重みはBF16版で約440GBと大きく、ライセンスは追加の商用条件があるTencent Hy License 1.0です。性能はTencentの発表値です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/tencent/Hy4.1-flash" target="_blank" rel="noopener">Tencent — Hy4.1 flash（公式モデルカード、Hugging Face）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>Gemini Helium for cyberとMistral AIのVoxtral 3.1は第68号で、AnthropicのClaude 5.6世代は第67号で紹介済みです。この号では新しい発表として繰り返していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>OpenAIの公式開発者告知、公式ヘルプ、公式システムカード、Metaの公式Hugging FaceモデルページとHF API、Tencentの公式モデルカードを直接確認しました。OpenAIの公式API変更履歴、Anthropicの公式リリースノート、DeepSeekの公式変更履歴、各社の公式ページ、主要ラボのHF API（著者別）も確認しました。</p>
+        <p>Microsoftの「Agensh 1.5」という名称は第三者の一覧でのみ見られ、公式リポジトリや発表を確認できなかったため未確認として扱っていません。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015" target="_blank" rel="noopener">OpenAI — Sound generation in ChatGPT and Codex（公式開発者告知）</a></li>
+          <li><a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex" target="_blank" rel="noopener">OpenAI — Generating sound in ChatGPT and Codex（公式ヘルプ）</a></li>
+          <li><a href="https://deploymentsafety.openai.com/sound" target="_blank" rel="noopener">OpenAI — Sound System Card</a></li>
+          <li><a href="https://huggingface.co/facebook/memor" target="_blank" rel="noopener">Meta／CMU — Memor（Hugging Face）</a></li>
+          <li><a href="https://huggingface.co/tencent/Hy4.1-flash" target="_blank" rel="noopener">Tencent — Hy4.1 flash（Hugging Face）</a></li>
+          <li><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Anthropic — Claude Platform リリースノート</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek 変更履歴</a></li>
+        </ul><p><a href="../production/2026-12-25-research.md">全カバレッジ調査記録</a> · <a href="2026-12-25-script.md">第69号台本</a> · <a href="2026-12-25-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第69号の台本</h2><p><a href="2026-12-25-script.md">台本テキスト</a> · <a href="2026-12-25-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>皆さんこんにちは。AIモデル最新情報ラジオ、2026年12月25日確認号、第69号です。</p>
+<p><span class="script-speaker">なおと：</span>今日の調査窓では、新しい能力のリリースとモデルの重みのリリースがありました。さらに12月22日付の少し古い情報も一つ取り上げます。</p>
+<p><span class="script-speaker">あかり：</span>まずOpenAIです。開発者向け公式告知は日本時間12月24日12時31分。リリースノートとシステムカードは12月23日付です。</p>
+<p><span class="script-speaker">なおと：</span>ChatGPTとCodexが、音の生成専用に学習した新しいモデルで、テキストの指示から音を作れるようになりました。</p>
+<p><span class="script-speaker">あかり：</span>効果音、環境音、インストゥルメンタル音楽、セリフやナレーションを、高忠実度のステレオで生成し、重ね合わせられます。</p>
+<p><span class="script-speaker">なおと：</span>GPT-6.3 Astraと組み合わせると特に強力で、場面を見て聞き、視覚的な合図に音を合わせたり、音響全体を調整できるとしています。</p>
+<p><span class="script-speaker">あかり：</span>対象はウェブとデスクトップの有料ChatGPTプランすべてで、Goも含みます。対象ユーザーには既定で有効です。</p>
+<p><span class="script-speaker">なおと：</span>ChatGPTではWorkで高度な推論を有効にする必要があり、Instantモードでは使えません。利用上限があり、APIでは使えません。</p>
+<p><span class="script-speaker">あかり：</span>入力はテキストだけで、録音の編集やノイズ除去、参照音声としての利用はできません。単独の歌や歌詞、歌唱も非対応です。</p>
+<p><span class="script-speaker">なおと：</span>実在のアーティストの作風指定とボイスクローンもできません。生成クリップには聞き取れないSynthIDの電子透かしが入り、検証ツールも提供されます。</p>
+<p><span class="script-speaker">あかり：</span>次にMetaとカーネギーメロン大学のMemorです。12月24日、Hugging Faceで重みの公開を確認しました。</p>
+<p><span class="script-speaker">なおと：</span>60億パラメータの空間知能モデルで、複数画像を一度だけエンコードしてシーンメモリを作り、3次元形状の復元や4次元の点追跡などを行います。</p>
+<p><span class="script-speaker">あかり：</span>本体の重みは約33GBです。非商用の研究用ライセンスで、ダウンロードには申請と承認が必要なゲート付き配布です。価格やAPIはありません。</p>
+<p><span class="script-speaker">なおと：</span>発表日が少し古い情報です。TencentのHy4.1 flashは12月22日付で、Hugging Faceでオープンウェイトとして公開されています。</p>
+<p><span class="script-speaker">あかり：</span>総パラメータは2200億、毎回の活性化は約120億です。テキストと画像の入力に対応し、コンテキストは最大100万トークンです。</p>
+<p><span class="script-speaker">なおと：</span>重みはBF16版が約440GB、INT4版が約215GB。サーバー級のハードウェアが必要です。独自のTencent Hy License 1.0で、商用条件付きです。</p>
+<p><span class="script-speaker">あかり：</span>テンセントの発表では、OSWorld 2.1のタスク成功率は74.9パーセントで、Hy4 flashから6.8ポイント向上しています。独立検証はありません。</p>
+<p><span class="script-speaker">なおと：</span>ホスト型APIの価格はHy4 flashと同額と公式カードにありますが、具体的な単価は示されていません。</p>
+<p><span class="script-speaker">あかり：</span>この窓で他に主要な新モデル発表は確認できませんでした。Anthropicのリリースノートは12月22日、OpenAIのAPI変更履歴は12月21日のままです。</p>
+<p><span class="script-speaker">なおと：</span>Google、DeepSeek、Mistral、Cohere、xAIの公式ページでも、この窓の新しいモデル発表は確認できませんでした。</p>
+<p><span class="script-speaker">あかり：</span>まとめると、ChatGPTとCodexの音生成、Memorの重み公開、そして12月22日付のTencent Hy4.1 flashです。</p>
+<p><span class="script-speaker">なおと：</span>今日のAIモデル最新情報ラジオは以上です。それでは、また明日お会いしましょう。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>

@@ -1,0 +1,211 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-25-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-25-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-25.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-25.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "f74a14d49e9fa93849ddeded12379ee3704bca9891ace2bebac342d7aa2f60d8",
+    "backup_sha256": "f74a14d49e9fa93849ddeded12379ee3704bca9891ace2bebac342d7aa2f60d8",
+    "duration_seconds": 197.9,
+    "file_size_bytes": 2375469,
+    "generated_at_jst": "2026-12-25T04:17+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-25",
+  "issue_id": "2026-12-25",
+  "issue_number": 69,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-24T04:18:00+09:00",
+  "previous_issue_id": "2026-12-24",
+  "research_cutoff": "2026-12-25T04:12:00+09:00",
+  "research_cutoff_utc": "2026-12-24T19:12:00Z",
+  "research_file": "../production/2026-12-25-research.json",
+  "scheduled_target_cutoff": "2026-12-25T08:00:00+09:00",
+  "script_production": "OpenCode CLI (DeepSeek V4.1 Flash) from confirmed materials; separate-session collation check passed before synthesis",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 22,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "皆さんこんにちは。AIモデル最新情報ラジオ、2026年12月25日確認号、第69号です。",
+      "characters": 44
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "今日の調査窓では、新しい能力のリリースとモデルの重みのリリースがありました。さらに12月22日付の少し古い情報も一つ取り上げます。",
+      "characters": 65
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "まずOpenAIです。開発者向け公式告知は日本時間12月24日12時31分。リリースノートとシステムカードは12月23日付です。",
+      "characters": 64
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "ChatGPTとCodexが、音の生成専用に学習した新しいモデルで、テキストの指示から音を作れるようになりました。",
+      "characters": 57
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "効果音、環境音、インストゥルメンタル音楽、セリフやナレーションを、高忠実度のステレオで生成し、重ね合わせられます。",
+      "characters": 57
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "GPT-6.3 Astraと組み合わせると特に強力で、場面を見て聞き、視覚的な合図に音を合わせたり、音響全体を調整できるとしています。",
+      "characters": 67
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "対象はウェブとデスクトップの有料ChatGPTプランすべてで、Goも含みます。対象ユーザーには既定で有効です。",
+      "characters": 55
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "ChatGPTではWorkで高度な推論を有効にする必要があり、Instantモードでは使えません。利用上限があり、APIでは使えません。",
+      "characters": 68
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "入力はテキストだけで、録音の編集やノイズ除去、参照音声としての利用はできません。単独の歌や歌詞、歌唱も非対応です。",
+      "characters": 57
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "実在のアーティストの作風指定とボイスクローンもできません。生成クリップには聞き取れないSynthIDの電子透かしが入り、検証ツールも提供されます。",
+      "characters": 73
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "次にMetaとカーネギーメロン大学のMemorです。12月24日、Hugging Faceで重みの公開を確認しました。",
+      "characters": 59
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "60億パラメータの空間知能モデルで、複数画像を一度だけエンコードしてシーンメモリを作り、3次元形状の復元や4次元の点追跡などを行います。",
+      "characters": 68
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "本体の重みは約33GBです。非商用の研究用ライセンスで、ダウンロードには申請と承認が必要なゲート付き配布です。価格やAPIはありません。",
+      "characters": 68
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "発表日が少し古い情報です。TencentのHy4.1 flashは12月22日付で、Hugging Faceでオープンウェイトとして公開されています。",
+      "characters": 75
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "総パラメータは2200億、毎回の活性化は約120億です。テキストと画像の入力に対応し、コンテキストは最大100万トークンです。",
+      "characters": 63
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "重みはBF16版が約440GB、INT4版が約215GB。サーバー級のハードウェアが必要です。独自のTencent Hy License 1.0で、商用条件付きです。",
+      "characters": 83
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "テンセントの発表では、OSWorld 2.1のタスク成功率は74.9パーセントで、Hy4 flashから6.8ポイント向上しています。独立検証はありません。",
+      "characters": 78
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "ホスト型APIの価格はHy4 flashと同額と公式カードにありますが、具体的な単価は示されていません。",
+      "characters": 52
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "この窓で他に主要な新モデル発表は確認できませんでした。Anthropicのリリースノートは12月22日、OpenAIのAPI変更履歴は12月21日のままです。",
+      "characters": 79
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Google、DeepSeek、Mistral、Cohere、xAIの公式ページでも、この窓の新しいモデル発表は確認できませんでした。",
+      "characters": 67
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "まとめると、ChatGPTとCodexの音生成、Memorの重み公開、そして12月22日付のTencent Hy4.1 flashです。",
+      "characters": 68
+    },
+    {
+      "order": 22,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "今日のAIモデル最新情報ラジオは以上です。それでは、また明日お会いしましょう。",
+      "characters": 39
+    }
+  ]
+}

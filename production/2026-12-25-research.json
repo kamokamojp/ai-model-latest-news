@@ -1,0 +1,103 @@
+{
+ "issue_date": "2026-12-25",
+ "issue_number": 69,
+ "scheduled_target_cutoff": "2026-12-25T08:00:00+09:00",
+ "research_cutoff": "2026-12-25T04:12:00+09:00",
+ "research_cutoff_utc": "2026-12-24T19:12:00Z",
+ "previous_issue_id": "2026-12-24",
+ "previous_issue_cutoff": "2026-12-24T04:18:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "script_production": "OpenCode CLI (DeepSeek V4.1 Flash, --auto, claude-jobs) on AI-device, from confirmed materials prepared by the executing agent; checked in a separate fresh OpenCode session against the materials before synthesis (Kamo decision 2026-12-23, effective from the 2026-12-24 delivery).",
+ "selected": [
+  {
+   "vendor": "OpenAI",
+   "date": "2026-12-24",
+   "item": "Sound generation in ChatGPT and Codex (a new capability, NOT a new chat model). OpenAI's official developer announcement (OpenAI Developer Community, Announcements) is timestamped December 24, 2026, 03:31 UTC (= 12:31 JST), inside this window; the ChatGPT release notes and the Sound System Card are dated December 23, 2026. ChatGPT and Codex can now use a model trained specifically for sound generation to create and layer realistic sound effects, ambience, instrumental music and speech in high-fidelity stereo from a text prompt. It works across reasoning models and is especially powerful with GPT-6.3 Astra, which can see and hear the scene and sync sounds to visual cues. Availability: web and desktop, all paid ChatGPT plans including Go, enabled by default for eligible users; in ChatGPT it requires Work with higher reasoning and is not available in Instant mode; usage limits apply; NOT available through the OpenAI API. Input is text only: it creates new audio and cannot edit uploaded recordings, remove noise, or use reference audio. Limits: standalone songs, lyrics and singing are not supported; music in a named artist's style cannot be requested; voice cloning is not supported. Every clip carries an inaudible SynthID watermark and OpenAI offers a public verification tool. No separate price for the feature is stated (it is included in paid plans).",
+   "sources": [
+    "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+    "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "https://deploymentsafety.openai.com/sound"
+   ],
+   "date_only": false,
+   "note": "Primary sources are OpenAI's official developer announcement (read via search-indexed official text this round; the community page's later user replies were not used), the official help article and the official Sound System Card as cited from OpenAI's own pages."
+  },
+  {
+   "vendor": "Meta / CMU",
+   "date": "2026-12-24",
+   "item": "Memor spatial-intelligence model weights confirmed public in-window. Official repo facebook/memor on Hugging Face: created 2026-12-07T11:06:13Z, lastModified 2026-12-24T06:47:48Z (= 15:47 JST, inside this window); the paper was submitted to arXiv on December 23, 2026 (arXiv:2612.38632). Memor is a 6B-parameter spatial-intelligence foundation model from Meta and Carnegie Mellon University: it encodes a set of images once into a single shared scene memory, and separate task decoders read it for 3D geometry reconstruction, 4D point tracking, 3D referring-language grounding and visual navigation. The main weights file model.safetensors is 33,017,714,952 bytes (about 30.8 GiB), with separate decoder files for grounding (about 5.2 GB), navigation (about 3.3 GB) and tracking (about 2.2 GB) per secondary reporting of the repo. Licence: FAIR Noncommercial Research License (noncommercial research only); distribution is gated (manual approval with identity/affiliation fields). No API or pricing. Performance figures are the authors' own and are not headlined here.",
+   "sources": [
+    "https://huggingface.co/facebook/memor"
+   ],
+   "date_only": false,
+   "note": "Verified via the official HF API record (createdAt/lastModified, file list and sizes, licence and gating fields) read directly this round. The repo predates the window (Dec 7); the in-window fact is the Dec 24 update at which the weights' public release was confirmed, so the item is framed that way."
+  },
+  {
+   "vendor": "Tencent",
+   "date": "2026-12-22",
+   "item": "OLDER-DATE useful item, not covered before in this series: Hy4.1 flash open weights, per Tencent's official model card on Hugging Face (HF API createdAt 2026-12-22T12:27:47Z = 21:27 JST for tencent/Hy4.1-flash; the INT4 repo followed at 12:28:13Z). Tencent released Hy4.1 flash and Hy4.1 flash-INT4 as open-weight models on Hugging Face, ModelScope and AtomGit, calling Hy4.1 flash its most cost-effective Hy model to date. 220B total parameters including about 63.5B Engram n-gram embedding parameters (155.5B backbone, 0.43B vision encoder, 0.85B built-in DFly2.1 speculative-decoding drafter); about 11.3B text + 0.43B vision parameters active per token; text and image input, text output; context up to 1,048,576 tokens. The 42-layer backbone has 1 dense layer and 41 MoE layers with 512 routed experts, 16 active per token. Weights are about 440 GB in BF16 and about 215 GB in the official INT4 build, so self-hosting is server-class. Licence is the Tencent Hy License 1.0 (Apache-derived with added commercial terms: large MaaS businesses over US$50M yearly revenue, or products over 100M monthly users, need a separate licence). Vendor claim: 74.9% task success on OSWorld 2.1 for computer use, up 6.8 points on Hy4 flash; no independent verification. The official card says the hosted API is priced the same as Hy4 flash but states no unit price, so none is given here. The official vLLM serving recipe was updated December 24, 2026.",
+   "sources": [
+    "https://huggingface.co/tencent/Hy4.1-flash"
+   ],
+   "date_only": true,
+   "note": "Dated Dec 22, 2026 by the official HF API record; presented in this issue explicitly with that date, not as a Dec 25 announcement."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "Anthropic",
+   "note": "No new item in window; the official Claude Platform release notes' newest entry remains Dec 22 (covered items in No.68). Claude Code 2.1.358 and cross-project messaging reports rest on the Claude Code changelog, a tooling update, not a model/API release in this series' scope."
+  },
+  {
+   "vendor": "OpenAI (other)",
+   "note": "No new model in window; the official API changelog's newest December entry remains Dec 21 (gpt-6.2-cyber). The Dec 23 Daybreak expansion reports for GPT-6.2 Cyber rest on aggregator feeds; no new official changelog entry was confirmed."
+  },
+  {
+   "vendor": "Google",
+   "note": "No new model in window beyond the Helium for cyber availability start covered in No.68."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No official in-window release confirmed."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new model; official changelog's latest entry remains 2026-12-14 (DeepSeek-V4.1-Flash-1214, covered in No.59)."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "No in-window entry in the official release notes; the newest is Voxtral 3.1 (Dec 21, covered in No.68). Mistral 5 Flash/Nano are Dec 17 (covered earlier)."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "Latest official items remain Parse 5.1 and Transcribe 2 (Dec 16 / Dec 7); nothing in the window."
+  },
+  {
+   "vendor": "Microsoft",
+   "note": "An 'Agensh 1.5' listing appears only in a third-party roundup; no official Microsoft HF repo or announcement could be confirmed, so it is treated as unverified and not covered. No other in-window own-model release."
+  },
+  {
+   "vendor": "NVIDIA",
+   "note": "No new first-party HF release in window; latest remains the Dory2.0-4B family (Dec 20-22, covered in No.67)."
+  },
+  {
+   "vendor": "Alibaba / Qwen",
+   "note": "No new first-party HF release in window (latest Qwen org release is Dec 3)."
+  },
+  {
+   "vendor": "Meta (other)",
+   "note": "No other in-window first-party HF release among the facebook org repos checked; cowtracker2 was Dec 23 (No.68)."
+  },
+  {
+   "vendor": "Tencent (other)",
+   "note": "Hy4.1 flash is Dec 22 (selected as an older-date item); no in-window Tencent release."
+  },
+  {
+   "vendor": "Japan",
+   "note": "No new model release in the window was confirmed from the Japanese organisations checked via official pages and the HF API in this series' scope."
+  },
+  {
+   "vendor": "Hugging Face (general)",
+   "note": "Author-filtered HF API checks covered facebook, meta-llama, microsoft, nvidia, mistralai, deepseek-ai, CohereForAI, google, xai-org, moonshotai, Qwen and tencent; the only in-window first-party update among them was facebook/memor's Dec 24 modification (selected)."
+  }
+ ]
+}
