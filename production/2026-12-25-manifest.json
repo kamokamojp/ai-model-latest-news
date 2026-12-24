@@ -24,7 +24,7 @@
       "naoto": 10001
     },
     "speed": "standard",
-    "status": "available_locally",
+    "status": "available",
     "style": "normal"
   },
   "checks": {
@@ -55,7 +55,10 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-25.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "pages_commit": "7767e0c",
+    "main_commit": "b03b98e",
+    "read_back": "edition page 200 (No.69 / sound generation, Memor, Hy4.1 flash confirmed), top 200 (No.69 linked), primary+backup MP3 200 with SHA-256 matching local and full decode of the public primary copy passed, past issue 2026-12-24 page 200 retained, index.json latest=2026-12-25 with 69 issues"
   },
   "research_cutoff": "2026-12-25T04:12:00+09:00",
   "research_cutoff_utc": "2026-12-24T19:12:00Z",
