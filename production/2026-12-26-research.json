@@ -1,0 +1,113 @@
+{
+ "issue_date": "2026-12-26",
+ "issue_number": 70,
+ "scheduled_target_cutoff": "2026-12-26T08:00:00+09:00",
+ "research_cutoff": "2026-12-26T04:13:00+09:00",
+ "research_cutoff_utc": "2026-12-25T19:13:00Z",
+ "previous_issue_id": "2026-12-25",
+ "previous_issue_cutoff": "2026-12-25T04:12:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "script_production": "OpenCode CLI (DeepSeek V4.1 Flash, --auto, claude-jobs) on AI-device, from confirmed materials prepared by the executing agent; checked in a separate fresh OpenCode session against the materials before synthesis (Kamo decision 2026-12-23, effective from the 2026-12-24 delivery).",
+ "selected": [
+  {
+   "vendor": "DeepSeek",
+   "date": "2026-12-25",
+   "item": "Search API now supports image search, per DeepSeek's official changelog entry dated 2026-12-25 (date only; no time of day is stated, so whether it falls before or after this window's start at 04:12 JST is not asserted). This is an API feature addition, NOT a new model. Powered by DeepSeek's in-house search engine: text_to_image searches images with text; image_to_image finds similar images from a query image, optionally with a text description and a region of the image to search. Results contain images and text. Pricing: image search is billed at the same rate as text search; no separate numeric price is stated in the entry.",
+   "sources": [
+    "https://api-docs.deepseek.com/updates",
+    "https://api-docs.deepseek.com/guides/search/"
+   ],
+   "date_only": true,
+   "note": "Read directly from the official changelog page this round; the entry is the newest on the page, above the 2026-12-14 entries."
+  },
+  {
+   "vendor": "LLM-jp (National Institute of Informatics)",
+   "date": "2026-12-22",
+   "item": "OLDER-DATE useful item, not covered before: llm-jp-4.2-8b-thinking, official HF repo created 2026-12-22T02:58:51Z; config.json, generation_config.json and README were updated on 2026-12-25 (in this window; the updates are configuration/documentation, not a new model release). 8B dense Transformer (8,590,200,832 total parameters per the official card), context 65,536 tokens, English and Japanese. Post-training: SFT, DPO, RL for specialized experts, and distillation. Chat template follows the OpenAI Harmony response format, but the official card states the tokenizer differs from the one assumed by the openai-harmony library, so direct tokenization with that library is not supported. Licence Apache-2.0. No API or pricing.",
+   "sources": [
+    "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking"
+   ],
+   "date_only": true,
+   "note": "Verified via the official HF API record (createdAt, commit history) and the official model card read directly this round."
+  },
+  {
+   "vendor": "LLM-jp (National Institute of Informatics)",
+   "date": "2026-12-24",
+   "item": "OLDER-DATE useful item, not covered before: LLM-jp-Live-v1, a Japanese full-duplex spoken-dialogue model (prototype, per the official card). HF repo created 2026-12-18T09:21:53Z; the main model upload commit is timestamped 2026-12-24T19:04:13Z (= 2026-12-25 04:04 JST, minutes before the previous issue's cutoff, and it was not covered in No.69); a DuplexChat link commit followed at 19:28:50Z, inside this window. It listens to the user's voice in 80 ms steps while generating its own text and speech in 80 ms steps: backchannels, stops speaking when interrupted, and resumes when the user falls silent, all in one model, with no externally supplied turn boundaries. Base LLM is llm-jp-4-8b-instruct (frozen), speech encoder Whisper large-v3 (frozen), speech codec Mimi (frozen); the trained parts shipped in this repo are about 960M parameters, about 1.9 GB BF16. The system voice is a fictional single speaker; no real person's recordings were used for it, per the official card. Licence Apache-2.0.",
+   "sources": [
+    "https://huggingface.co/llm-jp/llm-jp-live-v1"
+   ],
+   "date_only": false,
+   "note": "Verified via the official HF API record and the official model card (Japanese README) read directly this round."
+  },
+  {
+   "vendor": "Meta / CMU",
+   "date": "2026-12-10",
+   "item": "OLDER-DATE useful item, not covered before: Surround, camera-controllable 360-degree video generation from sparse views, from Meta Reality Labs and Carnegie Mellon University. Official HF repo facebook/surround created 2026-12-10T00:50:36Z, lastModified 2026-12-24T15:11:20Z; paper on arXiv (2612.22924, submitted December 18, 2026 per the official paper page). From one or more perspective images it generates 360-degree video along a chosen camera path: a point cloud reconstructed from the inputs is rendered into panoramas for camera control and rough geometry, and the input images are also given as context for appearance. Four checkpoints: bidirectional (40 steps) and distilled autoregressive (4 steps), each at 1920x960 and 2880x1440. The project page states the streaming autoregressive model reaches 6.8 FPS at 1920x960 on a single B200 GPU (authors' figure); the 1440p checkpoints need about 96 GB of GPU memory per the official GitHub README. Licence FAIR Noncommercial Research License; gated (manual approval). Generated videos can be reconstructed into 3D Gaussian Splatting scenes.",
+   "sources": [
+    "https://huggingface.co/facebook/surround",
+    "https://facebookresearch.github.io/surround/",
+    "https://github.com/facebookresearch/surround"
+   ],
+   "date_only": true,
+   "note": "Verified via the official HF API record, the official project page and the official GitHub README read directly this round. The HF card itself is gated; details are from Meta's official project page and GitHub repository."
+  },
+  {
+   "vendor": "Microsoft",
+   "date": "2026-12-11",
+   "item": "OLDER-DATE useful item, not covered before: MoGe-3 pretrained weights on Hugging Face. The official GitHub repository's news section dates the MoGe-3 release to 2026-08-18; the HF weight repositories microsoft/moge-3-vitl and microsoft/moge-3-vitg were created 2026-12-11 (02:47 and 02:53 UTC). MoGe estimates 3D geometry from a single image in one forward pass: metric point maps, metric depth maps, normal maps and camera FOV; generation 3 is presented as improving fine-detail geometry. The ViT-L weight file model.pt is 1,481,333,394 bytes. Weights licence CC BY-NC-SA 4.0; source code MIT (DINOv2 modules Apache-2.0). The official GitHub README states 60 ms per image for the ViT-L model at FP16 on an A100 or RTX 3090 (vendor figure).",
+   "sources": [
+    "https://huggingface.co/microsoft/moge-3-vitl",
+    "https://github.com/microsoft/MoGe"
+   ],
+   "date_only": true,
+   "note": "Verified via the official HF API records and the official GitHub README and HF weight cards read directly this round. The August release date and the December HF hosting date are kept separate."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "OpenAI",
+   "note": "No new item in window; official API changelog's newest entry remains Dec 21 (gpt-6.2-cyber); ChatGPT release notes' newest remains Dec 23 (sound generation, covered in No.69); no community announcement dated in the window."
+  },
+  {
+   "vendor": "Anthropic",
+   "note": "No new item in window; official Claude Platform release notes' newest entry remains Dec 22."
+  },
+  {
+   "vendor": "Google",
+   "note": "No new item in window; Gemini API changelog's newest remains Dec 18 (Gemini Helium GA, covered in No.68)."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No new item in window; official release notes' newest remains Dec 14 (rate-limit slow_down behaviour)."
+  },
+  {
+   "vendor": "DeepSeek (other)",
+   "note": "Model changelog's latest model entry remains 2026-12-14 (DeepSeek-V4.1-Flash-1214, covered in No.59); the Dec 25 item is the Search API feature selected above."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "No in-window entry; newest remains Voxtral 3.1 (Dec 21, covered in No.68)."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "No in-window entry; latest dated official item remains Parse 5.1 (Dec 16)."
+  },
+  {
+   "vendor": "Tencent",
+   "note": "In-window HF updates were README/configuration-only edits to the DSpine2 speculative-decoding draft repos (Qwen4-35B-A3B-DSpine2-b8, lastModified 2026-12-25T16:24:25Z; DeepSeek-V4.1-Flash-1214-DSpine2-b8, 15:54:43Z; repos created Dec 17-18). Commit titles confirm README updates and manifest deletions only; not a new model release, so not selected."
+  },
+  {
+   "vendor": "Hugging Face (general)",
+   "note": "Author-filtered HF API checks covered facebook, meta-llama, microsoft, nvidia, mistralai, deepseek-ai, CohereForAI/CohereLabs, google, xai-org, moonshotai, Qwen, tencent, llm-jp and other Japanese orgs (rinna, stabilityai, line-corporation, cyberagent, sbintuitions, pfnet). In-window lastModified items were only the Tencent DSpine2 README/config updates and llm-jp repo updates (4.2 config/README, 4.1 GGUF repos, llm-jp-live-v1 link commit), all recorded above."
+  },
+  {
+   "vendor": "NVIDIA / Microsoft / Meta (HF)",
+   "note": "No in-window first-party HF release: NVIDIA latest Halos-Safety-Reasoner modified 2026-12-24T00:16:42Z (before window), Microsoft latest Dec 14, facebook latest surround Dec 24 15:11 UTC (before window; selected as an older-date item)."
+  },
+  {
+   "vendor": "Japan (other)",
+   "note": "No other in-window model release was confirmed from the Japanese organisations checked via the HF API in this series' scope; the two LLM-jp items are selected above as older-date items."
+  }
+ ]
+}
