@@ -1,0 +1,112 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第70号。DeepSeekの検索APIの画像検索対応（12月25日付）、LLM-jpの4.2-8b-thinking（12月22日付）とLLM-jp-Live-v1、MetaとCMUのSurround（12月10日付）、MicrosoftのMoGe-3の重み（12月11日付）を紹介。">
+<title>AIモデル最新情報ラジオ 第70号｜12月26日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 070 · 2026.12.26</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 070</span><span>確認基準時 2026-12-26 04:13 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第70号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 4分2秒</span></div><audio controls preload="metadata" src="../audio/2026-12-26.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-26.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-26-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-26-script.md">台本</a> · <a href="../production/2026-12-26-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：2832d07a3d6b6299cd9a2b5c4abed08780870ef5a9793bf5a87ae385f0429ff7。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 70</p><h1>静かな窓と、<br><em>日本の声のモデル。</em></h1><p class="dek">DeepSeekの画像検索対応と、未紹介の4件を日付明記で紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月25日 04:12 JSTです。今回の窓内で確認できた新しいモデル発表はありません。新しい動きとして、DeepSeekの検索APIの画像検索対応（12月25日付）があり、あわせて発表日が古いものの本シリーズでまだ紹介していない4件を、日付を明記して取り上げます。</p>
+
+      <section class="story-section" id="deepseek-search">
+        <h2>DeepSeek：検索APIが画像検索に対応（2026年12月25日付）</h2>
+        <p>DeepSeekは、公式変更履歴（2026年12月25日付）で、検索APIが画像検索に対応したと発表しました。新しいモデルではなくAPIの機能追加です。テキストから画像を探す text_to_image と、画像から似た画像を探す image_to_image が使え、結果には画像とテキストが含まれます。料金はテキスト検索と同じレートとされ、別の数値価格は示されていません。日付のみの記載のため、窓の開始時刻より前か後かは断定していません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek — 変更履歴（公式）</a></li>
+            <li><a href="https://api-docs.deepseek.com/guides/search/" target="_blank" rel="noopener">DeepSeek — 検索ガイド（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="llmjp-42">
+        <h2>LLM-jp：llm-jp-4.2-8b-thinking（2026年12月22日付）</h2>
+        <p>国立情報学研究所のLLM-jpによる日英言語モデルです。80億パラメータの密なモデルで、文脈は最大65,536トークン。公式リポジトリは2026年12月22日に作成され、12月25日に設定とREADMEが更新されました。ライセンスはApache 2.0です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking" target="_blank" rel="noopener">LLM-jp — llm-jp-4.2-8b-thinking（公式、Hugging Face）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="llmjp-live">
+        <h2>LLM-jp：LLM-jp-Live-v1（重みのアップロードは2026年12月24日）</h2>
+        <p>日本語の同時双方向の音声対話モデルです。80ミリ秒ごとに聞きながら、同時にテキストと音声を80ミリ秒ごとに生成し、相づちや割り込みへの対応を1つのモデルで行います。試作段階で、このリポジトリの学習済み部分は約1.9GBです。ライセンスはApache 2.0です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/llm-jp/llm-jp-live-v1" target="_blank" rel="noopener">LLM-jp — LLM-jp-Live-v1（公式、Hugging Face）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="meta-surround">
+        <h2>Meta／CMU：Surround（2026年12月10日付）</h2>
+        <p>1枚以上の写真から、指定したカメラの動きに沿う360度動画を生成する研究モデルです。重みは4種類で、ライセンスは非商用研究のみのFAIR Noncommercial Research License、申請と承認が必要なゲート付き配布です。性能の数値は発表側の提示です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/facebook/surround" target="_blank" rel="noopener">Meta／CMU — Surround（公式、Hugging Face）</a></li>
+            <li><a href="https://facebookresearch.github.io/surround/" target="_blank" rel="noopener">Surround 公式プロジェクトページ</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="microsoft-moge3">
+        <h2>Microsoft：MoGe-3 の重み（2026年12月11日付）</h2>
+        <p>1枚の画像から実寸の点群マップ、深さマップ、法線マップ、カメラの視野を推定する単眼形状推定モデルです。モデル自体の公開は2026年8月18日と公式GitHubにあり、Hugging Faceの重みリポジトリは12月11日に作成されました。重みのライセンスはCC BY-NC-SA 4.0です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/microsoft/moge-3-vitl" target="_blank" rel="noopener">Microsoft — moge-3-vitl（公式、Hugging Face）</a></li>
+            <li><a href="https://github.com/microsoft/MoGe" target="_blank" rel="noopener">Microsoft — MoGe（公式GitHub）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>OpenAIのサウンド生成、Memor、Hy4.1 flashは第69号で、Gemini HeliumとVoxtral 3.1は第68号で紹介済みです。この号では新しい発表として繰り返していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>DeepSeekの公式変更履歴と検索ガイド、LLM-jpの公式モデルカードとHF API、Metaの公式プロジェクトページとGitHub、Microsoftの公式GitHubとHFの重みカード、OpenAIの公式API変更履歴、Anthropicの公式リリースノート、各社の公式ページ、主要ラボのHF API（著者別）を直接確認しました。</p>
+        <p>窓内の新しいモデル発表は確認できませんでした。TencentのDSpine2系とLLM-jpの各リポジトリの窓内更新は、READMEや設定ファイルの更新のみです。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek — 変更履歴</a></li>
+          <li><a href="https://api-docs.deepseek.com/guides/search/" target="_blank" rel="noopener">DeepSeek — 検索ガイド</a></li>
+          <li><a href="https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking" target="_blank" rel="noopener">LLM-jp — llm-jp-4.2-8b-thinking（Hugging Face）</a></li>
+          <li><a href="https://huggingface.co/llm-jp/llm-jp-live-v1" target="_blank" rel="noopener">LLM-jp — LLM-jp-Live-v1（Hugging Face）</a></li>
+          <li><a href="https://huggingface.co/facebook/surround" target="_blank" rel="noopener">Meta／CMU — Surround（Hugging Face）</a></li>
+          <li><a href="https://facebookresearch.github.io/surround/" target="_blank" rel="noopener">Surround 公式プロジェクトページ</a></li>
+          <li><a href="https://huggingface.co/microsoft/moge-3-vitl" target="_blank" rel="noopener">Microsoft — moge-3-vitl（Hugging Face）</a></li>
+          <li><a href="https://github.com/microsoft/MoGe" target="_blank" rel="noopener">Microsoft — MoGe（GitHub）</a></li>
+          <li><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Anthropic — Claude Platform リリースノート</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+        </ul><p><a href="../production/2026-12-26-research.md">全カバレッジ調査記録</a> · <a href="2026-12-26-script.md">第70号台本</a> · <a href="2026-12-26-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第70号の台本</h2><p><a href="2026-12-26-script.md">台本テキスト</a> · <a href="2026-12-26-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>みなさん、おはようございます。AIモデル最新情報ラジオ第70号、2026年12月26日分です。今日の調査の窓では、新しいモデルの発表は確認できませんでした。</p>
+<p><span class="script-speaker">なおと：</span>新しい動きは1つ。ディープシークの公式変更履歴に、12月25日付で検索APIの画像検索対応が載りました。日付のみで時刻はなく、新しいモデルではなく機能追加です。</p>
+<p><span class="script-speaker">あかり：</span>このあと、ディープシークの項目0に続けて、本シリーズでまだ紹介していない日付の古い情報を4件、日付を明記して紹介します。4件とも今日の発表ではありません。</p>
+<p><span class="script-speaker">なおと：</span>項目0は、12月25日付のディープシーク検索APIの画像検索です。自社開発の検索エンジンを使います。</p>
+<p><span class="script-speaker">あかり：</span>テキストから画像を探すテキストトゥーイメージと、画像を手がかりに似た画像を探すイメージトゥーイメージがあります。</p>
+<p><span class="script-speaker">なおと：</span>イメージトゥーイメージでは、テキストの説明や、画像の中で探したい領域も指定できます。結果には画像とテキストが含まれます。</p>
+<p><span class="script-speaker">あかり：</span>料金はテキスト検索と同じレートで、別途の数値価格は変更履歴に示されていません。</p>
+<p><span class="script-speaker">なおと：</span>項目1は、12月22日付の、国立情報学研究所のLLM-jpによる、エルエルエムジェーピー フォーポイントツー エイトビー シンキングです。</p>
+<p><span class="script-speaker">あかり：</span>80億パラメータの密なモデルで、文脈は最大6万5536トークン。日本語と英語に対応し、ライセンスはアパッチ2.0です。</p>
+<p><span class="script-speaker">なおと：</span>思考過程を出すシンキング版です。公式は、トークナイザが異なるため、オープンエーアイのハーモニーライブラリでの直接利用は非対応としています。</p>
+<p><span class="script-speaker">あかり：</span>項目2は、リポジトリが12月18日作成、重みが12月24日アップロードの、LLM-jpのエルエルエムジェーピー ライブ ブイワンです。</p>
+<p><span class="script-speaker">なおと：</span>日本語の同時双方向、フルデュプレックス音声対話モデルで、公式は試作段階としています。</p>
+<p><span class="script-speaker">あかり：</span>ユーザーの音声を80ミリ秒ごとに聞きながら、テキストと音声を80ミリ秒ごとに生成します。</p>
+<p><span class="script-speaker">なおと：</span>相づちや、割り込まれたら話すのを止めること、相手が黙ったら話し直すことを、1つのモデルで行います。発話の区切りを外部から与える必要はありません。</p>
+<p><span class="script-speaker">あかり：</span>土台はエルエルエムジェーピー フォー エイトビー インストラクト。音声エンコーダはウィスパー ラージ ブイスリー、音声コーデックはミミです。</p>
+<p><span class="script-speaker">なおと：</span>このリポジトリに含まれる学習した部分の重みは約9.6億パラメータ、約1.9ギガバイト。ライセンスはアパッチ2.0です。</p>
+<p><span class="script-speaker">あかり：</span>声は架空の1話者の声で、実在の人の録音は使っていないと公式が説明しています。</p>
+<p><span class="script-speaker">なおと：</span>項目3は、12月10日付のメタとカーネギーメロン大学の研究、サラウンドです。1枚以上の通常の写真から、指定したカメラの動きに沿った360度動画を生成します。</p>
+<p><span class="script-speaker">あかり：</span>重みは4種類。双方向型は40ステップ、自己回帰型は4ステップで、それぞれ1920かける960と2880かける1440の出力用です。</p>
+<p><span class="script-speaker">なおと：</span>ライセンスはフェアの非商用研究ライセンスで、非商用の研究のみ。ダウンロードには申請と承認が必要なゲート付き配布です。</p>
+<p><span class="script-speaker">あかり：</span>性能は発表側の数値です。公式ページでは、自己回帰型がB200 GPU 1枚で毎秒6.8フレーム、1440ピクセル版は約96ギガバイトのGPUメモリが必要とされます。</p>
+<p><span class="script-speaker">なおと：</span>項目4は、12月11日付でハギングフェイスに作成された、マイクロソフトのモージー スリーの重みです。1枚の画像から3次元形状、深さ、法線を推定します。</p>
+<p><span class="script-speaker">あかり：</span>重みのライセンスは、クリエイティブ・コモンズの表示、非商用、継承の4.0です。ブイアイティー エル版の重みファイルは約1.48ギガバイトです。</p>
+<p><span class="script-speaker">なおと：</span>公式ギットハブでは、発表側の値として、エー100またはアールティーエックス 3090で、エフピー16が1枚あたり60ミリ秒としています。</p>
+<p><span class="script-speaker">あかり：</span>この窓では、オープンエーアイ、アンソロピック、グーグル、ディープシーク、ミストラル、コヒア、エックスエーアイの公式ページで、新しいモデルの発表は確認できませんでした。</p>
+<p><span class="script-speaker">なおと：</span>主要ラボのハギングフェイスでも新しいモデルの発表はなく、テンセントなどの更新も説明文や設定だけでした。以上、AIモデル最新情報ラジオ第70号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>

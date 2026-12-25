@@ -1,0 +1,239 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-26-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-26-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-26.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-26.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "35c29db82857980dfb7dbb5ee2aa27531720807b7dcd4aba860bbb116a022673",
+    "backup_sha256": "35c29db82857980dfb7dbb5ee2aa27531720807b7dcd4aba860bbb116a022673",
+    "duration_seconds": 241.78,
+    "file_size_bytes": 2902221,
+    "generated_at_jst": "2026-12-26T04:17+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-26",
+  "issue_id": "2026-12-26",
+  "issue_number": 70,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-25T04:12:00+09:00",
+  "previous_issue_id": "2026-12-25",
+  "research_cutoff": "2026-12-26T04:13:00+09:00",
+  "research_cutoff_utc": "2026-12-25T19:13:00Z",
+  "research_file": "../production/2026-12-26-research.json",
+  "scheduled_target_cutoff": "2026-12-26T08:00:00+09:00",
+  "script_production": "OpenCode CLI (DeepSeek V4.1 Flash) from confirmed materials; separate-session collation check passed before synthesis",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 26,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "みなさん、おはようございます。AIモデル最新情報ラジオ第70号、2026年12月26日分です。今日の調査の窓では、新しいモデルの発表は確認できませんでした。",
+      "characters": 78
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "新しい動きは1つ。ディープシークの公式変更履歴に、12月25日付で検索APIの画像検索対応が載りました。日付のみで時刻はなく、新しいモデルではなく機能追加です。",
+      "characters": 80
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "このあと、ディープシークの項目0に続けて、本シリーズでまだ紹介していない日付の古い情報を4件、日付を明記して紹介します。4件とも今日の発表ではありません。",
+      "characters": 77
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "項目0は、12月25日付のディープシーク検索APIの画像検索です。自社開発の検索エンジンを使います。",
+      "characters": 50
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "テキストから画像を探すテキストトゥーイメージと、画像を手がかりに似た画像を探すイメージトゥーイメージがあります。",
+      "characters": 56
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "イメージトゥーイメージでは、テキストの説明や、画像の中で探したい領域も指定できます。結果には画像とテキストが含まれます。",
+      "characters": 60
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "料金はテキスト検索と同じレートで、別途の数値価格は変更履歴に示されていません。",
+      "characters": 39
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "項目1は、12月22日付の、国立情報学研究所のLLM-jpによる、エルエルエムジェーピー フォーポイントツー エイトビー シンキングです。",
+      "characters": 69
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "80億パラメータの密なモデルで、文脈は最大6万5536トークン。日本語と英語に対応し、ライセンスはアパッチ2.0です。",
+      "characters": 59
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "思考過程を出すシンキング版です。公式は、トークナイザが異なるため、オープンエーアイのハーモニーライブラリでの直接利用は非対応としています。",
+      "characters": 69
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "項目2は、リポジトリが12月18日作成、重みが12月24日アップロードの、LLM-jpのエルエルエムジェーピー ライブ ブイワンです。",
+      "characters": 67
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "日本語の同時双方向、フルデュプレックス音声対話モデルで、公式は試作段階としています。",
+      "characters": 42
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ユーザーの音声を80ミリ秒ごとに聞きながら、テキストと音声を80ミリ秒ごとに生成します。",
+      "characters": 44
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "相づちや、割り込まれたら話すのを止めること、相手が黙ったら話し直すことを、1つのモデルで行います。発話の区切りを外部から与える必要はありません。",
+      "characters": 72
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "土台はエルエルエムジェーピー フォー エイトビー インストラクト。音声エンコーダはウィスパー ラージ ブイスリー、音声コーデックはミミです。",
+      "characters": 70
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "このリポジトリに含まれる学習した部分の重みは約9.6億パラメータ、約1.9ギガバイト。ライセンスはアパッチ2.0です。",
+      "characters": 59
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "声は架空の1話者の声で、実在の人の録音は使っていないと公式が説明しています。",
+      "characters": 38
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "項目3は、12月10日付のメタとカーネギーメロン大学の研究、サラウンドです。1枚以上の通常の写真から、指定したカメラの動きに沿った360度動画を生成します。",
+      "characters": 78
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みは4種類。双方向型は40ステップ、自己回帰型は4ステップで、それぞれ1920かける960と2880かける1440の出力用です。",
+      "characters": 65
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "ライセンスはフェアの非商用研究ライセンスで、非商用の研究のみ。ダウンロードには申請と承認が必要なゲート付き配布です。",
+      "characters": 58
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "性能は発表側の数値です。公式ページでは、自己回帰型がB200 GPU 1枚で毎秒6.8フレーム、1440ピクセル版は約96ギガバイトのGPUメモリが必要とされます。",
+      "characters": 82
+    },
+    {
+      "order": 22,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "項目4は、12月11日付でハギングフェイスに作成された、マイクロソフトのモージー スリーの重みです。1枚の画像から3次元形状、深さ、法線を推定します。",
+      "characters": 75
+    },
+    {
+      "order": 23,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みのライセンスは、クリエイティブ・コモンズの表示、非商用、継承の4.0です。ブイアイティー エル版の重みファイルは約1.48ギガバイトです。",
+      "characters": 71
+    },
+    {
+      "order": 24,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "公式ギットハブでは、発表側の値として、エー100またはアールティーエックス 3090で、エフピー16が1枚あたり60ミリ秒としています。",
+      "characters": 68
+    },
+    {
+      "order": 25,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "この窓では、オープンエーアイ、アンソロピック、グーグル、ディープシーク、ミストラル、コヒア、エックスエーアイの公式ページで、新しいモデルの発表は確認できませんでした。",
+      "characters": 83
+    },
+    {
+      "order": 26,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "主要ラボのハギングフェイスでも新しいモデルの発表はなく、テンセントなどの更新も説明文や設定だけでした。以上、AIモデル最新情報ラジオ第70号でした。",
+      "characters": 74
+    }
+  ]
+}
