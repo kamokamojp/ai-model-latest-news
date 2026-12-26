@@ -1,0 +1,218 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-27-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-27-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-27.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-27.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "a8ec7ef53c9ed68958436bcec45d7786682fa7352ea2a22ac662d0246d10cd7f",
+    "backup_sha256": "a8ec7ef53c9ed68958436bcec45d7786682fa7352ea2a22ac662d0246d10cd7f",
+    "duration_seconds": 179.84,
+    "file_size_bytes": 2158893,
+    "generated_at_jst": "2026-12-27T04:16+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-27",
+  "issue_id": "2026-12-27",
+  "issue_number": 71,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-26T04:13:00+09:00",
+  "previous_issue_id": "2026-12-26",
+  "research_cutoff": "2026-12-27T04:12:00+09:00",
+  "research_cutoff_utc": "2026-12-26T19:12:00Z",
+  "research_file": "../production/2026-12-27-research.json",
+  "scheduled_target_cutoff": "2026-12-27T08:00:00+09:00",
+  "script_production": "OpenCode CLI (DeepSeek V4.1 Flash) from confirmed materials; separate-session collation check passed before synthesis",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 23,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "みなさん、おはようございます。AIモデル最新情報ラジオ、第71号です。",
+      "characters": 35
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "今回は、前号の基準時から12月27日午前4時6分までの窓で確認できた発表をお伝えします。",
+      "characters": 44
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "この窓で確認できた新しい公式発表は2件で、どちらも12月26日、日本時間の発表です。",
+      "characters": 42
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "きょう12月27日の発表ではなく、いずれも12月26日の発表です。まず大手各社ですが。",
+      "characters": 43
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral、Cohereの公式ページでは、新しいモデル発表は確認できませんでした。",
+      "characters": 80
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "では1件目です。Ant GroupのinclusionAIによるリン・スリー・ポイント・スリー・フラッシュです。",
+      "characters": 56
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "公式発表は12月26日16時、日本時間。Business Wireを通じて、オープンソース化が発表されました。",
+      "characters": 55
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "重みはそれより前にHugging Faceで公開されていました。公式発表が12月26日で、重みは先行公開です。",
+      "characters": 55
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ネイティブ・マルチモーダルのMoEモデルで、総パラメータ5600億、活性化が250億です。",
+      "characters": 45
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "テキスト、画像、動画に対応し、文脈は最大100万トークン。ライセンスはMITです。",
+      "characters": 41
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "Hugging FaceとModelScopeで公開されていて、SGLangとvLLMのクイックスタートも用意されています。",
+      "characters": 62
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Artificial Analysis Intelligence Indexは41点。前世代の30点から11点の向上で、これは発表側の数字です。",
+      "characters": 72
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "同じモデル規模で最大2.75倍のスループット。これも発表側の値です。",
+      "characters": 34
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "API価格は入力100万トークンあたり2.2人民元、出力も100万トークンあたり8.8人民元。キャッシュ済み入力は0.22人民元です。",
+      "characters": 67
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "続いて2件目です。OpenMOSS-Teamのイーティーエー・アールエル・27ビーは、12月26日14時50分、日本時間にHugging Faceで公開されました。",
+      "characters": 82
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "270億パラメータのマルチモーダルな身体性エージェントで、Qwen3.8-27Bを、検証可能な報酬による強化学習でファインチューニングしたものです。",
+      "characters": 74
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "文脈は262,144トークン、ライセンスはApache 2.0です。推論高速化用のドラフトモデルも、12月26日に公開されています。",
+      "characters": 66
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "評価は開発チームの自己申告で、すべてシミュレーション上の結果です。Full-Benchでは79.27パーセント。",
+      "characters": 56
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "未見のVLABenchの5トラックでは76.00パーセントで、土台モデルの23.89パーセントを上回りました。",
+      "characters": 55
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "ただし、実ロボットでの結果はないと、モデルカード自身に明記されています。",
+      "characters": 36
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "締めです。大手各社の公式項目は12月14日から23日付のままで、DeepSeekの12月25日付は第70号で紹介済みです。",
+      "characters": 61
+    },
+    {
+      "order": 22,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Cohereの12月23日付は企業統合の会社ニュースで、モデル発表ではありません。RedHatAIの圧縮派生版も、今回は扱いません。",
+      "characters": 66
+    },
+    {
+      "order": 23,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "新しい公式発表2件は、どちらも12月26日のものでした。きょう12月27日の発表ではありません。またお会いしましょう。",
+      "characters": 59
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第71号。Ant GroupのLing-3.3-flash（12月26日公式発表、560B MoE、MIT）と、OpenMOSS-TeamのETA-RL-27B（12月26日公開、身体性エージェント、Apache 2.0）を紹介。">
+<title>AIモデル最新情報ラジオ 第71号｜12月27日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 071 · 2026.12.27</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 071</span><span>確認基準時 2026-12-27 04:12 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第71号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 3分0秒</span></div><audio controls preload="metadata" src="../audio/2026-12-27.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-27.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-27-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-27-script.md">台本</a> · <a href="../production/2026-12-27-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：015787048b249c2850d98752e4cdc3d78d7032f360a8d66e23753ac3efc2b9a7。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 71</p><h1>大きなオープンと、<br><em>身体を持つエージェント。</em></h1><p class="dek">Ant GroupのLing-3.3-flashとOpenMOSSのETA-RL-27B、12月26日の2件を紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月26日 04:13 JSTです。今回の窓内で確認できた新しい公式発表は2件で、どちらも2026年12月26日（日本時間）の発表です。大手各社の公式ページでは、この窓の新しいモデル発表は確認できませんでした。</p>
+
+      <section class="story-section" id="ling-33-flash">
+        <h2>Ant Group：Ling-3.3-flash（公式発表は2026年12月26日16時・日本時間）</h2>
+        <p>Ant GroupのinclusionAIによる、ネイティブ・マルチモーダルのMoEモデルです。総パラメータ5,600億、活性化パラメータ250億で、テキスト・画像・動画に対応し、文脈は最大100万トークン。ライセンスはMITです。公式発表はBusiness Wireで12月26日16時（日本時間）に行われ、重みはHugging Faceに先行して公開されていました。性能の数値は発表側の提示です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale" target="_blank" rel="noopener">Ant Group — 公式発表（Business Wire）</a></li>
+            <li><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener">inclusionAI — Ling-3.3-flash（公式、Hugging Face）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="eta-rl-27b">
+        <h2>OpenMOSS-Team：ETA-RL-27B（2026年12月26日14時50分・日本時間）</h2>
+        <p>270億パラメータのマルチモーダルな身体性エージェントモデルです。Qwen3.8-27Bを検証可能な報酬による強化学習で調整し、文脈は262,144トークン、ライセンスはApache 2.0です。評価は開発チームの自己申告でシミュレーション上の結果のみで、実ロボットの結果はないとモデルカードに明記されています。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/OpenMOSS-Team/ETA-RL-27B" target="_blank" rel="noopener">OpenMOSS-Team — ETA-RL-27B（公式、Hugging Face）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>DeepSeekの検索APIの画像検索対応は第70号で紹介済みです。この号では新しい発表として繰り返していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Ant Groupの公式発表（Business Wire）と公式モデルカード、OpenMOSS-Teamの公式モデルカード、OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral、Cohereの公式ページを直接確認しました。</p>
+        <p>この窓では、上記各社の公式ページに新しいモデル発表は確認できませんでした。各社の最新の公式項目は12月14日から12月23日付のままです。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。発表時刻は公式発表に記載されたUTCを日本時間に換算したもので、日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale" target="_blank" rel="noopener">Ant Group — 公式発表（Business Wire）</a></li>
+          <li><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener">inclusionAI — Ling-3.3-flash（Hugging Face）</a></li>
+          <li><a href="https://huggingface.co/OpenMOSS-Team/ETA-RL-27B" target="_blank" rel="noopener">OpenMOSS-Team — ETA-RL-27B（Hugging Face）</a></li>
+          <li><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Anthropic — Claude Platform リリースノート</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+        </ul><p><a href="../production/2026-12-27-research.md">全カバレッジ調査記録</a> · <a href="2026-12-27-script.md">第71号台本</a> · <a href="2026-12-27-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第71号の台本</h2><p><a href="2026-12-27-script.md">台本テキスト</a> · <a href="2026-12-27-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>みなさん、おはようございます。AIモデル最新情報ラジオ、第71号です。</p>
+<p><span class="script-speaker">なおと：</span>今回は、前号の基準時から12月27日午前4時6分までの窓で確認できた発表をお伝えします。</p>
+<p><span class="script-speaker">あかり：</span>この窓で確認できた新しい公式発表は2件で、どちらも12月26日、日本時間の発表です。</p>
+<p><span class="script-speaker">なおと：</span>きょう12月27日の発表ではなく、いずれも12月26日の発表です。まず大手各社ですが。</p>
+<p><span class="script-speaker">あかり：</span>OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral、Cohereの公式ページでは、新しいモデル発表は確認できませんでした。</p>
+<p><span class="script-speaker">なおと：</span>では1件目です。Ant GroupのinclusionAIによるリン・スリー・ポイント・スリー・フラッシュです。</p>
+<p><span class="script-speaker">あかり：</span>公式発表は12月26日16時、日本時間。Business Wireを通じて、オープンソース化が発表されました。</p>
+<p><span class="script-speaker">なおと：</span>重みはそれより前にHugging Faceで公開されていました。公式発表が12月26日で、重みは先行公開です。</p>
+<p><span class="script-speaker">あかり：</span>ネイティブ・マルチモーダルのMoEモデルで、総パラメータ5600億、活性化が250億です。</p>
+<p><span class="script-speaker">なおと：</span>テキスト、画像、動画に対応し、文脈は最大100万トークン。ライセンスはMITです。</p>
+<p><span class="script-speaker">あかり：</span>Hugging FaceとModelScopeで公開されていて、SGLangとvLLMのクイックスタートも用意されています。</p>
+<p><span class="script-speaker">なおと：</span>Artificial Analysis Intelligence Indexは41点。前世代の30点から11点の向上で、これは発表側の数字です。</p>
+<p><span class="script-speaker">あかり：</span>同じモデル規模で最大2.75倍のスループット。これも発表側の値です。</p>
+<p><span class="script-speaker">なおと：</span>API価格は入力100万トークンあたり2.2人民元、出力も100万トークンあたり8.8人民元。キャッシュ済み入力は0.22人民元です。</p>
+<p><span class="script-speaker">あかり：</span>続いて2件目です。OpenMOSS-Teamのイーティーエー・アールエル・27ビーは、12月26日14時50分、日本時間にHugging Faceで公開されました。</p>
+<p><span class="script-speaker">なおと：</span>270億パラメータのマルチモーダルな身体性エージェントで、Qwen3.8-27Bを、検証可能な報酬による強化学習でファインチューニングしたものです。</p>
+<p><span class="script-speaker">あかり：</span>文脈は262,144トークン、ライセンスはApache 2.0です。推論高速化用のドラフトモデルも、12月26日に公開されています。</p>
+<p><span class="script-speaker">なおと：</span>評価は開発チームの自己申告で、すべてシミュレーション上の結果です。Full-Benchでは79.27パーセント。</p>
+<p><span class="script-speaker">あかり：</span>未見のVLABenchの5トラックでは76.00パーセントで、土台モデルの23.89パーセントを上回りました。</p>
+<p><span class="script-speaker">なおと：</span>ただし、実ロボットでの結果はないと、モデルカード自身に明記されています。</p>
+<p><span class="script-speaker">あかり：</span>締めです。大手各社の公式項目は12月14日から23日付のままで、DeepSeekの12月25日付は第70号で紹介済みです。</p>
+<p><span class="script-speaker">なおと：</span>Cohereの12月23日付は企業統合の会社ニュースで、モデル発表ではありません。RedHatAIの圧縮派生版も、今回は扱いません。</p>
+<p><span class="script-speaker">あかり：</span>新しい公式発表2件は、どちらも12月26日のものでした。きょう12月27日の発表ではありません。またお会いしましょう。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
