@@ -1,0 +1,72 @@
+{
+ "issue_date": "2026-12-27",
+ "issue_number": 71,
+ "scheduled_target_cutoff": "2026-12-27T08:00:00+09:00",
+ "research_cutoff": "2026-12-27T04:12:00+09:00",
+ "research_cutoff_utc": "2026-12-26T19:12:00Z",
+ "previous_issue_id": "2026-12-26",
+ "previous_issue_cutoff": "2026-12-26T04:13:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "script_production": "OpenCode CLI (DeepSeek V4.1 Flash, --auto, claude-jobs) on AI-device, from confirmed materials prepared by the executing agent; checked in a separate fresh OpenCode session against the materials before synthesis (Kamo decision 2026-12-23, effective from the 2026-12-24 delivery).",
+ "selected": [
+  {
+   "vendor": "Ant Group (inclusionAI)",
+   "date": "2026-12-26",
+   "item": "Ling-3.3-flash open-sourced. Official announcement via Business Wire timestamped 2026-12-26T07:00:00Z (= 2026-12-26 16:00 JST, inside this window). The HF weights were published earlier (HF repo created 2026-12-24 UTC per secondary records; the HF card itself shows no creation date), so the announcement date and the weights date are kept separate. Native multimodal MoE: 560B total / 25B active parameters, text/image/video, 1M-token context, MIT licence. Artificial Analysis Intelligence Index v5.1.1 = 41, up 11 from Ling-3.2-flash's 30 (announcer's figures). Up to 2.75x throughput at the same model scale (announcer's figure). API pricing: RMB 2.2 per 1M input tokens, RMB 8.8 per 1M output tokens, cached input RMB 0.22 per 1M. Published on Hugging Face and ModelScope with SGLang/vLLM quickstarts.",
+   "sources": [
+    "https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale",
+    "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+   ],
+   "date_only": false,
+   "note": "Business Wire announcement read directly; HF model card read directly this round. Benchmark figures are the announcer's own and the card discloses task edits on some agent benchmarks."
+  },
+  {
+   "vendor": "OpenMOSS-Team",
+   "date": "2026-12-26",
+   "item": "ETA-RL-27B published on Hugging Face at 2026-12-26 05:50 UTC (= 14:50 JST, inside this window); companion draft model ETA-RL-27B-DSpine at 05:20 UTC the same day. 27B multimodal embodied agent fine-tuned from Qwen3.8-27B with end-to-end verifiable reinforcement learning (RLVR); the shipped checkpoint is RL Step 436, unquantized BF16. Context 262,144 tokens. Licence Apache 2.0. Team-reported simulation results only: Full-Bench (438 tasks / 2,190 episodes) 79.27% (1,736/2,190); unseen VLABench 5-track 76.00% (190/250) versus base model 23.89%. The card itself states there are no real-robot results.",
+   "sources": [
+    "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
+   ],
+   "date_only": false,
+   "note": "HF model card read directly this round; publication time from HF repository metadata records cross-checked against the repo last-modified time."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "OpenAI",
+   "note": "No new item in window; official release notes' newest entry remains Dec 22."
+  },
+  {
+   "vendor": "Anthropic",
+   "note": "No new item in window; newest model item remains Dec 21 (Claude Opus 5.6 / Sonnet 5.6, covered earlier)."
+  },
+  {
+   "vendor": "Google",
+   "note": "No new item in window; official blog's newest remains Dec 22."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No new item in window; official release notes' newest remains Dec 14."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new item in window; official changelog's newest remains the Dec 25 Search API image search entry, covered in No.70."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "No in-window entry; newest remains Dec 21."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "No in-window model entry; latest blog item is Dec 23 company news (business combination), not a model release."
+  },
+  {
+   "vendor": "RedHatAI",
+   "note": "Qwen4-35B-A3B-MoNe20 (card dated 2026-12-25, HF published 2026-12-26T04:30Z) is a MoNE-compressed derivative of an already-covered base model, not a new model release; not selected."
+  },
+  {
+   "vendor": "Hugging Face (general)",
+   "note": "No other in-window first-party open-model release was confirmed for Qwen, Meta, Microsoft, Tencent, Moonshot, Z.ai, NVIDIA, Sakana or SB Intuitions in this round's checks (recorded as not found, not as non-existent)."
+  }
+ ]
+}
