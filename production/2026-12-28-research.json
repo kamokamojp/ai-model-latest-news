@@ -1,0 +1,73 @@
+{
+ "issue_date": "2026-12-28",
+ "issue_number": 72,
+ "scheduled_target_cutoff": "2026-12-28T08:00:00+09:00",
+ "research_cutoff": "2026-12-28T05:13:00+09:00",
+ "research_cutoff_utc": "2026-12-27T20:13:00Z",
+ "previous_issue_id": "2026-12-27",
+ "previous_issue_cutoff": "2026-12-27T04:12:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "script_production": "OpenCode CLI (DeepSeek V4.1 Flash, --auto, claude-jobs) on AI-device, from confirmed materials prepared by the executing agent; checked in a separate fresh OpenCode session against the materials before synthesis (Kamo decision 2026-12-23, effective from the 2026-12-24 delivery).",
+ "selected": [
+  {
+   "vendor": "Microsoft",
+   "date": "2026-12-27",
+   "item": "MoGe-4D weights published on Hugging Face at 2026-12-27T14:40:58Z (= 2026-12-27 23:40 JST, inside this window). One DINOv2-initialised version, about 1.27B parameters, weights about 2.5 GB, licence CC BY-NC 4.0 (no commercial use). Feed-forward model that reconstructs and tracks dense 4D scenes from in-the-wild video or image sets: metric 3D shape, camera parameters and dense point trajectories over time, via paired allocentric-egocentric point-map queries and a context-query dual encoder (context encoder 1B+ params, query encoder about 80M). Code and the RigIDTrack dataset are still listed on the official project page as coming soon, preparing under compliance review, with no date; the model card gives no installation steps or hardware requirements. Paper combined result (authors' figure): 77.22 on a world-space 3D tracking measure across six synthetic and real-world benchmarks; authors note object boundaries and very thin structures remain difficult.",
+   "sources": [
+    "https://huggingface.co/microsoft/MoGe-4D",
+    "https://microsoft.github.io/MoGe-4D/",
+    "https://www.microsoft.com/en-us/research/publication/moge-4d-efficient-flexible-and-unified-dense-4d-reconstruction-and-tracking/"
+   ],
+   "date_only": false,
+   "note": "Official project page and Microsoft Research publication read directly this round; HF posting time cross-checked against the AI Release Log record of the HF page (the HF API returned 401 for this repo in this round, so card-only details are taken from detailed secondary reports consistent with the project page, and are limited accordingly)."
+  },
+  {
+   "vendor": "Google DeepMind",
+   "date": "2026-12-27",
+   "item": "Dedicated cryptanalysis safeguards for Gemini announced on the official DeepMind blog, published 2026-12-27T14:50:31Z (= 2026-12-27 23:50 JST, inside this window). Safeguards rolling out on the latest Gemini models (presently Carbon and Neon) to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions, or reduce complexity-class gaps in ways that impact cryptography. The Generative AI Prohibited Use Policy is being updated to make the prohibition explicit. Background: AI/quantum cryptanalysis progress and the December 2 NSA/CISA/ONCD advisory urging accelerated migration to post-quantum encryption. Defensive uses remain supported (migrating code to post-quantum cryptography, securing software with cryptographic libraries, security reviews, defensive operations) and textbook/educational study of cryptography and cryptanalysis continues; DeepMind acknowledges AI guardrails for dual-use cryptanalysis can occasionally cause unnecessary refusals and says it is refining them.",
+   "sources": [
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+   ],
+   "date_only": false,
+   "note": "Official DeepMind blog read directly this round, including its stated publication timestamp."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "OpenAI",
+   "note": "No new item in window; official release notes' newest entry remains Dec 22."
+  },
+  {
+   "vendor": "Anthropic",
+   "note": "No new item in window; newest model item remains Dec 21 (Claude Opus 5.6 / Sonnet 5.6, covered earlier)."
+  },
+  {
+   "vendor": "Google",
+   "note": "No new model release in window; the in-window Google item is the DeepMind cryptanalysis-safeguards announcement, selected as item 2 (a safeguards/policy announcement, not a model release)."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No new item in window; official release notes' newest remains Dec 14."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new item in window; official changelog's newest remains the Dec 25 Search API image search entry, covered in No.70."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "No in-window entry; newest remains Dec 21."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "No in-window model entry; latest blog item is Dec 23 company news (business combination), not a model release."
+  },
+  {
+   "vendor": "inclusionAI (Ant Group)",
+   "note": "Uni-Merge-Qwen4-35B-A3B-General-10in1 (HF 2026-12-27T01:40Z) is a merged derivative of an existing model, not a new model release; not selected."
+  },
+  {
+   "vendor": "Hugging Face (general)",
+   "note": "No other in-window first-party open-model release was confirmed for Qwen, Meta, Tencent, Moonshot, Z.ai, NVIDIA, Sakana or SB Intuitions in this round's checks (recorded as not found, not as non-existent). The Dec 23 Fermion Neutrino-2 and Dec 22 NVIDIA Dory2.0 releases predate this window."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第72号。MicrosoftのMoGe-4D（12月27日重み公開、約1.27B、CC BY-NC 4.0）と、Google DeepMindのGemini向け暗号解析セーフガード（12月27日発表）を紹介。">
+<title>AIモデル最新情報ラジオ 第72号｜12月28日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 072 · 2026.12.28</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 072</span><span>確認基準時 2026-12-28 05:13 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第72号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 2分44秒</span></div><audio controls preload="metadata" src="../audio/2026-12-28.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-28.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-28-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-28-script.md">台本</a> · <a href="../production/2026-12-28-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：a8babb0db2fe5c3bb6f32c832c76bcd03fa4867f523ad59ac684b5670b0a07cb。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 72</p><h1>動画から動く3次元を、<br><em>暗号を守るガードを。</em></h1><p class="dek">MicrosoftのMoGe-4DとGoogle DeepMindの暗号解析セーフガード、12月27日の2件を紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月27日 04:12 JSTです。今回の窓内で確認できた新しい公式発表は2件で、どちらも2026年12月27日（日本時間）の発表です。大手各社の公式ページでは、この窓の新しいモデル発表は確認できませんでした。</p>
+
+      <section class="story-section" id="moge-4d">
+        <h2>Microsoft：MoGe-4D（2026年12月27日23時40分・日本時間に重み公開）</h2>
+        <p>通常の動画や画像の集まりから、動く3次元シーンを復元し追跡するフィードフォワードモデルです。公開はDINOv2初期化の1版のみで約12.7億パラメータ、重み約2.5GB、ライセンスはCC BY-NC 4.0で商用利用はできません。実寸スケールの3次元形状、カメラのパラメータ、点の密な軌跡を推定します。コードとRigIDTrackデータは準備中（コンプライアンス審査中）で、時期は示されていません。性能の数値は発表側の提示です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/microsoft/MoGe-4D" target="_blank" rel="noopener">Microsoft — MoGe-4D（公式、Hugging Face）</a></li>
+            <li><a href="https://microsoft.github.io/MoGe-4D/" target="_blank" rel="noopener">Microsoft — MoGe-4D プロジェクトページ（公式）</a></li>
+            <li><a href="https://www.microsoft.com/en-us/research/publication/moge-4d-efficient-flexible-and-unified-dense-4d-reconstruction-and-tracking/" target="_blank" rel="noopener">Microsoft Research — MoGe-4D（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="gemini-cryptanalysis-safeguards">
+        <h2>Google DeepMind：Gemini向け暗号解析セーフガード（2026年12月27日23時50分・日本時間）</h2>
+        <p>広く使われる暗号方式を破る目的でのGemini利用を防ぐ専用セーフガードの展開開始です。対象は最新のGeminiモデルで、現時点ではCarbonとNeon。禁止利用ポリシーも更新し、禁止を明確にします。防御側の利用（ポスト量子暗号への移行やセキュリティレビュー）と教科書的な学習支援は維持され、不要な拒否が起こりうることはDeepMind自身が認めています。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener">Google DeepMind — Dedicated cryptanalysis safeguards for Gemini（公式ブログ）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>Ant GroupのLing-3.3-flashとOpenMOSS-TeamのETA-RL-27Bは第71号で紹介済みです。この号では新しい発表として繰り返していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Microsoftの公式プロジェクトページとMicrosoft Researchの公式出版ページ、Google DeepMindの公式ブログ、OpenAI、Anthropic、xAI、DeepSeek、Mistral、Cohereの公式ページを直接確認しました。MoGe-4DのHF公開時刻はHFページの記録の突き合わせによります。</p>
+        <p>この窓では、上記各社の公式ページに新しいモデル発表は確認できませんでした。各社の最新の公式項目は12月14日から12月25日付のままです。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。発表時刻は公式発表に記載されたUTCを日本時間に換算したもので、日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://huggingface.co/microsoft/MoGe-4D" target="_blank" rel="noopener">Microsoft — MoGe-4D（Hugging Face）</a></li>
+          <li><a href="https://microsoft.github.io/MoGe-4D/" target="_blank" rel="noopener">Microsoft — MoGe-4D プロジェクトページ</a></li>
+          <li><a href="https://www.microsoft.com/en-us/research/publication/moge-4d-efficient-flexible-and-unified-dense-4d-reconstruction-and-tracking/" target="_blank" rel="noopener">Microsoft Research — MoGe-4D</a></li>
+          <li><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener">Google DeepMind — Dedicated cryptanalysis safeguards for Gemini</a></li>
+          <li><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Anthropic — Claude Platform リリースノート</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+        </ul><p><a href="../production/2026-12-28-research.md">全カバレッジ調査記録</a> · <a href="2026-12-28-script.md">第72号台本</a> · <a href="2026-12-28-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第72号の台本</h2><p><a href="2026-12-28-script.md">台本テキスト</a> · <a href="2026-12-28-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>おはようございます。エーアイモデル最新情報ラジオ、第72号の時間です。</p>
+<p><span class="script-speaker">なおと：</span>おはようございます。前号からの調査期間で確認できた新しい公式発表は、2件です。</p>
+<p><span class="script-speaker">あかり：</span>2件とも、12月27日、日本時間の発表です。きょう12月28日の発表ではありません。</p>
+<p><span class="script-speaker">なおと：</span>オープンエーアイ、アンソロピック、エックスエーアイ、ディープシーク、ミストラル、コヒアの公式ページでは、新しいモデル発表は確認できませんでした。</p>
+<p><span class="script-speaker">あかり：</span>1件目はマイクロソフトです。12月27日23時40分、日本時間に、ハギングフェイスでモージ・フォーディーの重みが公開されました。</p>
+<p><span class="script-speaker">なおと：</span>動画や画像の集まりから、動く3次元シーンを復元し、追跡するモデルです。</p>
+<p><span class="script-speaker">あかり：</span>公開されたのは、エンコーダをディノブイツーで初期化した1つの版だけで、約12.7億パラメータです。</p>
+<p><span class="script-speaker">なおと：</span>重みは約2.5ギガバイト。ライセンスはシーシー・バイ・エヌシー・フォーポイントゼロで、商用利用はできません。</p>
+<p><span class="script-speaker">あかり：</span>通常の動画から、実寸スケールの3次元形状、カメラのパラメータ、時間とともに動く点の密な軌跡を推定します。</p>
+<p><span class="script-speaker">なおと：</span>コードと、学習データ基盤リギッドトラックのデータは、準備中でコンプライアンス審査中です。公開時期は示されていません。</p>
+<p><span class="script-speaker">あかり：</span>モデルカードには、導入手順や必要なハードウェアの記載はありません。</p>
+<p><span class="script-speaker">なおと：</span>論文の総合結果は発表側の値として、6つのベンチマークを合わせた世界空間3次元追跡の指標が77.22です。</p>
+<p><span class="script-speaker">あかり：</span>一方、著者らは、物体の境界や細い構造が苦手な点だと挙げています。</p>
+<p><span class="script-speaker">なおと：</span>2件目はグーグル・ディープマインドです。12月27日23時50分、日本時間に公式ブログで発表されました。</p>
+<p><span class="script-speaker">あかり：</span>広く使われる暗号方式を破る目的でジェミニを使うのを防ぐ、専用のセーフガードの展開を開始しました。</p>
+<p><span class="script-speaker">なおと：</span>対象は最新のジェミニモデルで、現時点ではジェミニ・カーボンとジェミニ・ネオンです。</p>
+<p><span class="script-speaker">あかり：</span>あわせて、禁止利用ポリシーを更新し、暗号の安全性を下げる利用が禁止であることを、より明確にします。</p>
+<p><span class="script-speaker">なおと：</span>背景には、エーアイや量子コンピュータを使う暗号解析の進展で、暗号方式の安全性への見方が変わりつつあることがあります。</p>
+<p><span class="script-speaker">あかり：</span>12月2日には、アメリカのエヌエスエー、シーサ、国家サイバー長官室が、ポスト量子暗号への移行の加速を求める勧告を出しています。</p>
+<p><span class="script-speaker">なおと：</span>一方で、ポスト量子暗号への移行作業や、暗号ライブラリでのソフトウェア保護、セキュリティレビューなど、防御側の利用は引き続き可能です。</p>
+<p><span class="script-speaker">あかり：</span>教科書的な暗号や暗号解析の学習支援も、継続するとしています。</p>
+<p><span class="script-speaker">なおと：</span>ディープマインド自身、防御側の作業で誤った拒否が起こりうることを認め、誤判定を減らす改善を続けるとしています。</p>
+<p><span class="script-speaker">あかり：</span>なお、12月27日にハギングフェイスで公開された別のモデルは、既存モデルのマージ派生版のため、今回は取り上げていません。</p>
+<p><span class="script-speaker">なおと：</span>以上で、第72号を終わります。ご清聴ありがとうございました。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
