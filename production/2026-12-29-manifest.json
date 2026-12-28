@@ -34,7 +34,8 @@
     "research_scope": "bounded official pages; no global absence claim",
     "same_day_index_check": "passed; no existing 2026-12-29 record in Pages index before authoring",
     "short_sample": "passed; VOICEVOX Nemo 0.24.0 styles 10005 and 10001; full decode",
-    "utterance_limit": "passed, all 26 utterances <=90 chars (max 76)"
+    "utterance_limit": "passed, all 26 utterances <=90 chars (max 76)",
+    "public_readback": "passed; edition page 200 (No.73, MAGI-2, DT-OCR-1.0, Pelican-Unify confirmed), top 200 with No.73 link, primary+backup MP3 200 with SHA-256 matching local (550a6f56e9ebdb90f67965adb11c90c279387683f91f76cf5a986c17cc8aa409), public primary full decode passed, past issue 2026-12-28 retained, index.json latest=2026-12-29 with 73 issues"
   },
   "idempotency": {
     "input_hash": "cf958b7399ee676cc88dda4dec04e008d6430696cf209f43b5335082748dab69",
@@ -55,7 +56,7 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2026-12-29.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified"
   },
   "research_cutoff": "2026-12-29T04:20:00+09:00",
   "research_cutoff_utc": "2026-12-28T19:20:00Z",
