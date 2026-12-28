@@ -1,0 +1,88 @@
+{
+ "issue_date": "2026-12-29",
+ "issue_number": 73,
+ "scheduled_target_cutoff": "2026-12-29T08:00:00+09:00",
+ "research_cutoff": "2026-12-29T04:20:00+09:00",
+ "research_cutoff_utc": "2026-12-28T19:20:00Z",
+ "previous_issue_id": "2026-12-28",
+ "previous_issue_cutoff": "2026-12-28T05:13:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "script_production": "OpenCode CLI (DeepSeek V4.1 Flash, --auto, claude-jobs) on AI-device, from confirmed materials prepared by the executing agent; checked in a separate fresh OpenCode session against the materials before synthesis (Kamo decision 2026-12-23, effective from the 2026-12-24 delivery).",
+ "selected": [
+  {
+   "vendor": "Sand AI",
+   "date": "2026-12-28",
+   "item": "MAGI-2 base-model weights published on Hugging Face; HF API lastModified 2026-12-28T15:57:01Z (= 2026-12-29 00:57 JST, inside this window); release-log announcement record 2026-12-28T16:10Z. Audio-video generation model, 482B total parameters, about 27B active per token; generates video and sound in one pass (T2V, I2V, R2V); output 540p or 720p at 25 or 12.5 fps with stereo 44.1 kHz audio; 16 denoising steps, no classifier-free guidance; bf16. Transformer weights about 965 GB; inference needs 8 GPUs with about 240 GB memory each (80 GB / 141 GB GPUs cannot hold the weights, per the card). Licence: MAGI Model Community License Agreement v1.0 - non-commercial use free, any commercial use (including internal evaluation by for-profit organisations) needs a separate written licence; no training of other models without written permission. Inference code at SandAI-org/MAGI-2 on GitHub. All figures are the maker's own; no independent evaluation of the released weights was found.",
+   "sources": [
+    "https://huggingface.co/sand-ai/MAGI-2",
+    "https://github.com/SandAI-org/MAGI-2"
+   ],
+   "date_only": false,
+   "note": "Official HF model card read directly this round (browser fetch, crawled 2026-12-28 19:14 UTC); HF API createdAt/lastModified read directly this round."
+  },
+  {
+   "vendor": "inclusionAI (Ant Group / Ant Digital Technologies)",
+   "date": "2026-12-28",
+   "item": "DT-OCR-1.0 weights published on Hugging Face; repo created 2026-12-28T06:04:19Z (= 2026-12-28 15:04 JST, inside this window). Lightweight 0.8B document OCR model fine-tuned from Qwen3.5; recognises printed text, transcribes formulas to LaTeX, reconstructs complex table structures; element-level use directly, or full-page parsing with PP-DocLayoutV4 exporting Markdown/JSON. Maker-reported benchmarks: OmniDocBench v1.6 overall 97.83 ranked first in its comparison (1,651 pages); Real5-OmniDocBench overall 94.07 ranked second; throughput 4.09 pages/s at concurrency 160 (maker's setup). Licence Apache 2.0; technical report listed as coming soon.",
+   "sources": [
+    "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+    "https://github.com/ant-research/DT-OCR"
+   ],
+   "date_only": false,
+   "note": "Official HF model card (README) and HF API metadata read directly this round."
+  },
+  {
+   "vendor": "X-Humanoid (Beijing Humanoid Robot Innovation Center)",
+   "date": "2026-12-28",
+   "item": "Pelican-Unify 2.0 open weights on Hugging Face: Base repo created 2026-12-28T04:31:19Z (= 2026-12-28 13:31 JST) and Policy repo created 2026-12-28T07:43:42Z (= 16:43 JST), both inside this window, ungated, Apache 2.0. Base hosts single-view image-to-video foundation models for embodied intelligence in 2B and 8B variants (8B SFT default and 8B Base), with matched fine-tuned Qwen encoders; the shared Wan2.2 VAE is not bundled. Policy is a closed-loop controller for two tabletop ARX X5 robotic arms, validated only in simulation; the card states physical robot deployment has not been validated. The previewed 65B Ultra model has not been published, and updated Base weights are announced as planned with no date.",
+   "sources": [
+    "https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Base",
+    "https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Policy"
+   ],
+   "date_only": false,
+   "note": "Official HF model cards (README) and HF API metadata read directly this round."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "OpenAI",
+   "note": "No new item in window; official items' newest remains Dec 22."
+  },
+  {
+   "vendor": "Anthropic",
+   "note": "No new item in window; newest model item remains Dec 21 (Claude Opus 5.6 / Sonnet 5.6, covered earlier)."
+  },
+  {
+   "vendor": "Google / Google DeepMind",
+   "note": "No new item in window; newest is the Dec 27 cryptanalysis-safeguards announcement covered in No.72."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No new item in window; official release notes' newest remains Dec 14. Grok 4.8 figures circulating in secondary roundups are pre-release/beta claims, not an official release."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new item in window; official changelog's newest remains the Dec 25 entry covered in No.70."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "No in-window entry; newest remains Dec 21."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "No in-window model entry; latest blog item is Dec 23 company news."
+  },
+  {
+   "vendor": "inclusionAI (Ant Group)",
+   "note": "Duo 1.2 distill/quant weights were also updated in this window (causal-base lastModified 2026-12-28T13:41Z); not selected - the three selected items were prioritised. Uni-Merge derivatives remain merged models, not new releases."
+  },
+  {
+   "vendor": "LLM-jp (National Institute of Informatics)",
+   "note": "sci-llm-jp-4-8b-thinking HF repo was created 2026-12-27T07:52Z, before this window; not selected."
+  },
+  {
+   "vendor": "OpenBMB",
+   "note": "A MiniCPM-o 5 entry appeared in a secondary release log for Dec 28, but no corresponding first-party HF repository was confirmed in this round's direct checks; not selected."
+  }
+ ]
+}

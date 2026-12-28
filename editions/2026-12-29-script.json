@@ -1,0 +1,239 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-29-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-29-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-29.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-29.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "550a6f56e9ebdb90f67965adb11c90c279387683f91f76cf5a986c17cc8aa409",
+    "backup_sha256": "550a6f56e9ebdb90f67965adb11c90c279387683f91f76cf5a986c17cc8aa409",
+    "duration_seconds": 190.56,
+    "file_size_bytes": 2287629,
+    "generated_at_jst": "2026-12-29T04:23+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-29",
+  "issue_id": "2026-12-29",
+  "issue_number": 73,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-28T05:13:00+09:00",
+  "previous_issue_id": "2026-12-28",
+  "research_cutoff": "2026-12-29T04:20:00+09:00",
+  "research_cutoff_utc": "2026-12-28T19:20:00Z",
+  "research_file": "../production/2026-12-29-research.json",
+  "scheduled_target_cutoff": "2026-12-29T08:00:00+09:00",
+  "script_production": "OpenCode CLI (DeepSeek V4.1 Flash) from confirmed materials; separate-session collation check passed before synthesis",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 26,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "こんにちは。AIモデル最新情報ラジオ、12月29日号、第73号です。",
+      "characters": 34
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "きょうは、この調査期間に確認できた新しい公式発表、3件をお届けします。",
+      "characters": 35
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "3件とも発表日は12月28日、日本時間です。29日の発表ではありません。",
+      "characters": 36
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "まず、オープンエーアイ、アンソロピック、グーグル、エックスエーアイの公式ページでは、新しいモデルの発表は確認できませんでした。",
+      "characters": 63
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ディープシーク、ミストラル、コヒアの公式ページでも、新しいモデルの発表は確認できませんでした。",
+      "characters": 47
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "では、1件目です。サンドエーアイが、音声付きの動画を生成するモデル、マギ・ツーを発表しました。",
+      "characters": 47
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "発表は12月28日です。ハギングフェイスで重みが公開され、その更新が確認されたのは、日付が変わった29日の午前0時57分、日本時間です。",
+      "characters": 68
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "パラメータは全体で4820億、トークンごとに活性化するのは約270億です。",
+      "characters": 37
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "映像と音声を1回の処理で同時に生成します。出力は540ピーか720ピーで、音声は44.1キロヘルツのステレオです。",
+      "characters": 57
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "本体の変換器の重みは、ビーエフじゅうろくで約965ギガバイトと、非常に大きなものです。",
+      "characters": 43
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "推論には、約240ギガバイトのメモリを持つGPUが8枚必要だとしています。",
+      "characters": 37
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "ライセンスはマギ・コミュニティライセンスです。非商用利用は無料ですが、商用利用は規模にかかわらず、別途書面のライセンスが必要です。",
+      "characters": 65
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "続いて、2件目です。アントグループのインクルージョンエーアイが、12月28日15時04分にハギングフェイスで公開した、ディーティー・オーシーアールです。",
+      "characters": 76
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "文書のOCRに特化した約8億パラメータの軽量モデルで、クウェン・スリーポイントファイブを微調整したものです。",
+      "characters": 54
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "印刷された文字の認識、数式のラテックスへの変換、複雑な表の構造の再構成ができます。",
+      "characters": 41
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "発表側の値では、オムニドックベンチのバージョン1.6で総合97.83と、比較対象の中で1位としています。",
+      "characters": 52
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ライセンスはアパッチ・ツーポイントオーです。技術レポートは近日公開予定とされています。",
+      "characters": 43
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "続いて、3件目です。北京のヒューマノイドロボット革新センター、エックスヒューマノイドのペリカン・ユニファイです。",
+      "characters": 56
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "12月28日13時31分に、ハギングフェイスで、身体性知能向けの動画基盤モデル、ベースの重みが公開されました。",
+      "characters": 55
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "単一視点の画像から動画を生成するモデルで、20億と80億のパラメータ版があります。制御モデルのポリシーも12月28日に公開されました。",
+      "characters": 67
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ただしポリシーは、検証がシミュレーションのみで、実機のロボットでの動作は確認されていないと明記されています。",
+      "characters": 54
+    },
+    {
+      "order": 22,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "予告されていた650億パラメータのウルトラ版は、まだ公開されていません。ライセンスはアパッチ・ツーポイントオーで、ゲートなしにダウンロードできます。",
+      "characters": 74
+    },
+    {
+      "order": 23,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "3件とも、12月28日の発表です。29日の新着ではない点に、改めてご注意ください。",
+      "characters": 41
+    },
+    {
+      "order": 24,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "なお、今回の調査期間には、インクルージョンエーアイのデュオ・ワン・ポイント・ツーの蒸留版などの重みも更新されましたが、本号では3件を優先しました。",
+      "characters": 73
+    },
+    {
+      "order": 25,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "詳しい出典は、配信元の資料をご覧ください。それでは、また次回の放送で。",
+      "characters": 35
+    },
+    {
+      "order": 26,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "以上、AIモデル最新情報ラジオ、第73号でした。",
+      "characters": 24
+    }
+  ]
+}

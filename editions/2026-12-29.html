@@ -1,0 +1,88 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第73号。Sand AIのMAGI-2（12月28日発表、482B、非商用ライセンス）、inclusionAIのDT-OCR-1.0（12月28日公開、0.8B文書OCR）と、X-HumanoidのPelican-Unify 2.0（12月28日公開）を紹介。">
+<title>AIモデル最新情報ラジオ 第73号｜12月29日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 073 · 2026.12.29</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 073</span><span>確認基準時 2026-12-29 04:20 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第73号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 3分11秒</span></div><audio controls preload="metadata" src="../audio/2026-12-29.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-29.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-29-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-29-script.md">台本</a> · <a href="../production/2026-12-29-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：c842718417552033d03b0d7e9dc0dc2dba34e993bcf2c9ac1de1ff64c7a42278。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 73</p><h1>音と映像を一度に生む巨大モデル、<br><em>文書とロボットの軽量モデル。</em></h1><p class="dek">Sand AIのMAGI-2、inclusionAIのDT-OCR-1.0、X-HumanoidのPelican-Unify 2.0、12月28日の3件を紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月28日 05:13 JSTです。今回の窓内で確認できた新しい公式発表は3件で、いずれも2026年12月28日（日本時間）の発表・公開です。大手各社の公式ページでは、この窓の新しいモデル発表は確認できませんでした。</p>
+
+      <section class="story-section" id="magi-2">
+        <h2>Sand AI：MAGI-2（発表は2026年12月28日、重み更新は12月29日0時57分・日本時間に確認）</h2>
+        <p>音声付き動画生成モデルのベースモデルの重み公開です。総パラメータ482B、活性化は約27Bで、映像と音声を1回で同時生成します。本体の重みはBF16で約965GBと巨大で、推論には約240GBのメモリを持つGPUが8枚必要です。ライセンスは非商用が無料で、商用利用は規模にかかわらず別途書面ライセンスが必要です。性能の記述は発表側の提示です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/sand-ai/MAGI-2" target="_blank" rel="noopener">Sand AI — MAGI-2（公式、Hugging Face）</a></li>
+            <li><a href="https://github.com/SandAI-org/MAGI-2" target="_blank" rel="noopener">Sand AI — MAGI-2 推論コード（公式、GitHub）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="dt-ocr">
+        <h2>inclusionAI：DT-OCR-1.0（2026年12月28日15時04分・日本時間）</h2>
+        <p>Ant Digital Technologies開発の文書OCR専用の軽量モデルです。約0.8BでQwen3.5の微調整版。文字、数式のLaTeX化、表の構造を認識します。発表側のベンチマークではOmniDocBench v1.6で総合97.83・比較1位としています。ライセンスはApache 2.0です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/inclusionAI/DT-OCR-1.0" target="_blank" rel="noopener">inclusionAI — DT-OCR-1.0（公式、Hugging Face）</a></li>
+            <li><a href="https://github.com/ant-research/DT-OCR" target="_blank" rel="noopener">inclusionAI — DT-OCR コード（公式、GitHub）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="pelican-unify">
+        <h2>X-Humanoid：Pelican-Unify 2.0（2026年12月28日13時31分・日本時間）</h2>
+        <p>身体性知能向け動画基盤モデルのBase（2B/8B）の重み公開です。同日にロボットアーム向け制御モデルPolicyも公開されました。Policyの検証はシミュレーションのみで、実機検証はされていないと明記されています。予告されていた65BのUltra版は未公開です。ライセンスはApache 2.0、ゲートなしです。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Base" target="_blank" rel="noopener">X-Humanoid — Pelican-Unify 2.0 Base（公式、Hugging Face）</a></li>
+            <li><a href="https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Policy" target="_blank" rel="noopener">X-Humanoid — Pelican-Unify 2.0 Policy（公式、Hugging Face）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>MicrosoftのMoGe-4DとGoogle DeepMindの暗号解析セーフガードは第72号で紹介済みです。この号では新しい発表として繰り返していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>Sand AI、inclusionAI、X-Humanoidの公式Hugging FaceモデルカードとAPIメタデータ、OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral、Cohereの公式ページを直接確認しました。</p>
+        <p>この窓では、上記各社の公式ページに新しいモデル発表は確認できませんでした。各社の最新の公式項目は12月14日から12月25日付のままです。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。発表時刻は公式資料に記載されたUTCを日本時間に換算したもので、日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://huggingface.co/sand-ai/MAGI-2" target="_blank" rel="noopener">Sand AI — MAGI-2（Hugging Face）</a></li>
+          <li><a href="https://github.com/SandAI-org/MAGI-2" target="_blank" rel="noopener">Sand AI — MAGI-2 推論コード（GitHub）</a></li>
+          <li><a href="https://huggingface.co/inclusionAI/DT-OCR-1.0" target="_blank" rel="noopener">inclusionAI — DT-OCR-1.0（Hugging Face）</a></li>
+          <li><a href="https://github.com/ant-research/DT-OCR" target="_blank" rel="noopener">inclusionAI — DT-OCR コード（GitHub）</a></li>
+          <li><a href="https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Base" target="_blank" rel="noopener">X-Humanoid — Pelican-Unify 2.0 Base</a></li>
+          <li><a href="https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Policy" target="_blank" rel="noopener">X-Humanoid — Pelican-Unify 2.0 Policy</a></li>
+          <li><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Anthropic — Claude Platform リリースノート</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+        </ul><p><a href="../production/2026-12-29-research.md">全カバレッジ調査記録</a> · <a href="2026-12-29-script.md">第73号台本</a> · <a href="2026-12-29-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第73号の台本</h2><p><a href="2026-12-29-script.md">台本テキスト</a> · <a href="2026-12-29-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>こんにちは。AIモデル最新情報ラジオ、12月29日号、第73号です。</p>
+<p><span class="script-speaker">なおと：</span>きょうは、この調査期間に確認できた新しい公式発表、3件をお届けします。</p>
+<p><span class="script-speaker">あかり：</span>3件とも発表日は12月28日、日本時間です。29日の発表ではありません。</p>
+<p><span class="script-speaker">なおと：</span>まず、オープンエーアイ、アンソロピック、グーグル、エックスエーアイの公式ページでは、新しいモデルの発表は確認できませんでした。</p>
+<p><span class="script-speaker">あかり：</span>ディープシーク、ミストラル、コヒアの公式ページでも、新しいモデルの発表は確認できませんでした。</p>
+<p><span class="script-speaker">なおと：</span>では、1件目です。サンドエーアイが、音声付きの動画を生成するモデル、マギ・ツーを発表しました。</p>
+<p><span class="script-speaker">あかり：</span>発表は12月28日です。ハギングフェイスで重みが公開され、その更新が確認されたのは、日付が変わった29日の午前0時57分、日本時間です。</p>
+<p><span class="script-speaker">なおと：</span>パラメータは全体で4820億、トークンごとに活性化するのは約270億です。</p>
+<p><span class="script-speaker">あかり：</span>映像と音声を1回の処理で同時に生成します。出力は540ピーか720ピーで、音声は44.1キロヘルツのステレオです。</p>
+<p><span class="script-speaker">なおと：</span>本体の変換器の重みは、ビーエフじゅうろくで約965ギガバイトと、非常に大きなものです。</p>
+<p><span class="script-speaker">あかり：</span>推論には、約240ギガバイトのメモリを持つGPUが8枚必要だとしています。</p>
+<p><span class="script-speaker">なおと：</span>ライセンスはマギ・コミュニティライセンスです。非商用利用は無料ですが、商用利用は規模にかかわらず、別途書面のライセンスが必要です。</p>
+<p><span class="script-speaker">あかり：</span>続いて、2件目です。アントグループのインクルージョンエーアイが、12月28日15時04分にハギングフェイスで公開した、ディーティー・オーシーアールです。</p>
+<p><span class="script-speaker">なおと：</span>文書のOCRに特化した約8億パラメータの軽量モデルで、クウェン・スリーポイントファイブを微調整したものです。</p>
+<p><span class="script-speaker">あかり：</span>印刷された文字の認識、数式のラテックスへの変換、複雑な表の構造の再構成ができます。</p>
+<p><span class="script-speaker">なおと：</span>発表側の値では、オムニドックベンチのバージョン1.6で総合97.83と、比較対象の中で1位としています。</p>
+<p><span class="script-speaker">あかり：</span>ライセンスはアパッチ・ツーポイントオーです。技術レポートは近日公開予定とされています。</p>
+<p><span class="script-speaker">なおと：</span>続いて、3件目です。北京のヒューマノイドロボット革新センター、エックスヒューマノイドのペリカン・ユニファイです。</p>
+<p><span class="script-speaker">あかり：</span>12月28日13時31分に、ハギングフェイスで、身体性知能向けの動画基盤モデル、ベースの重みが公開されました。</p>
+<p><span class="script-speaker">なおと：</span>単一視点の画像から動画を生成するモデルで、20億と80億のパラメータ版があります。制御モデルのポリシーも12月28日に公開されました。</p>
+<p><span class="script-speaker">あかり：</span>ただしポリシーは、検証がシミュレーションのみで、実機のロボットでの動作は確認されていないと明記されています。</p>
+<p><span class="script-speaker">なおと：</span>予告されていた650億パラメータのウルトラ版は、まだ公開されていません。ライセンスはアパッチ・ツーポイントオーで、ゲートなしにダウンロードできます。</p>
+<p><span class="script-speaker">あかり：</span>3件とも、12月28日の発表です。29日の新着ではない点に、改めてご注意ください。</p>
+<p><span class="script-speaker">なおと：</span>なお、今回の調査期間には、インクルージョンエーアイのデュオ・ワン・ポイント・ツーの蒸留版などの重みも更新されましたが、本号では3件を優先しました。</p>
+<p><span class="script-speaker">あかり：</span>詳しい出典は、配信元の資料をご覧ください。それでは、また次回の放送で。</p>
+<p><span class="script-speaker">なおと：</span>以上、AIモデル最新情報ラジオ、第73号でした。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
