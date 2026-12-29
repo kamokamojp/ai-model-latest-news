@@ -1,0 +1,74 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第74号。OpenBMBのMiniCPM-o 5.5（12月30日未明に公開確認、35B級の全二重オムニモーダル）と、inclusionAIのLLaDA3.0-Live（12月30日未明に公開確認、全二重の音声対音声）を紹介。">
+<title>AIモデル最新情報ラジオ 第74号｜12月30日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 074 · 2026.12.30</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 074</span><span>確認基準時 2026-12-30 04:15 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第74号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 3分12秒</span></div><audio controls preload="metadata" src="../audio/2026-12-30.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2026-12-30.mp3" download>音声をダウンロード</a> · <a href="../audio/2026-12-30-backup.mp3" download>予備音声をダウンロード</a> · <a href="2026-12-30-script.md">台本</a> · <a href="../production/2026-12-30-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：586770e9cdc6892ee6104be079a3fb57869c1e8cd580c5b10e8caddf9b2c0d00。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 74</p><h1>聞きながら話す、<br><em>全二重の音声モデル2件。</em></h1><p class="dek">OpenBMBのMiniCPM-o 5.5とinclusionAIのLLaDA3.0-Live、日本時間12月30日未明に公開を確認した2件を紹介します。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2026年12月29日 04:20 JSTです。今回の窓内で公開を確認できた新しい公式発表は2件で、いずれも全二重の音声対話モデルです。大手各社の公式ページでは、この窓の新しいモデル発表は確認できませんでした。</p>
+
+      <section class="story-section" id="minicpm-o">
+        <h2>OpenBMB：MiniCPM-o 5.5（公開・最終更新は2026年12月30日2時09分・日本時間に確認）</h2>
+        <p>映像と音声を同時に扱う全二重のオムニモーダル・エージェントモデルです。総パラメータは約35.9BのMoEで、活性化は約3B、重みはBF16で約71.9GBです。ライブ映像と音声を聞き続けながら話し、推論し、ツールを呼び出します。ライセンスはApache 2.0、ゲートなしです。性能の数値（Omni-StreamingEval 76.6、メモリ約82%削減など）は発表側の値です。推測デコーディング用の下書きモデルも同日に公開されました。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" target="_blank" rel="noopener">OpenBMB — MiniCPM-o 5.5（公式、Hugging Face）</a></li>
+            <li><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark" target="_blank" rel="noopener">OpenBMB — MiniCPM-o-5_5-VL-only-DSpark（公式、Hugging Face）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="llada-live">
+        <h2>inclusionAI：LLaDA3.0-Live（公開・最終更新は2026年12月30日2時06分・日本時間に確認）</h2>
+        <p>Ant GroupのinclusionAIによる全二重の音声対音声モデルです。音声エンコーダ、思考部Thinker、音声合成Talkerの3部分で構成され、重みは約22.1GBです。割り込みに対応し、中国語と英語で使えます。API上のライセンス表記はApache 2.0ですが、Talkerの重みについて別途の明示がない点には注意が必要です。性能の数値は発表側の値です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://huggingface.co/inclusionAI/LLaDA3.0-Live" target="_blank" rel="noopener">inclusionAI — LLaDA3.0-Live（公式、Hugging Face）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>Sand AIのMAGI-2、inclusionAIのDT-OCR-1.0、X-HumanoidのPelican-Unify 2.0は第73号で紹介済みです。この号では新しい発表として繰り返していません。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>OpenBMB、inclusionAIの公式Hugging FaceモデルカードとAPIメタデータ、OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral、Cohereの公式ページを直接確認しました。</p>
+        <p>この窓では、上記各社の公式ページに新しいモデル発表は確認できませんでした。各社の最新の公式項目は12月14日から12月25日付のままです。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。発表時刻は公式資料に記載されたUTCを日本時間に換算したもので、日付だけの項目は時刻・タイムゾーンを推測していません。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" target="_blank" rel="noopener">OpenBMB — MiniCPM-o 5.5（Hugging Face）</a></li>
+          <li><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark" target="_blank" rel="noopener">OpenBMB — MiniCPM-o-5_5-VL-only-DSpark（Hugging Face）</a></li>
+          <li><a href="https://huggingface.co/inclusionAI/LLaDA3.0-Live" target="_blank" rel="noopener">inclusionAI — LLaDA3.0-Live（Hugging Face）</a></li>
+          <li><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Anthropic — Claude Platform リリースノート</a></li>
+          <li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI API 変更履歴</a></li>
+        </ul><p><a href="../production/2026-12-30-research.md">全カバレッジ調査記録</a> · <a href="2026-12-30-script.md">第74号台本</a> · <a href="2026-12-30-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第74号の台本</h2><p><a href="2026-12-30-script.md">台本テキスト</a> · <a href="2026-12-30-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>みなさんこんにちは。「AIモデル最新情報ラジオ」第74号、2026年12月30日確認号です。</p>
+<p><span class="script-speaker">なおと：</span>なおとです。日本時間の12月30日未明に確認した新モデル2件、全二重の音声対話モデルを紹介します。</p>
+<p><span class="script-speaker">あかり：</span>まずはOpenBMBのミニシーピーエム・オー・ファイブポイントファイブからお願いします。</p>
+<p><span class="script-speaker">なおと：</span>OpenBMBが、映像と音声を同時に扱う全二重のオムニモーダル・エージェントモデルとして公開しました。</p>
+<p><span class="script-speaker">あかり：</span>公開はいつ確認したんですか。</p>
+<p><span class="script-speaker">なおと：</span>日本時間の12月30日未明に公開を確認したものです。Hugging Faceでの公開と最終更新は2時09分です。</p>
+<p><span class="script-speaker">あかり：</span>サイズとライセンスはどうなっていますか。</p>
+<p><span class="script-speaker">なおと：</span>全体約359億、推論時に活性化するのは約30億のMoEです。重みはBF16で約72ギガバイト、ライセンスはApache 2.0でゲートなし。</p>
+<p><span class="script-speaker">あかり：</span>ライブ映像と音声を聞き続けながら、同時に話し、推論し、ツールを呼び出す。</p>
+<p><span class="script-speaker">なおと：</span>それを1つの時系列で処理するのが特徴です。デスクトップ操作エージェントとしての実行機能や、端末側のスケジューリングLES 2.0も発表側がうたっています。</p>
+<p><span class="script-speaker">あかり：</span>性能の数値は、発表側の値です。全二重の評価Omni-StreamingEvalで76.6。</p>
+<p><span class="script-speaker">なおと：</span>メモリ使用量は42.4ギビバイトから7.58ギビバイトへ約82パーセント削減、判断の遅延P95は2.28秒から0.88秒に短縮です。</p>
+<p><span class="script-speaker">あかり：</span>M4搭載iPadでリアルタイム動作するとしています。ただし独立検証はありません。</p>
+<p><span class="script-speaker">なおと：</span>あわせて、推測デコーディング用の下書きモデルも公開。約3.9億パラメータで映像とテキスト専用、全二重ではありません。</p>
+<p><span class="script-speaker">あかり：</span>では、2件目のinclusionAI、ラーダ・スリー・ライブをお願いします。</p>
+<p><span class="script-speaker">なおと：</span>Ant GroupのinclusionAIによる、全二重の音声対音声モデルです。日本時間の12月30日未明に公開を確認したものです。</p>
+<p><span class="script-speaker">あかり：</span>モデルの構成を教えてください。</p>
+<p><span class="script-speaker">なおと：</span>約6億パラメータの音声エンコーダ、79億パラメータで活性化が約13億のMoEの思考部、音声合成のTalkerの3部分です。</p>
+<p><span class="script-speaker">あかり：</span>重みの総容量は約22ギガバイト、と。ライセンスはどうですか。</p>
+<p><span class="script-speaker">なおと：</span>API上のライセンス表記はApache 2.0ですが、モデルカードでは推論コードのライセンスが中心で、Talkerの重みに別途の明示がありません。</p>
+<p><span class="script-speaker">あかり：</span>機能面では、話しながら聞き、割り込みのバージインに対応するんでしたね。</p>
+<p><span class="script-speaker">なおと：</span>中国語と英語に対応し、裏側では別のエージェントに作業を任せ、進行中に声で指示を変えることもできるとしています。</p>
+<p><span class="script-speaker">あかり：</span>数値は発表側の値です。会話の自然さの評価で100点中94.3、どのくらい自然なんでしょうね。</p>
+<p><span class="script-speaker">なおと：</span>割り込みが始まってから600ミリ秒で発話を止め、終わってから990ミリ秒で返答するとしています。</p>
+<p><span class="script-speaker">あかり：</span>一方で、方言の制御は6つの音声制御の中で最も低い58.40パーセントと限界も明記され、独立検証はありません。</p>
+<p><span class="script-speaker">なおと：</span>大手各社の公式ページでは、この窓の新しいモデル発表は確認できませんでした。最新項目は12月14日から25日付のままです。</p>
+<p><span class="script-speaker">あかり：</span>OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral、Cohereですね。過去に紹介したものや調査期間外の更新は繰り返しません。</p>
+<p><span class="script-speaker">なおと：</span>今日は全二重の音声対話モデル2件を紹介しました。数値はすべて発表側の値です。出典は番組情報をご覧ください。それでは、また次回。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>

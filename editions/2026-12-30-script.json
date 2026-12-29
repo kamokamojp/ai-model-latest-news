@@ -1,0 +1,253 @@
+{
+  "audio": {
+    "backup_file": "../audio/2026-12-30-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-30-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2026-12-30.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2026-12-30.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "82e93cc1b1220ef2af05a4cd199c73b00c2411596f36c3cf58e75c2e5e99302d",
+    "backup_sha256": "82e93cc1b1220ef2af05a4cd199c73b00c2411596f36c3cf58e75c2e5e99302d",
+    "duration_seconds": 192.04,
+    "file_size_bytes": 2305197,
+    "generated_at_jst": "2026-12-30T04:18+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2026-12-30",
+  "issue_id": "2026-12-30",
+  "issue_number": 74,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-29T04:20:00+09:00",
+  "previous_issue_id": "2026-12-29",
+  "research_cutoff": "2026-12-30T04:15:00+09:00",
+  "research_cutoff_utc": "2026-12-29T19:15:00Z",
+  "research_file": "../production/2026-12-30-research.json",
+  "scheduled_target_cutoff": "2026-12-30T08:00:00+09:00",
+  "script_production": "OpenCode CLI (DeepSeek V4.1 Flash) from confirmed materials; separate-session collation check passed before synthesis",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 28,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "みなさんこんにちは。「AIモデル最新情報ラジオ」第74号、2026年12月30日確認号です。",
+      "characters": 46
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "なおとです。日本時間の12月30日未明に確認した新モデル2件、全二重の音声対話モデルを紹介します。",
+      "characters": 49
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "まずはOpenBMBのミニシーピーエム・オー・ファイブポイントファイブからお願いします。",
+      "characters": 44
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "OpenBMBが、映像と音声を同時に扱う全二重のオムニモーダル・エージェントモデルとして公開しました。",
+      "characters": 51
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "公開はいつ確認したんですか。",
+      "characters": 14
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "日本時間の12月30日未明に公開を確認したものです。Hugging Faceでの公開と最終更新は2時09分です。",
+      "characters": 56
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "サイズとライセンスはどうなっていますか。",
+      "characters": 20
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "全体約359億、推論時に活性化するのは約30億のMoEです。重みはBF16で約72ギガバイト、ライセンスはApache 2.0でゲートなし。",
+      "characters": 70
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ライブ映像と音声を聞き続けながら、同時に話し、推論し、ツールを呼び出す。",
+      "characters": 36
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "それを1つの時系列で処理するのが特徴です。デスクトップ操作エージェントとしての実行機能や、端末側のスケジューリングLES 2.0も発表側がうたっています。",
+      "characters": 77
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "性能の数値は、発表側の値です。全二重の評価Omni-StreamingEvalで76.6。",
+      "characters": 45
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "メモリ使用量は42.4ギビバイトから7.58ギビバイトへ約82パーセント削減、判断の遅延P95は2.28秒から0.88秒に短縮です。",
+      "characters": 66
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "M4搭載iPadでリアルタイム動作するとしています。ただし独立検証はありません。",
+      "characters": 40
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "あわせて、推測デコーディング用の下書きモデルも公開。約3.9億パラメータで映像とテキスト専用、全二重ではありません。",
+      "characters": 58
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "では、2件目のinclusionAI、ラーダ・スリー・ライブをお願いします。",
+      "characters": 38
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Ant GroupのinclusionAIによる、全二重の音声対音声モデルです。日本時間の12月30日未明に公開を確認したものです。",
+      "characters": 66
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "モデルの構成を教えてください。",
+      "characters": 15
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "約6億パラメータの音声エンコーダ、79億パラメータで活性化が約13億のMoEの思考部、音声合成のTalkerの3部分です。",
+      "characters": 61
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "重みの総容量は約22ギガバイト、と。ライセンスはどうですか。",
+      "characters": 30
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "API上のライセンス表記はApache 2.0ですが、モデルカードでは推論コードのライセンスが中心で、Talkerの重みに別途の明示がありません。",
+      "characters": 73
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "機能面では、話しながら聞き、割り込みのバージインに対応するんでしたね。",
+      "characters": 35
+    },
+    {
+      "order": 22,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "中国語と英語に対応し、裏側では別のエージェントに作業を任せ、進行中に声で指示を変えることもできるとしています。",
+      "characters": 55
+    },
+    {
+      "order": 23,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "数値は発表側の値です。会話の自然さの評価で100点中94.3、どのくらい自然なんでしょうね。",
+      "characters": 46
+    },
+    {
+      "order": 24,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "割り込みが始まってから600ミリ秒で発話を止め、終わってから990ミリ秒で返答するとしています。",
+      "characters": 48
+    },
+    {
+      "order": 25,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "一方で、方言の制御は6つの音声制御の中で最も低い58.40パーセントと限界も明記され、独立検証はありません。",
+      "characters": 54
+    },
+    {
+      "order": 26,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "大手各社の公式ページでは、この窓の新しいモデル発表は確認できませんでした。最新項目は12月14日から25日付のままです。",
+      "characters": 60
+    },
+    {
+      "order": 27,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral、Cohereですね。過去に紹介したものや調査期間外の更新は繰り返しません。",
+      "characters": 82
+    },
+    {
+      "order": 28,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "今日は全二重の音声対話モデル2件を紹介しました。数値はすべて発表側の値です。出典は番組情報をご覧ください。それでは、また次回。",
+      "characters": 63
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+ "issue_date": "2026-12-30",
+ "issue_number": 74,
+ "scheduled_target_cutoff": "2026-12-30T08:00:00+09:00",
+ "research_cutoff": "2026-12-30T04:15:00+09:00",
+ "research_cutoff_utc": "2026-12-29T19:15:00Z",
+ "previous_issue_id": "2026-12-29",
+ "previous_issue_cutoff": "2026-12-29T04:20:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "script_production": "OpenCode CLI (DeepSeek V4.1 Flash, --auto, claude-jobs) on AI-device, from confirmed materials prepared by the executing agent; checked in a separate fresh OpenCode session against the materials before synthesis (Kamo decision 2026-12-23, effective from the 2026-12-24 delivery).",
+ "selected": [
+  {
+   "vendor": "OpenBMB",
+   "date": "2026-12-30",
+   "item": "MiniCPM-o 5.5 published publicly on Hugging Face. HF repo created 2026-12-28T07:14:29Z (private at creation; returned 401 until Dec 29 afternoon UTC per secondary reporting), lastModified 2026-12-29T17:09:19Z = 2026-12-30 02:09 JST, inside this window. Native full-duplex omni-modal agent model: 35,944,829,138 total safetensors params (35B-A3B MoE), BF16 weights about 71.9 GB, Apache 2.0, ungated. Continuously perceives live video+audio while speaking, reasoning and calling tools on one timeline. Maker-reported: Omni-StreamingEval 76.6, LES 2.0 memory 42.4 -> 7.58 GiB (-82%), P95 decision latency 2.28s -> 0.88s, real-time on M4 iPad. No independent evaluation found. Companion draft model MiniCPM-o-5_5-VL-only-DSpark (389,235,457 params, Apache 2.0) created 2026-12-29T10:15:28Z = 19:15 JST, in window; vision+text only, no duplex.",
+   "sources": [
+    "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+    "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark"
+   ],
+   "date_only": false,
+   "note": "Official HF model card and HF API metadata read directly this round by the executing agent (createdAt/lastModified/license/params verified via api/models)."
+  },
+  {
+   "vendor": "inclusionAI (Ant Group)",
+   "date": "2026-12-30",
+   "item": "LLaDA3.0-Live published publicly on Hugging Face. HF repo created 2026-12-28T14:18:33Z, lastModified 2026-12-29T17:06:35Z = 2026-12-30 02:06 JST, inside this window. Open full-duplex speech-to-speech model (Chinese/English): 0.6B audio encoder + 7.9B MoE Thinker (1.3B active) + streaming Talker; weights total about 22.1 GB usedStorage. API cardData licence is apache-2.0, but the card's licence text centres on the inference code and no separate licence is stated for the Talker weights - noted as a caution. Handles interruption/barge-in; can delegate tasks to a background agent re-directable by voice. Maker-reported: 94.3/100 conversational dynamics, stops 600 ms after interruption starts, replies 990 ms after it ends; dialect control lowest of six speech controls at 58.40%. No independent evaluation found.",
+   "sources": [
+    "https://huggingface.co/inclusionAI/LLaDA3.0-Live"
+   ],
+   "date_only": false,
+   "note": "Official HF model card and HF API metadata read directly this round (timestamps/licence/storage verified via api/models)."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "OpenAI",
+   "note": "No new item in window; API changelog newest remains Dec 21 (gpt-6.2-cyber), news newest Dec 23."
+  },
+  {
+   "vendor": "Anthropic",
+   "note": "No new item in window; platform release notes newest Dec 22, newest models Dec 21 (Claude Opus 5.6 / Sonnet 5.6)."
+  },
+  {
+   "vendor": "Google / Google DeepMind",
+   "note": "No new item in window; Gemini API changelog newest Dec 22, newest model Dec 18 (Gemini Helium GA)."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No new item in window; official release notes newest remains Dec 14."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new item in window; change log newest remains the Dec 25 entry covered in No.70."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "No in-window entry; release notes newest remains Dec 21 (Voxtral 3.1 preview)."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "No in-window model entry; newest announcement is Parse 5.1 dated Dec 16."
+  },
+  {
+   "vendor": "NVIDIA",
+   "note": "Nemotron-Labs Dory2.0-4B was released Dec 22; only derivative-file updates fell in this window. Not selected."
+  },
+  {
+   "vendor": "Prior issues",
+   "note": "Sand AI MAGI-2, inclusionAI DT-OCR-1.0 and X-Humanoid Pelican-Unify 2.0 (No.73) are not repeated as new announcements."
+  }
+ ]
+}
