@@ -1,0 +1,75 @@
+{
+ "issue_date": "2026-12-31",
+ "issue_number": 75,
+ "scheduled_target_cutoff": "2026-12-31T08:00:00+09:00",
+ "research_cutoff": "2026-12-31T04:18:00+09:00",
+ "research_cutoff_utc": "2026-12-30T19:18:00Z",
+ "previous_issue_id": "2026-12-30",
+ "previous_issue_cutoff": "2026-12-30T04:15:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "script_production": "OpenCode CLI (DeepSeek V4.1 Flash, --auto, claude-jobs) on AI-device, from confirmed materials prepared by the executing agent; checked in a separate fresh OpenCode session against the materials before synthesis (Kamo decision 2026-12-23, effective from the 2026-12-24 delivery).",
+ "selected": [
+  {
+   "vendor": "inclusionAI (Ant Group)",
+   "date": "2026-12-31",
+   "item": "LLaDA3.0-Air-Preview published on Hugging Face. HF repo created 2026-12-30T08:16:34Z = 2026-12-30 17:16 JST, lastModified 2026-12-30T15:12:43Z = 2026-12-31 00:12 JST; both inside this window, ungated. Vision-language model (distinct from No.74's speech-to-speech LLaDA3.0-Live). Total safetensors params 124,868,107,953 (124B-A5.5B MoE, base Ling-3.2-Air, KDA + Gated MLA hybrid attention), BF16 weights about 250 GB, weights under MIT licence. Block-diffusion Self-Speculative Decoding (no separate draft model). Native context 262,144 tokens; YaRN up to about 1M, card itself notes multimodal accuracy near 1M is unverified. Open weights only, no official API price; served via SGLang (tp=4). Maker-reported only: speedups vs autoregressive 3.27x general / 2.58x vision-language; AIME 2026 93.33, GPQA Diamond 86.11, OmniDocBench 1.5 90.82, Terminal-Bench 2.1 73.03, SWE-bench Pro 51.98, MMMU-Pro 75.66. No independent evaluation found.",
+   "sources": [
+    "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+   ],
+   "date_only": false,
+   "note": "Official HF model card and HF API metadata read directly this round by the executing agent (createdAt/lastModified/license/params verified via api/models)."
+  },
+  {
+   "vendor": "inclusionAI (Ant Group)",
+   "date": "2026-12-30",
+   "item": "Uni-Merge-Qwen3.5-9B-Embodied-9in1 published on Hugging Face. Created 2026-12-30T06:45:55Z = 15:45 JST, lastModified 2026-12-30T13:55:31Z = 22:55 JST; both inside this window, ungated. Not a newly trained model: a Uni-Merge/CalibFlow merge of existing 9B-class embodied multimodal models into one 9-in-1 artefact. Total safetensors params 9,653,104,368, Apache 2.0, GGUF files included. No independent evaluation found; treated briefly.",
+   "sources": [
+    "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1"
+   ],
+   "date_only": false,
+   "note": "Official HF model card and HF API metadata read directly this round by the executing agent."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "OpenAI",
+   "note": "No new item in window; news newest Dec 23, API changelog newest Dec 21."
+  },
+  {
+   "vendor": "Anthropic",
+   "note": "No new model in window; newest models Dec 21 (Claude Opus 5.6 / Sonnet 5.6); Dec 29 support notice is not a model announcement and is date-only."
+  },
+  {
+   "vendor": "Google / Google DeepMind",
+   "note": "No new item in window; Gemini API changelog newest Dec 22, newest model Dec 18 (Gemini Helium GA); Dec 29 monthly roundup not asserted in-window (no verifiable time/TZ)."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No official model announcement in window; official news newest Grok 4.7 (Sep 21); Grok 4.8 rests only on a personal X post, not treated as an official release."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new item in window; change log newest remains Dec 25."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "No in-window entry; news newest Dec 22 (Discovery), release notes Dec 21."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "No in-window model entry; newest announcement is Parse 5.1 dated Dec 16."
+  },
+  {
+   "vendor": "Meta / NVIDIA / Microsoft / Amazon",
+   "note": "No new model release verified in window; NVIDIA HF quantised variants and MiniCPM-o 5.5 quantised derivatives are updates/derivatives of existing models, not new announcements."
+  },
+  {
+   "vendor": "inclusionAI GroovaMusic",
+   "note": "Created Dec 17; only updated in window and the update content could not be verified, so not treated as new."
+  },
+  {
+   "vendor": "Prior issues",
+   "note": "LLaDA3.0-Live and MiniCPM-o 5.5 (No.74) are not repeated as new announcements; Air-Preview is a different model."
+  }
+ ]
+}
