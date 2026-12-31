@@ -55,7 +55,10 @@
     "human_listening_claimed": false,
     "issue_url": "https://kamokamojp.github.io/ai-model-latest-news/editions/2027-01-01.html",
     "pages_site_url": "https://kamokamojp.github.io/ai-model-latest-news/",
-    "status": "pending_push"
+    "status": "published_verified",
+    "pages_commit": "aac3ce9",
+    "main_commit": "e0e0e55",
+    "verified_at_jst": "2027-01-01T04:22+09:00"
   },
   "research_cutoff": "2027-01-01T04:14:00+09:00",
   "research_cutoff_utc": "2026-12-31T19:14:00Z",
