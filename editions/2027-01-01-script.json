@@ -1,0 +1,239 @@
+{
+  "audio": {
+    "backup_file": "../audio/2027-01-01-backup.mp3",
+    "backup_public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2027-01-01-backup.mp3",
+    "backup_status": "available",
+    "channels": 1,
+    "codec": "mp3",
+    "engine": "VOICEVOX Nemo",
+    "engine_version": "0.24.0",
+    "file": "../audio/2027-01-01.mp3",
+    "human_listening_claimed": false,
+    "public_url": "https://kamokamojp.github.io/ai-model-latest-news/audio/2027-01-01.mp3",
+    "sample_rate_hz": 24000,
+    "speaker_ids": {
+      "akari": 10005,
+      "naoto": 10001
+    },
+    "speed": "standard",
+    "style": "normal",
+    "sha256": "4f15fa7dfec00d96dd9714023f2fd9b771289edb8469949f9f6996d4427bdf1f",
+    "backup_sha256": "4f15fa7dfec00d96dd9714023f2fd9b771289edb8469949f9f6996d4427bdf1f",
+    "duration_seconds": 201.95,
+    "file_size_bytes": 2424141,
+    "generated_at_jst": "2027-01-01T04:17+09:00",
+    "generated_at_precision": "approximate; local filesystem output timestamp to the minute"
+  },
+  "audio_status": "available",
+  "issue_date": "2027-01-01",
+  "issue_id": "2027-01-01",
+  "issue_number": 76,
+  "max_characters_per_utterance": 90,
+  "previous_issue_cutoff": "2026-12-31T04:18:00+09:00",
+  "previous_issue_id": "2026-12-31",
+  "research_cutoff": "2027-01-01T04:14:00+09:00",
+  "research_cutoff_utc": "2026-12-31T19:14:00Z",
+  "research_file": "../production/2027-01-01-research.json",
+  "scheduled_target_cutoff": "2027-01-01T08:00:00+09:00",
+  "script_production": "OpenCode CLI (DeepSeek V4.1 Flash) from confirmed materials; separate-session collation check passed before synthesis",
+  "speaker_reference": {
+    "akari": {
+      "gender": "female",
+      "speaker_id": 10005,
+      "speaker_name": "あかり"
+    },
+    "naoto": {
+      "gender": "male",
+      "speaker_id": 10001,
+      "speaker_name": "なおと"
+    }
+  },
+  "speed": "standard",
+  "style": "normal",
+  "timezone": "Asia/Tokyo",
+  "utterance_count": 26,
+  "utterances": [
+    {
+      "order": 1,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "AIモデル最新情報ラジオ、第76号。2027年1月1日確認号です。進行のあかりです。",
+      "characters": 42
+    },
+    {
+      "order": 2,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "解説のなおとです。今日もよろしくお願いします。",
+      "characters": 23
+    },
+    {
+      "order": 3,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "今日の窓では、大手各社の公式ページで新しいモデル発表は確認できませんでした。確認したのは、",
+      "characters": 45
+    },
+    {
+      "order": 4,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "OpenAI、Anthropic、Google、エックスエーアイ、DeepSeek、Mistral、Cohere、Meta、NVIDIA、Microsoft、Amazonです。",
+      "characters": 88
+    },
+    {
+      "order": 5,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "この11社で確認できた動きは2件です。まず、エックスエーアイの「グロック・ファイブ」から見ます。",
+      "characters": 48
+    },
+    {
+      "order": 6,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "ええ。マスク氏がXに投稿し、新しいグロックを「グロック・ファイブ」と呼び、選ばれた利用者向けにベータを始めたと、複数の二次報道が伝えています。",
+      "characters": 71
+    },
+    {
+      "order": 7,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "投稿時刻や、Xの投稿そのものは確認できているんですか？",
+      "characters": 27
+    },
+    {
+      "order": 8,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "投稿時刻は、二次報道では日本時間12月31日午前とされるが、一次資料で直接確認できていない、という状況です。Xの投稿そのものも直接は確認できていません。",
+      "characters": 76
+    },
+    {
+      "order": 9,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "一方で、エックスエーアイの公式ページやAPIはどうなっていますか？",
+      "characters": 33
+    },
+    {
+      "order": 10,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "公式ニュースの最新は9月21日付の「グロック4.7」で、グロック・ファイブの発表ページやモデルカード、価格、API名はなく、APIの最新モデルもグロック4.7のままです。",
+      "characters": 85
+    },
+    {
+      "order": 11,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ベンチマークで他のモデルを上回るという主張も、あるそうですね。",
+      "characters": 31
+    },
+    {
+      "order": 12,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "一部の実世界の工学ベンチマークで公開済みの全フロンティアモデルを上回ると主張されたとされますが、スコアもベンチマーク名も示されておらず、検証できない発表側の主張です。",
+      "characters": 83
+    },
+    {
+      "order": 13,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "つまり、優劣は確認できたとは言えず、あくまで発表側の主張ということですね。",
+      "characters": 37
+    },
+    {
+      "order": 14,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "以前話題の「グロック4.8」と同じかはエックスエーアイが確認しておらず、断定しません。名前と閉じたベータの開始が伝えられた段階で、一般公開やAPIの変更は確認できていません。",
+      "characters": 87
+    },
+    {
+      "order": 15,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "では、2件目に移ります。OpenAI公式エスディーケーのリリースです。",
+      "characters": 35
+    },
+    {
+      "order": 16,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Python版エスディーケー「openai-python v3.77.0」が、日本時間の12月31日朝に公開されました。GitHubの公開時刻で確認済みです。",
+      "characters": 79
+    },
+    {
+      "order": 17,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "モデルではなく開発キットの更新で、Node版やGo版、Java版も同じ頃なんですよね？",
+      "characters": 43
+    },
+    {
+      "order": 18,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "Node版v7.83.0、Go版v4.17.0、Java版v5.13.0も同じ頃、GitHubの公開時刻で確認済みです。モデルではなくエスディーケーという開発キットの更新です。",
+      "characters": 88
+    },
+    {
+      "order": 19,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "Python版では、具体的にどんな変更があったんですか？",
+      "characters": 28
+    },
+    {
+      "order": 20,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "モデル一覧にカーソルページングと自動イテレーションが追加され、エージェントのセッションを過去のメッセージや関数呼び出しから始められるようになりました。",
+      "characters": 75
+    },
+    {
+      "order": 21,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "ほかにも、新しいセッションエラーやWebhookイベント、組織設定やAPIキーの有効期限ポリシーのAPIも追加されたそうですね。",
+      "characters": 64
+    },
+    {
+      "order": 22,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "ええ。モデル型にgpt-6.2-cyberが含まれましたが、12月21日発表の既存モデルで、新しいモデルではありません。",
+      "characters": 60
+    },
+    {
+      "order": 23,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "prompt_cache_breakpointは、必要な場合を除き省略する注意点もあるそうですね？",
+      "characters": 49
+    },
+    {
+      "order": 24,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "はい。明示的にNoneを渡すと型チェッカーが拒否します。繰り返しますが、これはエスディーケーの更新で、新しいモデルの発表ではありません。",
+      "characters": 68
+    },
+    {
+      "order": 25,
+      "speaker": "akari",
+      "speaker_id": 10005,
+      "text": "最後に確認範囲と限界です。見たのは大手11社の公式ページとGitHubの公開時刻で、二次報道は一次確認できていません。",
+      "characters": 59
+    },
+    {
+      "order": 26,
+      "speaker": "naoto",
+      "speaker_id": 10001,
+      "text": "ええ。Microsoftの年間振り返り記事やNVIDIAのLocateAnything-3Bは、新モデル発表ではないので選びませんでした。以上、第76号でした。",
+      "characters": 80
+    }
+  ]
+}

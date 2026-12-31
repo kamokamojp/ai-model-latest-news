@@ -1,0 +1,75 @@
+{
+ "issue_date": "2027-01-01",
+ "issue_number": 76,
+ "scheduled_target_cutoff": "2027-01-01T08:00:00+09:00",
+ "research_cutoff": "2027-01-01T04:14:00+09:00",
+ "research_cutoff_utc": "2026-12-31T19:14:00Z",
+ "previous_issue_id": "2026-12-31",
+ "previous_issue_cutoff": "2026-12-31T04:18:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "script_production": "OpenCode CLI (DeepSeek V4.1 Flash, --auto, claude-jobs) on AI-device, from confirmed materials prepared by the executing agent; checked in a separate fresh OpenCode session against the materials before synthesis (Kamo decision 2026-12-23, effective from the 2026-12-24 delivery).",
+ "selected": [
+  {
+   "vendor": "xAI",
+   "date": "2026-12-31",
+   "item": "Grok 5 naming and select-user beta reported only via Elon Musk's X post (secondary reports give 2026-12-31 10:01 JST; the executing agent could not verify the X post itself as a primary source). xAI official news page (x.ai/news) still newest Sep 21, 2026 (Grok 4.7); no Grok 5 launch page, model card, pricing or API ID published; developer API newest model remains grok-4.7. Musk's benchmark claim ('exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks') has no scores or benchmark names and is unverifiable; treated as a maker's claim only. Whether Grok 5 is the previously discussed Grok 4.8 is unconfirmed by xAI and is not asserted. No licence/params/pricing published.",
+   "sources": [
+    "https://x.ai/news"
+   ],
+   "date_only": false,
+   "note": "Official xAI news page read directly this round; the X post itself was not directly verified, and this is stated in the article and script."
+  },
+  {
+   "vendor": "OpenAI",
+   "date": "2026-12-31",
+   "item": "Official SDK releases on GitHub (not a model release). openai-python v3.77.0 published_at 2026-12-30T20:52:45Z = 2026-12-31 05:52 JST (release body headed 2026-12-29; GitHub published_at used for the window). Also openai-node v7.83.0 (20:55:05Z), openai-go v4.17.0 (20:54:29Z), openai-java v5.13.0 (21:07:34Z). Python changes: Models list cursor pagination and automatic iteration (after/limit/order); AllModels/ResponsesModel types include gpt-6.2-cyber (the model itself was released Dec 21, not new); Agents sessions can start with prior messages/function calls/outputs; new session errors api_key_spend_limit_exceeded and audio_input_unavailable; new webhook agent.session.async_action_requested; org-settings and API-key expiry-policy APIs; compatibility note to omit prompt_cache_breakpoint rather than passing explicit None.",
+   "sources": [
+    "https://github.com/openai/openai-python/releases/tag/v3.77.0"
+   ],
+   "date_only": false,
+   "note": "Official GitHub release page read directly this round by the executing agent; published_at timestamps from the GitHub API via the research check."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "OpenAI",
+   "note": "No new model in window; news newest Dec 23, API changelog newest Dec 21 (gpt-6.2-cyber). Only in-window activity is the SDK releases selected above."
+  },
+  {
+   "vendor": "Anthropic",
+   "note": "No new model in window; newest models Dec 21 (Claude Opus 5.6 / Sonnet 5.6)."
+  },
+  {
+   "vendor": "Google / Google DeepMind",
+   "note": "No new item in window; Gemini API changelog newest Dec 22, newest model Dec 18 (Gemini Helium GA); Dec 29 roundup predates the cutoff."
+  },
+  {
+   "vendor": "xAI",
+   "note": "No official model announcement in window; official news newest Grok 4.7 (Sep 21). Grok 5 rests only on Musk's X post (see selected item, framed as unverified)."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new item in window; HF newest DeepSeek-V4.1-Flash-1214 dated Dec 12."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "No in-window entry; newest is the Dec 17 Mistral 5 Nano/Flash preview."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "No in-window model entry; newest product items Dec 16-17."
+  },
+  {
+   "vendor": "Meta / NVIDIA / Microsoft / Amazon",
+   "note": "No new model release verified in window. Microsoft 'MAI 2026 Year in Review' is dated Dec 30 (date only, no time/TZ) and is a recap, not a release, so it is not asserted in-window. Secondary Dec 31 articles about NVIDIA LocateAnything-3B are not new: its official HF repo was created in March 2026."
+  },
+  {
+   "vendor": "Hugging Face official orgs",
+   "note": "No in-window newly created repo from any checked official org (inclusionAI newest remains the No.75 LLaDA3.0-Air-Preview of Dec 30)."
+  },
+  {
+   "vendor": "Prior issues",
+   "note": "No.75 items (LLaDA3.0-Air-Preview, Uni-Merge-Qwen3.5-9B-Embodied-9in1) are not repeated as new announcements."
+  }
+ ]
+}
