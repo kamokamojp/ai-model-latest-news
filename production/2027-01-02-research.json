@@ -1,0 +1,91 @@
+{
+ "issue_date": "2027-01-02",
+ "issue_number": 77,
+ "scheduled_target_cutoff": "2027-01-02T08:00:00+09:00",
+ "research_cutoff": "2027-01-02T04:09:00+09:00",
+ "research_cutoff_utc": "2027-01-01T19:09:00Z",
+ "previous_issue_id": "2027-01-01",
+ "previous_issue_cutoff": "2027-01-01T04:14:00+09:00",
+ "same_day_existing_issue_count": 0,
+ "script_production": "OpenCode CLI (DeepSeek V4.1 Flash, --auto, claude-jobs) on AI-device, from confirmed materials prepared by the executing agent; checked in a separate fresh OpenCode session against the materials before synthesis (Kamo decision 2026-12-23, effective from the 2026-12-24 delivery).",
+ "selected": [
+  {
+   "vendor": "Apodex",
+   "date": "2027-01-01",
+   "item": "Apodex Flash 1.0 foundation model for scientific discovery, PR Newswire release Published 2027-01-01T08:01:00Z = 17:01 JST (in window), Updated 08:41:18Z. MoE, 200B total params, ~7B active per token; Apodex API. Pricing $0.15 uncached input / $0.003 cached input / $0.60 output per 1M tokens, flat, matching DeepSeek V4.1 Flash published rates as of Dec 29, 2026 per the company. ALL published benchmark scores are for the earlier pre-RL (post-SFT) version, NOT the released RL version: AA Intelligence Index 31 (vs DeepSeek V4.1 Flash 1017 Max 31.37), FrontierPhysics 4.00% (highest of 6 compared, preliminary Artificial Analysis), Terminal-Bench 4.1 43.00%. Technical report promised, not yet published. All maker claims.",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html"
+   ],
+   "date_only": false,
+   "note": "Official PR Newswire release page read directly this round by the executing agent's research pass."
+  },
+  {
+   "vendor": "Microsoft",
+   "date": "2027-01-01",
+   "item": "MAI Cyber 2 Flash now available in MDASH. Microsoft Security Blog Published 2026-12-31T20:00:00+00:00 = 2027-01-01 05:00 JST (in window; URL date is 2026/12/31). The model itself was introduced at Microsoft Ignite 2026; the new fact is MDASH availability. Regions Japan East, France Central, West US; MAI-profile preview customers auto-upgraded from MAI Cyber 1.1; new customers request access via Microsoft Foundry. Microsoft internal MDASH evaluation (maker's own): 85.14% vulnerability discovery task success vs 90.70% for GPT-6 Cyber at ~11% of inference cost (~5% with discount). Eligible MDASH customers: 50% discount on applicable Foundry inference charges through May 31, 2027. Microsoft Perception availability targeted Q1 2027, starting with Web App Pen Test Agent.",
+   "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+   ],
+   "date_only": false,
+   "note": "Official Microsoft page read directly this round by the executing agent (full text incl. Published timestamp)."
+  },
+  {
+   "vendor": "xAI / SpaceX Super Intelligence",
+   "date": "2026-12-31",
+   "item": "FOLLOW-UP / CORRECTION, not a new in-window announcement: the official Grok 5 announcement page (spacexsi.com/news/grok-5) was verified directly this round. Its page Published timestamp is 2026-12-31T00:00:00Z = 09:00 JST, which predates the previous issue's cutoff; No.76 could not verify an official page and framed Grok 5 as an X-post-only unverified item, so this issue reports the official confirmation as a follow-up, not as a new release. Facts from the official page: Grok 5 launched in beta (not GA), frontier model for coding, engineering and knowledge work; 1.8 trillion-parameter looped transformer, trained on 100 trillion tokens, new C++ stack on 220,000 NVIDIA GPUs in 11 days, designed for GB300 NVL72. Pricing $2/M input, $6/M output, $0.2/M cached; beta API pricing 50% off with substantially higher usage limits; long context (1M) at 3x standard price after beta. Access by beta application; enterprise via account team. Performance claims (exceeding all publicly available models on SpaceX/Tesla engineering benchmarks) are the maker's claims; a model card with safety detail is promised, not yet published.",
+   "sources": [
+    "https://spacexsi.com/news/grok-5"
+   ],
+   "date_only": false,
+   "note": "Official page read directly this round by the executing agent (full text incl. Published timestamp 2026-12-31T00:00:00Z)."
+  },
+  {
+   "vendor": "Qwen (Alibaba)",
+   "date": "2027-01-01",
+   "item": "Qwen Code v0.36.0 GitHub release (development tool, NOT a model). The fetched GitHub page text did not show a published timestamp; secondary trackers give 2027-01-01 07:03 UTC, which is NOT asserted as primary-verified. No known breaking changes. Highlights: read-only shell commands now require approval for unrecognised options or paths outside workspace; one-shot runs default to Ask Permissions; managed sessions gain reasoning-effort controls; Swarm diff/patch reject trailing-slash and glob pathspecs; dual-engine 1.x prereleases (--engine=next|legacy).",
+   "sources": [
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0"
+   ],
+   "date_only": false,
+   "note": "GitHub release page read directly in the research pass; timestamp not shown in fetched text, so no time is asserted."
+  }
+ ],
+ "checked_not_selected": [
+  {
+   "vendor": "OpenAI",
+   "note": "No new item in window; news newest Dec 22-23, API changelog newest Dec 21 (gpt-6.2-cyber)."
+  },
+  {
+   "vendor": "Anthropic",
+   "note": "No new model in window; newest models Dec 21 (Claude Opus 5.6 / Sonnet 5.6). A Help Center notice about chat titles erroneously shared with fraud vendor Sift was Updated 2027-01-01T02:04:16Z, but it is not a model announcement and is out of scope for this programme (business-edition scope)."
+  },
+  {
+   "vendor": "Google / Google DeepMind",
+   "note": "No new changelog item in window; Gemini API changelog newest Dec 22, newest model Dec 18 (Gemini Helium GA). Pricing page pre-listed Gemini 3.8 Flash / 3.6 Flash Standard prices doubling from Jan 1, 2027; that is an effective date pre-announced on the pricing page, not a Jan 1 publication, so it is not selected."
+  },
+  {
+   "vendor": "DeepSeek",
+   "note": "No new model in window; official changelog newest dated 2026-12-25 (Search API image search); HF newest model DeepSeek-V4.1-Flash-1214 dated Dec 14."
+  },
+  {
+   "vendor": "Mistral AI",
+   "note": "No in-window entry; release notes newest Dec 21 (Voxtral 3.1 preview), previous Dec 17 Mistral 5 preview."
+  },
+  {
+   "vendor": "Cohere",
+   "note": "No in-window entry; changelog newest is Parse 5.1 dated 2026-12-16 on the deprecations page."
+  },
+  {
+   "vendor": "Meta / NVIDIA / Amazon",
+   "note": "No new model release verified in window. Jan 1 secondary articles about Meta Stem Fission, NVIDIA Dory2.0-4B and Qwen4-35B-A3B are republications of December (or earlier) releases, verified against official pages (Qwen4 HF blog published 2026-12-04). Amazon Bedrock Kimi K3.2 Flash items cite a Dec 30/31 AWS announcement, not verified in-window on the official page."
+  },
+  {
+   "vendor": "Hugging Face official orgs",
+   "note": "No in-window newly created repo confirmed from checked official orgs."
+  },
+  {
+   "vendor": "Prior issues",
+   "note": "No.76 items are not repeated as new announcements. Grok 5 appears only as an official-confirmation follow-up with its Dec 31 published timestamp stated."
+  }
+ ]
+}

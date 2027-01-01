@@ -1,0 +1,94 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIモデル最新情報ラジオ 第77号。Apodex Flash 1.0（1月1日17時01分発表、スコアは強化学習前の初期版のもの）と、Microsoft MAI Cyber 2 FlashのMDASH提供開始（1月1日5時00分公開）を紹介。Grok 5は公式ページ確認の続報として扱い、新発表とは言わない。">
+<title>AIモデル最新情報ラジオ 第77号｜1月2日確認号</title><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="masthead"><div class="masthead-inner"><a class="brand" href="../index.html">AI<span>モデル</span><br>最新情報</a><div class="masthead-meta"><span>MODEL WATCH / JAPAN</span><span>ISSUE 077 · 2027.01.02</span></div><a class="top-link" href="#sources">一次資料</a></div></header><main id="main"><section class="cover" id="top"><div class="cover-kicker"><span>ISSUE 077</span><span>確認基準時 2027-01-02 04:09 JST</span></div><figure class="cover-art host-hero"><img src="../assets/ai-model-radio-hosts.png" width="1672" height="941" alt="AI生成の架空の司会者、水野あかりと高瀬直人が並ぶ番組画像"><figcaption class="host-caption">AI生成の架空の司会者：水野あかり・高瀬直人</figcaption></figure><section class="listen" id="listen"><div class="listen-heading"><h2>第77号の音声</h2><span class="duration">VOICEVOX Nemo 0.24.0 · MP3 96 kbps · 3分47秒</span></div><audio controls preload="metadata" src="../audio/2027-01-02.mp3">お使いのブラウザーは音声再生に対応していません。</audio><p><a href="../audio/2027-01-02.mp3" download>音声をダウンロード</a> · <a href="../audio/2027-01-02-backup.mp3" download>予備音声をダウンロード</a> · <a href="2027-01-02-script.md">台本</a> · <a href="../production/2027-01-02-research.md">調査記録</a></p><p class="method-note">合成入力SHA-256：85a9f76ad6b2f992e1598d83545fc32f84abba09aeac7959ac93d08097cab767。短いサンプルと全編のffmpegデコードを確認。人による実聴は未実施です。</p></section><div class="cover-grid"><div class="cover-copy"><p class="eyebrow">DAILY CHECK / 77</p><h1>2027年最初のモデルは、<br><em>科学のためのFlash。</em></h1><p class="dek">Apodex Flash 1.0とMicrosoftのMAI Cyber 2 Flash提供開始を紹介し、Grok 5は公式確認の続報としてお伝えします。</p></div></div><div class="cover-foot"><span>公式発表と提供条件を照合</span><span>AI / DEVELOPERS / AGENTS</span></div></section><article class="article"><div class="article-body"><p class="lead">前号の調査基準時は2027年1月1日 04:14 JSTです。今回の窓内の主な動きは2件、加えてGrok 5の公式確認の続報と、開発ツールQwen Codeの更新です。</p>
+
+      <section class="story-section" id="apodex">
+        <h2>Apodex：Flash 1.0（窓内の新規基盤モデル）</h2>
+        <p>科学的発見向けの基盤モデル「Apodex Flash 1.0」が日本時間1月1日17時01分に発表されました。総パラメータ200B、活性約7BのMoEで、価格は100万トークンあたり入力$0.15から。ただし公開スコアはすべて強化学習前の初期版のもので、リリース版のスコアは未公表です。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html" target="_blank" rel="noopener">Apodex — Introducing Apodex Flash 1.0（PR Newswire）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="microsoft">
+        <h2>Microsoft：MAI Cyber 2 Flash のMDASH提供開始</h2>
+        <p>サイバーセキュリティ特化モデル「MAI Cyber 2 Flash」が、脆弱性発見基盤MDASHで提供開始されました。モデル自体はIgnite 2026で発表済みで、新しいのは提供開始です。Microsoft自身の内部評価では、GPT-6 Cyberに近い成功率を約11%の推論コストで達成したとされています。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/" target="_blank" rel="noopener">Microsoft — MAI Cyber 2 Flash in MDASH（Security Blog）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="grok5">
+        <h2>Grok 5：公式発表ページを確認（続報・訂正、新発表ではない）</h2>
+        <p>前号で未確認と伝えたGrok 5の公式発表ページを、今回直接確認できました。ただしページの公開時刻表示は2026年12月31日09:00 JSTで、今回の窓内の新規発表ではありません。ベータ開始、1.8兆パラメータ、価格は100万トークンあたり入力$2・出力$6など、公式ページの内容を続報としてお伝えします。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener">SpaceX Super Intelligence — Introducing Grok 5（公式）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="qwen-code">
+        <h2>Qwen Code v0.36.0（開発ツール、モデルではない）</h2>
+        <p>開発ツール「Qwen Code」のv0.36.0がGitHubでリリースされました。モデルではなくコーディングエージェントのツールで、公開時刻は一次ページで確認できていないため断定しません。</p>
+        <div class="source-box">
+          <h3>発表元</h3>
+          <ul>
+            <li><a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0" target="_blank" rel="noopener">Qwen — Qwen Code v0.36.0（GitHub）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="story-section" id="not-reused">
+        <h2>前号の内容は再利用しない</h2>
+        <p>第76号のOpenAI公式SDKは新しい発表として繰り返していません。Grok 5は公式確認の続報としてのみ扱います。</p>
+      </section>
+
+      <section class="story-section" id="scope">
+        <h2>確認した範囲と限界</h2>
+        <p>OpenAI、Anthropic、Google、xAI（SpaceX Super Intelligence）、DeepSeek、Mistral、Cohere、Meta、NVIDIA、Microsoft、Amazonの公式ページと、主要公式組織のHugging Faceリポジトリを直接確認しました。</p>
+        <p>日付のみの項目や、効力発生日だけが窓内の項目は、窓内の発表と断定していません。Grok 5の公式ページの公開時刻表示は前号基準時より前です。</p>
+        <p>このラジオは全社・全配信先を網羅するものではなく、公式資料で確認できた情報をこの号で初めて紹介する、という基準で選んでいます。記載した性能の数値は、すべて発表元自身の測定または主張です。</p>
+      </section>
+
+<section class="story-section" id="sources"><h2>一次資料</h2><ul class="source-list">
+          <li><a href="https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html" target="_blank" rel="noopener">Apodex — Introducing Apodex Flash 1.0（PR Newswire）</a></li>
+          <li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/" target="_blank" rel="noopener">Microsoft — MAI Cyber 2 Flash in MDASH（Security Blog）</a></li>
+          <li><a href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener">SpaceX Super Intelligence — Introducing Grok 5（公式）</a></li>
+          <li><a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0" target="_blank" rel="noopener">Qwen — Qwen Code v0.36.0（GitHub）</a></li>
+        </ul><p><a href="../production/2027-01-02-research.md">全カバレッジ調査記録</a> · <a href="2027-01-02-script.md">第77号台本</a> · <a href="2027-01-02-script.json">台本JSON</a></p></section><section class="story-section" id="transcript"><h2>第77号の台本</h2><p><a href="2027-01-02-script.md">台本テキスト</a> · <a href="2027-01-02-script.json">台本JSON</a></p><div class="script-transcript">
+<p><span class="script-speaker">あかり：</span>みなさん、こんにちは。AIモデル最新情報ラジオ、2027年1月2日確認号、第77号です。</p>
+<p><span class="script-speaker">なおと：</span>今日の窓は前号基準時から今回基準時まで。新しい基盤モデルや提供開始、公式ページ確認を伝えます。</p>
+<p><span class="script-speaker">あかり：</span>まずは窓内の新規基盤モデル、Apodex Flash 1.0からです。</p>
+<p><span class="script-speaker">なおと：</span>1月1日発表。科学的発見向けの基盤モデルで、MoE、総パラメータ200B、デコード時にトークンあたり約7Bを活性化します。</p>
+<p><span class="script-speaker">あかり：</span>提供はApodex APIですね。価格はDeepSeek V4.1 Flashの公開API価格に合わせたとか。</p>
+<p><span class="script-speaker">なおと：</span>価格は100万トークンあたり入力0.15ドル、キャッシュ0.003ドル、出力0.60ドル。終日フラットでピーク料金なしです。</p>
+<p><span class="script-speaker">あかり：</span>ベンチマークのスコアは公表されていますか。</p>
+<p><span class="script-speaker">なおと：</span>公開スコアはすべて強化学習前の初期版のもので、リリース版のスコアは未公表です。</p>
+<p><span class="script-speaker">あかり：</span>初期版の数字は、AA Intelligence Index 31、FrontierPhysics 4.00%、Terminal-Bench 4.1は43.00%ですね。</p>
+<p><span class="script-speaker">なおと：</span>FrontierPhysicsは比較6構成中最高のArtificial Analysis暫定結果。技術レポートは今後公開予定で、数値はすべて発表元の主張です。</p>
+<p><span class="script-speaker">あかり：</span>次はMicrosoftのMAI Cyber 2 Flash。MDASHでの提供開始が新しい点ですね。</p>
+<p><span class="script-speaker">なおと：</span>はい。モデル自体はMicrosoft Ignite 2026で発表済みで、今回はMDASHでの提供開始です。</p>
+<p><span class="script-speaker">あかり：</span>提供地域はJapan East、France Central、West USの3地域。評価はどうですか。</p>
+<p><span class="script-speaker">なおと：</span>数値はMicrosoft自身の内部評価です。脆弱性発見タスクの成功率は85.14%、GPT-6 Cyberは90.70%です。</p>
+<p><span class="script-speaker">あかり：</span>推論コストは約11%、割引適用時は約5%。対象顧客は2027年5月31日までFoundry経由の推論料金が50%割引ですね。</p>
+<p><span class="script-speaker">なおと：</span>MAIプロファイルのプレビュー顧客はMAI Cyber 1.1から自動アップグレードで操作不要。新規顧客はFoundry経由でアクセス申請です。</p>
+<p><span class="script-speaker">あかり：</span>次はGrok 5の続報です。前号で未確認と伝えた公式ページを、今回直接確認できました。</p>
+<p><span class="script-speaker">なおと：</span>新発表ではありません。公式ページの公開時刻表示は日本時間12月31日午前9時で、前号基準時より前です。</p>
+<p><span class="script-speaker">あかり：</span>なるほど。内容はベータ開始で、一般公開GAではありません。コーディングや工学、知識作業向けですね。</p>
+<p><span class="script-speaker">なおと：</span>スペックは1.8兆パラメータのループ型トランスフォーマー。100兆トークンで学習し、新しいC++スタックで220,000基のNVIDIA GPUを11日間使いました。</p>
+<p><span class="script-speaker">あかり：</span>価格は100万トークンあたり入力2ドル、出力6ドル、キャッシュ0.2ドル。ベータ期間中はAPI価格が50%オフですね。</p>
+<p><span class="script-speaker">なおと：</span>はい。使用上限も大幅に拡大し、1Mの長文脈はベータ後に標準価格の3倍で提供予定。参加申請が必要で、企業顧客は担当チーム経由です。</p>
+<p><span class="script-speaker">あかり：</span>性能はSpaceXとTeslaの実世界の工学ベンチマークで公開済みの全モデルを上回ると主張。詳細はモデルカードで今後共有予定で、独立検証ではありません。</p>
+<p><span class="script-speaker">なおと：</span>続いてQwen Code v0.36.0。これはモデルではなく開発ツールで、破壊的変更はありません。</p>
+<p><span class="script-speaker">あかり：</span>読み取り専用シェルコマンドでも、未認識オプションやワークスペース外パスの読み取りには承認が必要ですね。</p>
+<p><span class="script-speaker">なおと：</span>ええ。ワンショット実行はデフォルトでAsk Permissions開始。管理セッションでは推論努力も制御できます。公開時刻は一次ページで未確認のため断定しません。</p>
+<p><span class="script-speaker">あかり：</span>今日はApodex Flash 1.0、MAI Cyber 2のMDASH提供開始、Grok 5の公式確認、Qwen Codeを扱いました。</p>
+<p><span class="script-speaker">なおと：</span>確認範囲は公開資料までで、未公表の性能や技術レポートは含みません。性能数値はすべて発表元の主張です。</p>
+</div></section></div></article></main><footer class="site-footer"><a href="../index.html">最新号・バックナンバーへ</a></footer></body></html>
